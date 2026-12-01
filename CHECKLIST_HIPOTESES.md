@@ -18,7 +18,10 @@ Pré-avaliação com radar, satélite, vídeos e fotos publicados. Vídeo e foto
 
 - **L. Vento linear:** *downburst* ou microexplosão, ou jato traseiro com mesovórtice.
 - **T. Tornado supercelular (definição do autor):** vórtice na superfície, gerado por supercélula com mesociclone, causando os danos principais.
-- **Q. Tornado de sistema linear:** vórtice na superfície dentro da linha em arco, sem supercélula. Fica fora da contagem e não é descartado por estes dados.
+- **S. Tornado de SCM:** vórtice na superfície dentro do sistema convectivo de mesoescala, sem supercélula. Fica fora da contagem principal e não é descartado por estes dados.
+- **M. Microexplosão:** saída de ar descendente com menos de 4 km; é o caso mais restrito de L.
+- **TM. Supercélula e microexplosão:** só pode ocorrer se houver supercélula e microexplosão (definição do autor).
+- **SM. Microexplosão e tornado de SCM:** só pode ocorrer se houver microexplosão e tornado de SCM (definição do autor).
 
 Uma combinação das duas fica fora da contagem porque nenhum dado aqui mostra um vórtice na superfície. Ela não é impossível: Atkins et al. (2005) documentam, na mesma linha em arco, uma faixa de vento linear de ~8 km por 50 km e cinco tornados F0–F1.
 
@@ -55,16 +58,69 @@ Peso: **F** = forte, **M** = médio, **f** = fraco. Só o item 24 recebeu peso f
 | 23 | **Perfil de $\theta_e$ (temperatura potencial equivalente) em sondagem ou reanálise** | Falta | ? | ? | Diferença acima de 20 K entre a superfície e o mínimo em altura marcou dias de microexplosão úmida; abaixo de 13 K, dias sem elas (Atkins e Wakimoto 1991). Região e época diferentes |
 | 24 | Sem BWER: em 11 volumes de 10:00 a 11:00, um único candidato, de 1 km², a 16 km da trilha | Radar (`radar/analise_bwer_gancho_granizo.py`) | a favor f | contra F | Classificação do autor, para T: BWER é assinatura de corrente ascendente forte em supercélulas ([NWS](https://www.weather.gov/media/lmk/soo/Supercell_Structure.pdf)). Critério simples, grade de 1 km; exclui 10 km em volta do radar |
 | 25 | Sem eco em gancho evidente a 0,5° e 1,3°, de 10:12 a 10:36; só uma pequena saliência na borda da linha às 10:24 | Radar (`radar/figuras/gancho_baixos_niveis.png`) | a favor f | contra f | Classificação do autor: a presença de gancho não garante tornado ([NWS](https://forecast.weather.gov/glossary.php?word=ECHO)), e a ausência não exclui tornado em sistema linear. Exame visual, sem critério automático |
-| 26 | Granizo grande não sustentado: MESH de 8,5–15,5 mm até 10 km da trilha, de 10:12 a 10:24; máximo da área de 16,8–24,3 mm. ZDR de 1,2–2,6 dB e CC de 0,98–1,00 antes de 10:30 | Radar (`radar/figuras/granizo_mesh.csv`, `radar/figuras/granizo_indicadores.csv`) | a favor f | contra f | Classificação do autor: granizo pequeno ou misturado à chuva continua possível. Usa 0 °C e −20 °C assumidos, sem sondagem, e a coluna é truncada perto do radar. Às 10:30, ZDR e CC baixos não separam granizo de detritos. Fórmulas de HDR e MESH a conferir nos originais |
+| 26 | Granizo grande não sustentado, mas há granizo pequeno ou graupel: MESH de 8,5–15,5 mm até 10 km da trilha, de 10:12 a 10:24; máximo da área de 16,8–24,3 mm. De 10:06 a 10:24, gelo denso acima da fusão (4–8 km acima do radar; Z até 62,5 dBZ, ZDR corrigido ≈ 0, CC 0,95–0,99). Ele derrete entre 3,0 e 4,1 km, onde o ZDR sobe para 1,0–1,6 dB; perto do solo, o ZDR de 0,5–0,9 dB com Z ≥ 50 dBZ indica chuva misturada com gelo parcialmente derretido a partir das 10:30 | Radar (`radar/figuras/granizo_mesh.csv`, `radar/figuras/granizo_indicadores.csv`) | a favor f | contra f | Classificação do autor: granizo pequeno ou misturado à chuva continua possível. Usa 0 °C e −20 °C assumidos, sem sondagem, e a coluna é truncada perto do radar. Às 10:30, ZDR e CC baixos não separam granizo de detritos. Fórmulas de HDR e MESH a conferir nos originais. Classes por limiares simples, não um classificador validado (`radar/analise_granizo_fusao.py`). A fusão do gelo resfria o ar e pode reforçar a descida, o que é compatível com microexplosão úmida; isso é inferência |
 | 27 | Sem supercélula isolada: o núcleo está dentro de uma linha em arco, sem gancho nem BWER evidentes | Radar | a favor f | contra f | Classificação do autor. Não é independente dos itens 12, 24 e 25. Mesociclone não demonstrado; radar único não separa rotação de cisalhamento (item 11). 18% dos tornados dos EUA vieram de sistemas lineares (Trapp et al. 2005) |
-| 28 | Taxa de base em sistemas lineares, EUA, 1996–2017: 76.839 relatos de vento severo para 5.154 de tornado, ~15 para 1. Em vento significativo, 6.360 para 2.899 tornados EF1 ou mais, ~2 para 1. Por sistema, 79% têm vento severo e 33%, tornado | Literatura (Ashley et al. 2019, tabela 2) | fora | fora | Probabilidade prévia, não observação deste caso. Conta relatos, não microexplosões, e inclui macroexplosões e jato traseiro. Não encontrei contagem de microexplosões em sistemas convectivos nem climatologia comparável para o Brasil. Compara L com Q |
+| 28 | Taxa de base em sistemas lineares, EUA, 1996–2017: 76.839 relatos de vento severo para 5.154 de tornado, ~15 para 1. Em vento significativo, 6.360 para 2.899 tornados EF1 ou mais, ~2 para 1. Por sistema, 79% têm vento severo e 33%, tornado | Literatura (Ashley et al. 2019, tabela 2) | fora | fora | Probabilidade prévia, não observação deste caso. Conta relatos, não microexplosões, e inclui macroexplosões e jato traseiro. Não encontrei contagem de microexplosões em sistemas convectivos nem climatologia comparável para o Brasil. Compara L com S. O autor indica Wakimoto (2001) como referência da ordem de grandeza |
 
 | Contagem (só dados: itens 1–13 e 24–27) | A favor | Contra |
 |---|---|---|
 | **L** | 12 (3 M, 9 f) | 0 |
 | **T** | 0 | 8 (1 F, 1 M, 6 f) |
 
-Os itens 14 a 17 ficam fora da contagem porque são relatos ou avaliações sem dados publicados. Os itens 24 a 27 foram classificados pelo autor a favor de L e contra T, com peso fraco, exceto o item 24, forte contra T; não são independentes entre si nem do item 12. A contagem não se aplica a Q: a ausência de supercélula, gancho e BWER não pesa contra um tornado de sistema linear. O item 28 é taxa de base, não dado do evento, e fica fora da contagem; ele favorece vento linear sobre Q antes de olhar os dados deste caso. Os itens 1 a 6 são observações visuais, sem medida de vento. Os pesos são julgamento meu, aplicado à literatura citada.
+Os itens 14 a 17 ficam fora da contagem porque são relatos ou avaliações sem dados publicados. Os itens 24 a 27 foram classificados pelo autor a favor de L e contra T, com peso fraco, exceto o item 24, forte contra T; não são independentes entre si nem do item 12. A contagem não se aplica a S: a ausência de supercélula, gancho e BWER não pesa contra um tornado de sistema linear. O item 28 é taxa de base, não dado do evento, e fica fora da contagem; ele favorece vento linear sobre S antes de olhar os dados deste caso. Os itens 1 a 6 são observações visuais, sem medida de vento. Os pesos são julgamento meu, aplicado à literatura citada.
+
+## Matriz das cinco hipóteses
+
+Os 28 aspectos valem para todas as hipóteses. Cada linha tem um estado em cada coluna, e cada hipótese soma 28. As colunas T e M repetem as colunas T e L do checklist; **S, TM e SM são proposta minha, a confirmar pelo autor**. Regra dos mistos, do autor: TM exige supercélula e microexplosão; SM exige microexplosão e tornado de SCM. Os itens a favor de M valem para os dois, porque M é requisito de ambos; o que nega um requisito pesa contra o misto.
+
+"—" = observado, mas não separa; "fora" = relato sem dados publicados ou taxa de base; "falta" = dado ainda não disponível.
+
+| # | Aspecto | T | S | M | TM | SM |
+|---|---|---|---|---|---|---|
+| 1 | Sem funil nas câmeras | contra f | contra f | a favor f | contra f | contra f |
+| 2 | Cortina de chuva | — | — | — | — | — |
+| 3 | Vento severo por ~1 min | contra M | contra M | a favor M | a favor M | a favor M |
+| 4 | Palmeiras para o mesmo lado | contra f | contra f | a favor f | a favor f | a favor f |
+| 5 | Dano espalhado, carros em fileiras | contra f | contra f | a favor M | a favor M | a favor M |
+| 6 | Bairros a ~1,5 km em N-S | — | — | a favor f | a favor f | a favor f |
+| 7 | Bairros alinhados com o núcleo | — | — | — | — | — |
+| 8 | Coluna de ZDR e topos frios | — | — | — | — | — |
+| 9 | Z de ~58 dBZ perto do solo | — | — | a favor f | a favor f | a favor f |
+| 10 | Vento atrás da linha maior embaixo | — | — | a favor M | a favor M | a favor M |
+| 11 | Cisalhamento localizado às 10:30 | — | a favor f | — | — | a favor f |
+| 12 | Linha em arco | — | a favor f | a favor f | a favor f | a favor f |
+| 13 | CC anômalo | — | — | — | — | — |
+| 14 | Telhas enroladas e retorcidas | fora | fora | fora | fora | fora |
+| 15 | Rotação relatada pela Defesa Civil | fora | fora | fora | fora | fora |
+| 16 | Confirmação oficial de tornado | fora | fora | fora | fora | fora |
+| 17 | Tornado relatado em Xanxerê | fora | fora | fora | fora | fora |
+| 18 | Rajadas de 93 e 126 km/h | — | — | — | — | — |
+| 19 | Danos em estruturas leves de aço | — | — | — | — | — |
+| 20 | Direção de queda | falta | falta | falta | falta | falta |
+| 21 | Vento no aeroporto na passagem | falta | falta | falta | falta | falta |
+| 22 | METAR de 10:00 | — | — | — | — | — |
+| 23 | Perfil de $	heta_e$ | falta | falta | falta | falta | falta |
+| 24 | Sem BWER | contra F | a favor f | a favor f | contra F | a favor f |
+| 25 | Sem eco em gancho | contra f | a favor f | a favor f | contra f | a favor f |
+| 26 | Granizo grande não sustentado; granizo pequeno derretendo | contra f | — | a favor f | contra f | a favor f |
+| 27 | Sem supercélula isolada | contra f | a favor f | a favor f | contra F | a favor f |
+| 28 | Taxa de base | fora | fora | fora | fora | fora |
+
+| Hipótese | A favor | Contra | Neutros | Fora | Faltam | Total |
+|---|---|---|---|---|---|---|
+| **T** | 0 | 8 (1 F, 1 M, 6 f) | 12 | 5 | 3 | 28 |
+| **S** | 5 (5 f) | 4 (1 M, 3 f) | 11 | 5 | 3 | 28 |
+| **M** | 12 (3 M, 9 f) | 0 | 8 | 5 | 3 | 28 |
+| **TM** | 7 (3 M, 4 f) | 5 (2 F, 3 f) | 8 | 5 | 3 | 28 |
+| **SM** | 12 (3 M, 9 f) | 1 (1 f) | 7 | 5 | 3 | 28 |
+
+**Leitura:** T e TM têm um requisito sem apoio, a supercélula, que o radar não mostra. M e SM ficam praticamente empatadas: só o item 1 as separa, com peso fraco. Os dados atuais não distinguem microexplosão pura de microexplosão com tornado de SCM embutido.
+
+- **Requisitos:** T e TM dependem de supercélula, não demonstrada. Nenhum requisito de M ou S está provado: a escala de microexplosão (< 4 km) e o vórtice na superfície seguem sem medida direta. Um misto só pode ser tão provável quanto o menos provável dos seus requisitos.
+- **Mistos:** a contagem não penaliza complexidade: SM soma as evidências de M e S sem registrar que precisa das duas no mesmo lugar e hora. Isso não é impossível (Atkins et al. 2005).
+- **M e L:** a coluna M herda a classificação de vento linear, que inclui macroexplosão e jato traseiro. Isso favorece M mais do que os dados demonstram; o item mais direto, o 9, é fraco, e a escala de menos de 4 km não foi demonstrada.
+- **Fora e faltantes:** os itens 14 a 17 e 28 ficam fora; os itens 20, 21 e 23 faltam. O item 28 é taxa de base e favorece M sobre S antes de olhar o caso.
+- **O que separa M de SM:** a direção de queda (item 20): divergência geral, com ou sem faixa estreita convergente dentro dela (NWS 2007).
 
 ## O que foi visto em cada vídeo
 
@@ -125,6 +181,7 @@ Não assisti a todos os vídeos publicados. Algum outro pode mostrar um funil.
 - Fujita (1985), Fujita e Wakimoto (1981) e Wakimoto (1985), definições: [NWS](https://www.weather.gov/ohx/downbursts).
 - Karstens et al. (2010), *Mon. Wea. Rev.*, medidas perto do solo em tornados: [registro bibliográfico](https://works.bepress.com/william_gallus/39/); a coincidência entre queda de pressão e pico de vento vem de [pôster do mesmo grupo](https://meteor.geol.iastate.edu/~ckarsten/portfolio/projects/Twistex_Poster.pdf).
 - Aydin et al. (1986), HDR, e Witt et al. (1998), MESH: fórmulas escritas de memória, sem consultar os originais; conferir antes de publicar.
+- Wakimoto, R. M., 2001: Convectively driven high wind events. *Severe Convective Storms*, Meteor. Monogr., 28, 255–298. Referência indicada pelo autor para a ordem de grandeza; o capítulo não foi lido aqui, e o trecho precisa ser conferido. [Registro](https://link.springer.com/chapter/10.1007/978-1-935704-06-5_7).
 - Kumjian e Ryzhkov (2008), assinaturas polarimétricas: [registro](https://pure.psu.edu/en/publications/polarimetric-signatures-in-supercell-thunderstorms).
 - Rasmussen e Blanchard (1998), altura de base: [artigo que cita o trabalho](https://origin-east-www-spc.woc.noaa.gov/publications/craven/baseclim.pdf).
 - Ryzhkov et al. (2005), *J. Appl. Meteor.*, 44, limiares de detritos: [pôster que cita o trabalho](https://ams.confex.com/ams/94Annual/webprogram/Handout/Paper234221/AMS_Poster_2014_DebrisSignatures.pdf).
