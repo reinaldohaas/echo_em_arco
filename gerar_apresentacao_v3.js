@@ -129,6 +129,17 @@ cartao(s, 9.9, 3.0, 2.93, 2.8);
 texto(s, "Trilha reta não indica vento em linha reta. Falta o mapa oficial.", { x: 10.1, y: 3.15, w: 2.55, h: 2.5, fontSize: 18, bold: true, valign: "top" });
 fonte(s, "Figura em UTC (10:30 local = 13:30 UTC). Bairros indicam área aproximada, não a faixa de dano. Geometria: © colaboradores do OpenStreetMap.");
 
+// 8b
+s = novo("A faixa de dano vista do espaço",
+  "As imagens do satélite Sentinel-2 mostram o rastro. Comparando vinte de outubro com doze de novembro, aparece uma faixa contínua de mata derrubada, logo ao norte da trilha do radar, por pelo menos seis quilômetros a oeste do aeroporto. Dentro da faixa, quarenta e dois por cento da mata perdeu vegetação; fora dela, menos de um por cento. A colheita não explica isso: é dano de vento. A faixa tem cerca de seiscentos metros de largura, com dano leve. Um tornado com essa largura seria, em geral, forte, e exigiria a supercélula que o radar não mostra. Rajadas descendentes podem ter essa largura. Por isso, a faixa favorece a microexplosão, mas só a direção de queda das árvores decide.");
+s.addImage(encaixar("assets/sentinel2/falsa_antes.jpg", 2150, 600, 0.5, 1.2, 8.6, 2.4));
+s.addImage(encaixar("assets/sentinel2/falsa_depois.jpg", 2150, 600, 0.5, 3.65, 8.6, 2.4));
+texto(s, "20/10 (antes)", { x: 0.6, y: 1.25, w: 2.2, h: 0.35, fontSize: 14, bold: true, color: COR.texto, fill: { color: COR.fundo } });
+texto(s, "12/11 (depois)", { x: 0.6, y: 3.7, w: 2.2, h: 0.35, fontSize: 14, bold: true, color: COR.texto, fill: { color: COR.fundo } });
+numero(s, 9.35, 1.2, 3.48, "~0,6 km", "Largura da faixa, por pelo menos 6 km", COR.ciano, 30);
+numero(s, 9.35, 2.9, 3.48, "42% × 0,6%", "Mata com perda de NDVI: na faixa × fora", COR.ambar, 26);
+texto(s, "Falsa-cor: vegetação em vermelho. Copernicus Sentinel-2 (ESA). Máscara de mata: PlanetScope de 27/10.", { x: 9.35, y: 4.6, w: 3.48, h: 1.4, fontSize: 12, color: COR.suave, valign: "top" });
+
 // 9
 s = novo("Taxa de base: vento severo é mais relatado",
   "A literatura ajuda a pesar as hipóteses. Em sistemas lineares nos Estados Unidos, há cerca de quinze relatos de vento severo para cada relato de tornado. Nos eventos mais fortes, essa razão cai para cerca de dois para um. São relatos, não contagem de microexplosões, e não há climatologia comparável para o Brasil. Por isso, a taxa de base fica fora da contagem.");
@@ -140,16 +151,16 @@ fonte(s, "Ashley et al. (2019), tabela 2. Wakimoto (2001), indicado pelo autor p
 
 // 10
 s = novo("A contagem: M à frente, T sem apoio",
-  "Contando as evidências, o tornado supercelular tem zero a favor e oito contra. O misto com supercélula também depende de um requisito sem apoio. A microexplosão tem doze a favor e nenhum contra; o misto com tornado de sistema convectivo tem doze a favor e um contra. A contagem não é probabilidade: os pesos são julgamento, e vários itens não são independentes. As classificações de S, T M e S M ainda são preliminares.");
+  "Contando as evidências, o tornado supercelular tem zero a favor e nove contra. O misto com supercélula também depende de um requisito sem apoio. A microexplosão tem doze a favor e nenhum contra; o misto com tornado de sistema convectivo tem doze a favor e um contra. A largura da faixa de dano pesa contra os tornados e a favor do vento descendente. A contagem não é probabilidade: os pesos são julgamento, e vários itens não são independentes. As classificações de S, T M e S M ainda são preliminares.");
 const cab = (t) => ({ text: t, options: { bold: true, color: COR.fundo, fill: { color: COR.ciano }, fontSize: 16, align: "left" } });
 const cel = (t, c, b) => ({ text: t, options: { color: c || COR.texto, bold: !!b, fill: { color: COR.painel }, fontSize: 16 } });
 s.addTable([
   [cab("Hipótese"), cab("A favor"), cab("Contra")],
   [cel("M: microexplosão", COR.texto, true), cel("12 (3 médios, 9 fracos)", COR.verde, true), cel("0", COR.verde, true)],
   [cel("SM: microexplosão e tornado de SCM", COR.texto, true), cel("12 (3 médios, 9 fracos)", COR.verde), cel("1 (fraco)")],
-  [cel("S: tornado de SCM", COR.texto, true), cel("5 (fracos)"), cel("4 (1 médio, 3 fracos)")],
+  [cel("S: tornado de SCM", COR.texto, true), cel("5 (fracos)"), cel("5 (1 médio, 4 fracos)")],
   [cel("TM: supercélula e microexplosão", COR.texto, true), cel("7 (3 médios, 4 fracos)"), cel("5 (2 fortes, 3 fracos)", COR.coral)],
-  [cel("T: tornado supercelular", COR.texto, true), cel("0", COR.coral, true), cel("8 (1 forte, 1 médio, 6 fracos)", COR.coral, true)],
+  [cel("T: tornado supercelular", COR.texto, true), cel("0", COR.coral, true), cel("9 (1 forte, 1 médio, 7 fracos)", COR.coral, true)],
 ], { x: 0.5, y: 1.3, w: 12.33, colW: [5.33, 3.5, 3.5], rowH: 0.56, border: { type: "solid", color: COR.fundo, pt: 2 }, fontFace: "Arial", valign: "middle" });
 texto(s, "Pesos são julgamento; a contagem não é probabilidade e vários itens não são independentes.", { x: 0.5, y: 4.95, w: 12.33, h: 0.8, fontSize: 18, bold: true });
 fonte(s, "Dos 28 aspectos, 17 entram nesta contagem. S, TM e SM: classificação preliminar, a confirmar pelo autor.");

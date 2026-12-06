@@ -1,0 +1,33 @@
+== antes PSScene: 7 cenas
+20261027_133853_10_2563	2026-10-27T13:38	nuvem 0	claro 100%	gsd 3.9	ângulo 4.8	PSB.SD	ACESSO
+20261027_133851_00_2563	2026-10-27T13:38	nuvem 0	claro 100%	gsd 3.9	ângulo 4.8	PSB.SD	ACESSO
+20261027_132701_21_2592	2026-10-27T13:27	nuvem 0	claro 100%	gsd 4.1	ângulo 10	PSB.SD	ACESSO
+20261027_132703_61_2592	2026-10-27T13:27	nuvem 0	claro 100%	gsd 4.1	ângulo 10.1	PSB.SD	ACESSO
+20261028_132614_69_2587	2026-10-28T13:26	nuvem 0.08	claro 88%	gsd 4.1	ângulo 10	PSB.SD	ACESSO
+20261103_134310_09_2562	2026-11-03T13:43	nuvem 0.12	claro 84%	gsd 4	ângulo 9.3	PSB.SD	ACESSO
+20261028_132612_30_2587	2026-10-28T13:26	nuvem 0.15	claro 78%	gsd 4.1	ângulo 10	PSB.SD	ACESSO
+   com acesso: 7
+== antes SkySatCollect: 0 cenas
+== depois PSScene: 20 cenas
+20261113_133310_35_25a3	2026-11-13T13:33	nuvem 0	claro 100%	gsd 4.1	ângulo 7.6	PSB.SD	sem acesso
+20261114_133641_05_254f	2026-11-14T13:36	nuvem 0	claro 100%	gsd 4	ângulo 8.6	PSB.SD	sem acesso
+20261114_133713_09_2565	2026-11-14T13:37	nuvem 0	claro 100%	gsd 4	ângulo 9	PSB.SD	sem acesso
+20261114_144201_65_251a	2026-11-14T14:42	nuvem 0	claro 100%	gsd 3.4	ângulo 9.7	PSB.SD	sem acesso
+20261114_144159_70_251a	2026-11-14T14:41	nuvem 0	claro 100%	gsd 3.4	ângulo 9.7	PSB.SD	sem acesso
+20261114_133755_65_2579	2026-11-14T13:37	nuvem 0.01	claro 99%	gsd 4	ângulo 8	PSB.SD	sem acesso
+20261114_133638_72_254f	2026-11-14T13:36	nuvem 0	claro 99%	gsd 4	ângulo 8.6	PSB.SD	sem acesso
+20261114_133753_33_2579	2026-11-14T13:37	nuvem 0.01	claro 98%	gsd 4	ângulo 8	PSB.SD	sem acesso
+20261109_132719_42_2588	2026-11-09T13:27	nuvem 0.01	claro 98%	gsd 4.2	ângulo 10	PSB.SD	sem acesso
+20261109_134046_05_2560	2026-11-09T13:40	nuvem 0.02	claro 97%	gsd 3.9	ângulo 2.4	PSB.SD	sem acesso
+20261113_133312_72_25a3	2026-11-13T13:33	nuvem 0.02	claro 97%	gsd 4.1	ângulo 7.6	PSB.SD	sem acesso
+20261109_132717_00_2588	2026-11-09T13:27	nuvem 0.02	claro 97%	gsd 4.2	ângulo 10	PSB.SD	sem acesso
+20261115_144453_20_24da	2026-11-15T14:44	nuvem 0.02	claro 95%	gsd 3.4	ângulo 10	PSB.SD	sem acesso
+20261114_133710_76_2565	2026-11-14T13:37	nuvem 0	claro 94%	gsd 4	ângulo 9	PSB.SD	sem acesso
+20261109_142021_70_252e	2026-11-09T14:20	nuvem 0.05	claro 93%	gsd 3.8	ângulo 10	PSB.SD	sem acesso
+20261109_134043_95_2560	2026-11-09T13:40	nuvem 0.06	claro 92%	gsd 3.9	ângulo 2.4	PSB.SD	sem acesso
+20261109_134041_86_2560	2026-11-09T13:40	nuvem 0.06	claro 91%	gsd 3.9	ângulo 2.4	PSB.SD	sem acesso
+20261115_144451_30_24da	2026-11-15T14:44	nuvem 0.13	claro 81%	gsd 3.4	ângulo 10	PSB.SD	sem acesso
+20261105_142356_72_24e9	2026-11-05T14:23	nuvem 0.17	claro 75%	gsd 3.8	ângulo 10	PSB.SD	sem acesso
+20261105_142358_89_24e9	2026-11-05T14:23	nuvem 0.2	claro 71%	gsd 3.8	ângulo 10	PSB.SD	sem acesso
+   com acesso: 0
+== depois SkySatCollect: 0 cenas

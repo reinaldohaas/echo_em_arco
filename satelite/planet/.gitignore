@@ -1,0 +1,8 @@
+# Imagens Planet têm licença que não permite redistribuição: ficam só na máquina local.
+*.tif
+*.tiff
+*.zip
+*.json
+!*.geojson
+*.xml
+*.kmz

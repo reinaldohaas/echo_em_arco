@@ -1,0 +1,28 @@
+{
+ "datas": {
+  "antes": "2026-10-20",
+  "depois": "2026-11-12"
+ },
+ "km_oeste_leste": [
+  -8.5,
+  13.0
+ ],
+ "km_sul_norte": [
+  -2.0,
+  4.0
+ ],
+ "aeroporto_km": [
+  0.0,
+  0.5
+ ],
+ "faixa_km_norte": [
+  0.4,
+  1.2
+ ],
+ "inclinacao_reta": 0.0074,
+ "pixels": [
+  2150,
+  600
+ ],
+ "res_m": 10.0
+}
