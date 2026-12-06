@@ -471,7 +471,7 @@
       </div>
       <h1>Microexplosão ou tornado em Chapecó?</h1>
       <p class="hero-sub">
-        Ventos de 126 km/h destruíram hangares e telhados na manhã de 4 de novembro de 2026, e a Defesa Civil confirmou tornado. Os dados brutos do radar e do GOES-19 favorecem uma microexplosão dentro de uma linha em arco, mas um sinal sobre o aeroporto segue sem explicação, e só o levantamento de danos fecha o caso. Horários locais (UTC−3).
+        Ventos de 126 km/h destruíram hangares e telhados na manhã de 4 de novembro de 2026, e a Defesa Civil confirmou tornado. Os dados brutos do radar e do GOES-19 favorecem uma microexplosão dentro de uma linha em arco, mas um sinal sobre o aeroporto segue sem explicação, e só o levantamento de danos fecha o caso. As imagens do Sentinel-2 mostram uma faixa de mata derrubada de cerca de 0,6 km de largura: larga para um tornado fraco, compatível com rajadas descendentes. Horários locais (UTC−3).
       </p>
 
       <div class="kpi-grid">
@@ -494,6 +494,11 @@
           <div class="kpi-label">Rajada noticiada</div>
           <div class="kpi-val">126 km/h</div>
           <div class="kpi-desc">35 m/s. Falta a direção de queda em campo</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Faixa de dano, Sentinel-2</div>
+          <div class="kpi-val">~0,6 km</div>
+          <div class="kpi-desc">Contínua por ≥ 6 km; 42% da mata da faixa derrubada, contra 0,6% fora. <a href="#satelite" style="color:var(--cyan);">Antes e depois</a></div>
         </div>
       </div>
     </header>
@@ -668,8 +673,9 @@
           <tr><td><strong>Chuva perto do solo</strong></td><td>Z com CC ≥ 0,90: 58, 59,5 e 58 dBZ na camada mais baixa; em 2–3 km cai de 63,5 para 57 dBZ</td><td>Apoio fraco; não há descida nítida de um máximo</td></tr>
           <tr><td><strong>Vento atrás da linha</strong></td><td>27 m/s a 130 m; 18 m/s a 810 m, às 10:30</td><td>Compatível com saída de ar; só uma varredura e só a componente radial</td></tr>
           <tr><td><strong>Cisalhamento</strong></td><td>Às 10:30, em 2 km e sem <em>gates</em> dobrados, fica entre os maiores da varredura até ~0,7 km acima do radar; não se mantém às 10:24 nem às 10:36</td><td>Sinal localizado, mas ambíguo: radar único não separa rotação de cisalhamento</td></tr>
-          <tr><td><strong>CC anômalo</strong></td><td>CC ≈ 0,74, ZDR ≈ 0 e KDP baixo; só neste núcleo, entre 45 com Z ≥ 55 dBZ</td><td><strong>Principal pendência:</strong> granizo em fusão ou detritos. Detritos não são argumento contra microexplosão, pois vento linear forte também pode erguê-los.</td></tr>
-          <tr><td><strong>Danos</strong></td><td>Sem levantamento da direção de queda</td><td>Teste que falta para decidir</td></tr>
+          <tr><td><strong>CC anômalo</strong></td><td>CC ≈ 0,74, ZDR ≈ 0 e KDP baixo; só neste núcleo, entre 45 com Z ≥ 55 dBZ</td><td><strong>Principal pendência:</strong> granizo em fusão ou detritos. Detritos não são argumento contra microexplosão, pois vento linear forte também pode erguê-los. A assinatura acompanha a área construída, não a mata, e às 10:30 se espalha por ~4 km na frente do núcleo: um campo largo, não uma bolha presa a um vórtice.</td></tr>
+          <tr><td><strong>Faixa de dano</strong></td><td>Sentinel-2: faixa contínua de ~0,6 km por ≥ 6 km, 0,4–1,2 km ao norte da trilha do radar; 42% da mata da faixa derrubada, contra 0,6% fora. Dano leve, da ordem de EF1</td><td>Dano de vento, não colheita. Um tornado com essa largura seria, em média, forte (Brooks, 2004) e exigiria a supercélula que o radar não mostra; rajadas descendentes podem ter essa largura. Favorece vento descendente</td></tr>
+          <tr><td><strong>Direção de queda</strong></td><td>Sem levantamento; 10 m de resolução não mostram árvores</td><td>Teste que falta para decidir</td></tr>
         </tbody>
       </table>
     </section>
@@ -751,12 +757,65 @@
       </div>
     </section>
 
+    <!-- QUADRO 5: SATÉLITE, ANTES E DEPOIS -->
+    <section class="section-card" id="satelite">
+      <div class="section-header">
+        <div class="section-title">
+          <i class="fa-solid fa-satellite" style="color: var(--emerald);"></i>
+          <span>5. O rastro visto do espaço: antes e depois</span>
+        </div>
+        <span class="badge badge-emerald">Sentinel-2 · 10 m</span>
+      </div>
+      <p style="margin-bottom:1rem; color:#cbd5e1;">Imagens originais do Sentinel-2, sem processamento além do realce de cor, de 20 de outubro (antes) e 12 de novembro de 2026 (depois), anteriores ao vendaval de 20 de novembro. Arraste o controle para comparar. Na falsa-cor, a vegetação aparece em vermelho; a mata derrubada fica clara e esverdeada. O recorte vai de 8,5 km a oeste a 13 km a leste do aeroporto, com o norte para cima.</p>
+      <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.7rem; align-items:center;">
+        <button class="btn-pill active" id="btnFalsa" onclick="trocarComposicao('falsa')">Falsa-cor (infravermelho)</button>
+        <button class="btn-pill" id="btnCor" onclick="trocarComposicao('cor')">Cor natural</button>
+        <label style="display:inline-flex; gap:0.4rem; align-items:center; color:#cbd5e1; font-size:0.85rem; margin-left:0.6rem;"><input type="checkbox" id="chkFaixa" checked onchange="document.getElementById('guiaFaixa').style.display = this.checked ? 'block' : 'none'"> Mostrar faixa e aeroporto</label>
+      </div>
+      <div id="comparador" style="position:relative; width:100%; aspect-ratio:2150/600; border:1px solid var(--border-subtle); border-radius:10px; overflow:hidden; background:#000; touch-action:none;">
+        <img id="imgDepois" src="assets/sentinel2/falsa_depois.jpg" alt="Sentinel-2, 12/11/2026, depois do evento" style="position:absolute; inset:0; width:100%; height:100%; display:block;" />
+        <img id="imgAntes" src="assets/sentinel2/falsa_antes.jpg" alt="Sentinel-2, 20/10/2026, antes do evento" style="position:absolute; inset:0; width:100%; height:100%; display:block; clip-path:inset(0 50% 0 0);" />
+        <div id="guiaFaixa" style="position:absolute; inset:0; pointer-events:none;">
+          <svg viewBox="0 0 2150 600" preserveAspectRatio="none" style="position:absolute; inset:0; width:100%; height:100%;">
+            <line x1="0" y1="366.3" x2="2150" y2="350.4" stroke="#facc15" stroke-width="2" stroke-dasharray="14 10" vector-effect="non-scaling-stroke"/>
+            <line x1="0" y1="286.3" x2="2150" y2="270.4" stroke="#facc15" stroke-width="2" stroke-dasharray="14 10" vector-effect="non-scaling-stroke"/>
+            <line x1="0" y1="406.3" x2="2150" y2="390.4" stroke="#f43f5e" stroke-width="2" stroke-dasharray="6 8" vector-effect="non-scaling-stroke"/>
+          </svg>
+          <div style="position:absolute; left:39.5%; top:58.3%; transform:translate(-50%,-50%); color:#facc15; font-size:1.3rem; text-shadow:0 0 4px #000;">★</div>
+          <div style="position:absolute; left:41%; top:61%; color:#fff; font:600 0.72rem 'JetBrains Mono',monospace; text-shadow:0 0 4px #000;">Aeroporto</div>
+          <div style="position:absolute; left:1%; top:27%; color:#facc15; font:600 0.72rem 'JetBrains Mono',monospace; text-shadow:0 0 4px #000;">faixa: 0,4–1,2 km ao norte da trilha</div>
+          <div style="position:absolute; left:1%; top:72%; color:#fda4af; font:600 0.72rem 'JetBrains Mono',monospace; text-shadow:0 0 4px #000;">trilha do radar (núcleo, 10:24–10:36)</div>
+        </div>
+        <div id="divisor" style="position:absolute; top:0; bottom:0; left:50%; width:3px; background:#fff; box-shadow:0 0 6px #000; pointer-events:none;"></div>
+        <div style="position:absolute; top:8px; left:10px; background:rgba(7,10,18,0.8); padding:2px 8px; border-radius:6px; font:700 0.78rem 'JetBrains Mono',monospace;">ANTES · 20/10</div>
+        <div style="position:absolute; top:8px; right:10px; background:rgba(7,10,18,0.8); padding:2px 8px; border-radius:6px; font:700 0.78rem 'JetBrains Mono',monospace;">DEPOIS · 12/11</div>
+        <input type="range" id="slComparador" min="0" max="100" value="50" aria-label="Posição do divisor entre antes e depois" style="position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:ew-resize; margin:0;" oninput="moverDivisor(this.value)" />
+      </div>
+      <div style="position:relative; height:1.2rem; font:500 0.75rem 'JetBrains Mono',monospace; color:var(--text-muted); margin-top:0.25rem;"><span style="position:absolute; left:2.3%; transform:translateX(-50%);">−8</span><span style="position:absolute; left:20.9%; transform:translateX(-50%);">−4</span><span style="position:absolute; left:39.5%; transform:translateX(-50%);">0</span><span style="position:absolute; left:58.1%; transform:translateX(-50%);">+4</span><span style="position:absolute; left:76.7%; transform:translateX(-50%);">+8</span><span style="position:absolute; left:95.3%; transform:translateX(-50%);">+12</span></div>
+      <div style="text-align:center; font:500 0.75rem 'JetBrains Mono',monospace; color:var(--text-muted);">km a leste do aeroporto</div>
+      <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); margin-top:1.2rem;">
+        <div class="gallery-item">
+          <a href="assets/sentinel2/analise_ndvi.png" target="_blank" rel="noopener"><img src="assets/sentinel2/analise_ndvi.png" alt="Falsa-cor antes e depois, diferença de NDVI e perfil transversal à trilha" loading="lazy" /></a>
+          <div class="gallery-caption"><strong>Análise.</strong> (a, b) Falsa-cor antes e depois; (c) diferença de NDVI, em branco onde há nuvem; (d) porcentagem de pixels com ΔNDVI &lt; −0,15 em faixas paralelas à trilha do radar. O eixo da faixa fica a 0,75–0,95 km ao norte da trilha, com cerca de 0,6 km de largura a meia altura.</div>
+        </div>
+        <div class="theory-card" style="padding:1.1rem 1.2rem;">
+          <h3><i class="fa-solid fa-tree"></i> Mata derrubada, não colheita</h3>
+          <p>Colheita e preparo do solo também derrubam o NDVI, mas não derrubam mata. Separando a mata (NDVI ≥ 0,80 numa cena PlanetScope de 27/10), 42% dela perdeu mais de 0,15 de NDVI dentro da faixa, entre 8 e 1 km a oeste do aeroporto, contra 0,6% fora. É dano de vento.</p>
+          <h3 style="margin-top:0.9rem;"><i class="fa-solid fa-ruler-horizontal"></i> O que a largura diz</h3>
+          <p>A forma contínua lembra os rastros de tornado mapeados no sul do Brasil (Lopes e Nascimento, 2024). Mas, em média, a largura de um tornado cresce com a intensidade (Brooks, 2004): 0,6 km de dano contínuo indicaria um tornado forte, que exigiria a supercélula ausente no radar. O dano visto é leve, da ordem de EF1, e rajadas descendentes podem ter essa largura. A faixa favorece vento descendente; só a direção de queda decide.</p>
+          <h3 style="margin-top:0.9rem;"><i class="fa-solid fa-house-crack"></i> Onde o radar viu detritos</h3>
+          <p>A assinatura de CC baixo acompanha a área construída, não a mata derrubada, e às 10:30 se espalha de 0,3 km ao sul a 3,5 km ao norte da trilha, na frente do núcleo. Telhas de fibrocimento erguidas pela rajada explicam o sinal. <a href="radar/figuras/detritos_radar.kmz" download style="color:var(--cyan);"><i class="fa-solid fa-download"></i> KMZ dos gates para o Google Earth</a></p>
+        </div>
+      </div>
+      <p style="margin-top:0.8rem; color:var(--text-muted); font-size:0.8rem;">Dados: Copernicus Sentinel-2 (ESA), catálogo Earth Search; recortes gerados por <code>satelite/sentinel2_web.py</code>. As cenas PlanetScope têm licença que não permite redistribuição e não aparecem aqui. As linhas da faixa são aproximadas.</p>
+    </section>
+
     <!-- QUADRO 5: REPORTAGENS -->
     <section class="section-card">
       <div class="section-header">
         <div class="section-title">
           <i class="fa-solid fa-newspaper" style="color: var(--rose);"></i>
-          <span>5. O que as reportagens mostram</span>
+          <span>6. O que as reportagens mostram</span>
         </div>
       </div>
       <p style="margin-bottom:1rem; color:#cbd5e1;">Os títulos são os das próprias reportagens. As imagens mostram a destruição, mas não são um levantamento: nenhuma direção de queda foi medida nesta análise, então elas não decidem entre as hipóteses.</p>
@@ -837,6 +896,18 @@
       const im = new Image();
       im.src = `assets/radar_frame_0${i}.png`;
       radarImgs.push(im);
+    }
+
+    function moverDivisor(v) {
+      document.getElementById('imgAntes').style.clipPath = `inset(0 ${100 - v}% 0 0)`;
+      document.getElementById('divisor').style.left = `${v}%`;
+    }
+
+    function trocarComposicao(tipo) {
+      document.getElementById('imgAntes').src = `assets/sentinel2/${tipo}_antes.jpg`;
+      document.getElementById('imgDepois').src = `assets/sentinel2/${tipo}_depois.jpg`;
+      document.getElementById('btnFalsa').classList.toggle('active', tipo === 'falsa');
+      document.getElementById('btnCor').classList.toggle('active', tipo === 'cor');
     }
 
     function seekMainVideo(sec) {

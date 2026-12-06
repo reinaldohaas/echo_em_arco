@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "faixa_oeste_aeroporto",
+        "descricao": "Faixa de dano vista no Sentinel-2 (8 km a oeste do aeroporto até 1,5 km a leste; 1,5 km ao sul a 3 km ao norte da reta do radar)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-52.745, -27.160], [-52.620, -27.160], [-52.620, -27.100], [-52.745, -27.100], [-52.745, -27.160]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "trilha_completa",
+        "descricao": "Trilha inteira do radar, incluindo a área urbana a leste (bairros citados pela Defesa Civil)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-52.780, -27.170], [-52.500, -27.170], [-52.500, -27.090], [-52.780, -27.090], [-52.780, -27.170]]]
+      }
+    }
+  ]
+}

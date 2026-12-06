@@ -10,7 +10,7 @@ Por isso, este checklist conta observações e as interpreta pelo que elas podem
 
 Pré-avaliação com radar, satélite, vídeos e fotos publicados. Vídeo e foto não substituem o levantamento de campo.
 
-**Resultado:** contando só dados observados, 12 itens favorecem vento linear e nenhum favorece tornado supercelular; 8 pesam contra ele, um deles forte (sem BWER). O CC anômalo e o cisalhamento são neutros. Nenhum item é decisivo, e vários não são independentes. A contagem não é uma probabilidade e não se aplica a tornado de sistema linear, que não é descartado.
+**Resultado:** contando só dados observados, 12 itens favorecem vento linear e nenhum favorece tornado supercelular; 9 pesam contra ele, um deles forte (sem BWER). O CC anômalo e o cisalhamento são neutros. Nenhum item é decisivo, e vários não são independentes. A contagem não é uma probabilidade e não se aplica a tornado de sistema linear, que não é descartado.
 
 **Esses itens não distinguem microexplosão de outros mecanismos de vento linear.** A literatura documenta vento linear severo em linha em arco ligado ao jato traseiro e a mesovórtices, sem exigir microexplosão (Atkins et al. 2005; Wakimoto et al. 2006b). O que apontaria diretamente para a descida, o item 9, é fraco.
 
@@ -38,7 +38,7 @@ Peso: **F** = forte, **M** = médio, **f** = fraco. Só o item 24 recebeu peso f
 | 3 | Vento severo por pelo menos ~1 min: destroços às 10:30:31, palmeiras dobradas às 10:31:29 | Vídeo | a favor M | contra M | Vento danoso de macroexplosão dura 2–5 min (NWS). A 40 m/s, 1 min equivale a ~2,4 km. A câmera não mede vento |
 | 4 | Palmeiras dobradas para o mesmo lado de 10:31:14 a 10:31:29 | Vídeo | a favor f | contra f | Só ~15 s, numa câmera. A direção do vento segue a dos danos só de forma indireta |
 | 5 | Dano espalhado em volta do aeroporto; carros ainda em fileiras e muitas árvores de pé | Drone | a favor M | contra f | Compatível com faixa larga de vento linear (Atkins et al. 2005). Imagens oblíquas e amostradas |
-| 6 | Centros dos bairros citados distam ~1,5 km na direção norte-sul | Mapa | a favor f | — | Centro de bairro não é largura da faixa de danos |
+| 6 | Faixa de dano contínua, com ~0,6 km de largura a meia altura (perda em mata de 0,4 a 1,2 km ao norte da reta do radar), por pelo menos 6 km a oeste do aeroporto; na mata, 42% dos pixels da faixa perderam NDVI, contra 0,6% fora dela | Sentinel-2 e PlanetScope (`satelite/sentinel2_rastro.py`, `satelite/planet/planet_floresta.py`) | a favor f | contra f | A forma contínua lembra os rastros de tornado do sul do Brasil (Lopes e Nascimento 2024), mas a largura pesa mais: em média, a largura da trilha cresce com a intensidade (Brooks 2004), e 0,6 km de dano contínuo indicaria tornado forte, que exigiria a estrutura supercelular ausente (itens 24, 25 e 27). O dano visto é da ordem de EF1 (item 19), e tornados de sistemas lineares tendem a ser fracos (Trapp et al. 2005). Rajadas descendentes podem ter essa largura. Peso fraco: a largura depende do limiar de NDVI, e 10 m de resolução não mostram o sentido de queda. Substitui a distância entre centros de bairros, que não media a largura da faixa |
 | 7 | Bairros citados ficam a leste do aeroporto, alinhados com o núcleo do radar | Mapa e radar | — | — | Confirma a trilha, não o mecanismo |
 | 8 | Coluna de ZDR às 10:12–10:18 e topos mais frios até 10:20 | Radar e satélite | — | — | Indica corrente ascendente forte (Kumjian e Ryzhkov 2008, citação indireta). *Overshoots* se associam tanto a vento danoso quanto a tornados (Bedka et al. 2010). Antes era a favor de L; agora é neutro |
 | 9 | Z perto do solo: 58, 59,5 e 58 dBZ com CC ≥ 0,90 | Radar | a favor f | — | Microexplosão úmida tem refletividade alta (Atkins e Wakimoto 1991), mas não há descida nítida de um máximo |
@@ -65,7 +65,7 @@ Peso: **F** = forte, **M** = médio, **f** = fraco. Só o item 24 recebeu peso f
 | Contagem (só dados: itens 1–13 e 24–27) | A favor | Contra |
 |---|---|---|
 | **L** | 12 (3 M, 9 f) | 0 |
-| **T** | 0 | 8 (1 F, 1 M, 6 f) |
+| **T** | 0 | 9 (1 F, 1 M, 7 f) |
 
 Os itens 14 a 17 ficam fora da contagem porque são relatos ou avaliações sem dados publicados. Os itens 24 a 27 foram classificados pelo autor a favor de L e contra T, com peso fraco, exceto o item 24, forte contra T; não são independentes entre si nem do item 12. A contagem não se aplica a S: a ausência de supercélula, gancho e BWER não pesa contra um tornado de sistema linear. O item 28 é taxa de base, não dado do evento, e fica fora da contagem; ele favorece vento linear sobre S antes de olhar os dados deste caso. Os itens 1 a 6 são observações visuais, sem medida de vento. Os pesos são julgamento meu, aplicado à literatura citada.
 
@@ -82,7 +82,7 @@ Os 28 aspectos valem para todas as hipóteses. Cada linha tem um estado em cada 
 | 3 | Vento severo por ~1 min | contra M | contra M | a favor M | a favor M | a favor M |
 | 4 | Palmeiras para o mesmo lado | contra f | contra f | a favor f | a favor f | a favor f |
 | 5 | Dano espalhado, carros em fileiras | contra f | contra f | a favor M | a favor M | a favor M |
-| 6 | Bairros a ~1,5 km em N-S | — | — | a favor f | a favor f | a favor f |
+| 6 | Faixa de dano de ~0,6 km, contínua | contra f | contra f | a favor f | a favor f | a favor f |
 | 7 | Bairros alinhados com o núcleo | — | — | — | — | — |
 | 8 | Coluna de ZDR e topos frios | — | — | — | — | — |
 | 9 | Z de ~58 dBZ perto do solo | — | — | a favor f | a favor f | a favor f |
@@ -108,18 +108,19 @@ Os 28 aspectos valem para todas as hipóteses. Cada linha tem um estado em cada 
 
 | Hipótese | A favor | Contra | Neutros | Fora | Faltam | Total |
 |---|---|---|---|---|---|---|
-| **T** | 0 | 8 (1 F, 1 M, 6 f) | 12 | 5 | 3 | 28 |
-| **S** | 5 (5 f) | 4 (1 M, 3 f) | 11 | 5 | 3 | 28 |
+| **T** | 0 | 9 (1 F, 1 M, 7 f) | 11 | 5 | 3 | 28 |
+| **S** | 5 (5 f) | 5 (1 M, 4 f) | 10 | 5 | 3 | 28 |
 | **M** | 12 (3 M, 9 f) | 0 | 8 | 5 | 3 | 28 |
 | **TM** | 7 (3 M, 4 f) | 5 (2 F, 3 f) | 8 | 5 | 3 | 28 |
 | **SM** | 12 (3 M, 9 f) | 1 (1 f) | 7 | 5 | 3 | 28 |
 
-**Leitura:** T e TM têm um requisito sem apoio, a supercélula, que o radar não mostra. M e SM ficam praticamente empatadas: só o item 1 as separa, com peso fraco. Os dados atuais não distinguem microexplosão pura de microexplosão com tornado de SCM embutido.
+**Leitura:** T e TM têm um requisito sem apoio, a supercélula, que o radar não mostra. M e SM ficam praticamente empatadas: só o item 1 as separa, com peso fraco. A largura da faixa (item 6) favorece vento descendente e pesa contra T e S. Os dados atuais não distinguem microexplosão pura de microexplosão com tornado de SCM embutido.
 
 - **Requisitos:** T e TM dependem de supercélula, não demonstrada. Nenhum requisito de M ou S está provado: a escala de microexplosão (< 4 km) e o vórtice na superfície seguem sem medida direta. Um misto só pode ser tão provável quanto o menos provável dos seus requisitos.
 - **Mistos:** a contagem não penaliza complexidade: SM soma as evidências de M e S sem registrar que precisa das duas no mesmo lugar e hora. Isso não é impossível (Atkins et al. 2005).
 - **M e L:** a coluna M herda a classificação de vento linear, que inclui macroexplosão e jato traseiro. Isso favorece M mais do que os dados demonstram; o item mais direto, o 9, é fraco, e a escala de menos de 4 km não foi demonstrada.
 - **Fora e faltantes:** os itens 14 a 17 e 28 ficam fora; os itens 20, 21 e 23 faltam. O item 28 é taxa de base e favorece M sobre S antes de olhar o caso.
+- **Item 13 (CC anômalo):** continua neutro. A assinatura acompanha a área construída, não a mata derrubada (`radar/detritos_por_trecho.py`), o que reforça que são detritos; e a altura dos fragmentos (~0,9 km acima do solo) pede corrente ascendente forte perto do solo. Essa corrente pode ser um vórtice ou a frente de rajada da própria linha, por isso o item não separa as hipóteses. Às 13:30 UTC, os gates ficam na borda dianteira do núcleo e se espalham de 0,3 km ao sul a ~3,5 km ao norte da reta: um campo largo, não uma bolha compacta presa a um vórtice (`radar/detritos_kmz.py`, `radar/figuras/detritos_radar.kmz`).
 - **O que separa M de SM:** a direção de queda (item 20): divergência geral, com ou sem faixa estreita convergente dentro dela (NWS 2007).
 
 ## O que foi visto em cada vídeo
@@ -164,6 +165,8 @@ Não assisti a todos os vídeos publicados. Algum outro pode mostrar um funil.
 - NWS Grand Rapids, 2007: [Storm Damage Survey Training](https://www.weather.gov/media/grr/brochures/INVEST2007.pdf). Material de treinamento, não artigo.
 - Environment and Climate Change Canada (ECCC): [guia de indicadores da escala EF, edifícios metálicos](https://www.canada.ca/en/environment-climate-change/services/seasonal-weather-hazards/publications/enhanced-fujita-scale-damage-indicators/chapter-21.html).
 - Rodríguez, O., et al.: [resposta aos revisores](https://nhess.copernicus.org/preprints/nhess-2019-294/nhess-2019-294-AR1.pdf) do manuscrito sobre levantamento de danos de vento (*NHESS*). Documento de revisão; resume Bech et al. (2009).
+
+- Brooks, H. E., 2004: On the relationship of tornado path length and width to intensity. *Wea. Forecasting*, 19, 310–319. Citado de memória; conferir volume e páginas.
 
 - Ashley, W. S., A. M. Haberlie e J. Strohm, 2019: A climatology of quasi-linear convective systems and their hazards in the United States. *Wea. Forecasting*. [PDF](https://chubasco.niu.edu/pubs/Ashley%20et%20al.%202019%20WAF.pdf). Tabela 2 e seções de vento e tornado conferidas.
 

@@ -8,7 +8,7 @@ Análise preliminar do evento de 4 de novembro de 2026, com volumes brutos do ra
 
 **Hipótese principal: microexplosão dentro de uma linha em arco. O caso não está fechado.** A Defesa Civil confirmou tornado. Estes dados pesam contra tornado supercelular, sobretudo pela ausência de BWER, mas não permitem descartar tornado de sistema linear. O teste que falta é o levantamento da direção de queda em campo.
 
-Vídeos e fotos publicados, com a contagem a favor e contra cada hipótese, estão em [`CHECKLIST_HIPOTESES.md`](CHECKLIST_HIPOTESES.md). Contando só dados observados e aplicando a literatura citada, 12 itens favorecem vento linear e nenhum favorece tornado supercelular, com o CC anômalo e o cisalhamento neutros. Nenhum é decisivo, e esses itens não distinguem microexplosão de outros mecanismos de vento linear. Ainda faltam a direção de queda e a série de vento durante a passagem.
+Vídeos e fotos publicados, com a contagem a favor e contra cada hipótese, estão em [`CHECKLIST_HIPOTESES.md`](CHECKLIST_HIPOTESES.md). Contando só dados observados e aplicando a literatura citada, 12 itens favorecem vento linear e nenhum favorece tornado supercelular, que tem 9 contra; a largura da faixa de dano vista no Sentinel-2 e no PlanetScope (~0,6 km, com dano leve) entra a favor de vento descendente. O CC anômalo e o cisalhamento são neutros. Nenhum é decisivo, e esses itens não distinguem microexplosão de outros mecanismos de vento linear. Ainda faltam a direção de queda e a série de vento durante a passagem.
 
 | Contagem | A favor | Contra |
 |---|---|---|
