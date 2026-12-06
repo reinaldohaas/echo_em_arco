@@ -764,35 +764,44 @@
           <i class="fa-solid fa-satellite" style="color: var(--emerald);"></i>
           <span>5. O rastro visto do espaço: antes e depois</span>
         </div>
-        <span class="badge badge-emerald">Sentinel-2 · 10 m</span>
+        <span class="badge badge-emerald">Sentinel-2 · 10 m · PlanetScope · 3 m</span>
       </div>
-      <p style="margin-bottom:1rem; color:#cbd5e1;">Imagens originais do Sentinel-2, sem processamento além do realce de cor, de 20 de outubro (antes) e 12 de novembro de 2026 (depois), anteriores ao vendaval de 20 de novembro. Arraste o controle para comparar. Na falsa-cor, a vegetação aparece em vermelho; a mata derrubada fica clara e esverdeada. O recorte vai de 8,5 km a oeste a 13 km a leste do aeroporto, com o norte para cima.</p>
-      <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.7rem; align-items:center;">
+      <p style="margin-bottom:1rem; color:#cbd5e1;">Imagens originais do Sentinel-2, sem processamento além do realce de cor, de 20 de outubro (antes) e 12 de novembro de 2026 (depois), anteriores ao vendaval de 20 de novembro. Arraste o controle para comparar e use os botões de aproximação para ver os trechos na resolução real. Para o lado de antes há também uma cena PlanetScope de 27 de outubro, com pixel de 3 m; não há cena PlanetScope depois do evento disponível, então o lado de depois é sempre o Sentinel-2. Na falsa-cor, a vegetação aparece em vermelho; a mata derrubada fica clara e esverdeada. O recorte vai de 8,5 km a oeste a 13 km a leste do aeroporto, com o norte para cima.</p>
+      <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem; align-items:center;">
         <button class="btn-pill active" id="btnFalsa" onclick="trocarComposicao('falsa')">Falsa-cor (infravermelho)</button>
         <button class="btn-pill" id="btnCor" onclick="trocarComposicao('cor')">Cor natural</button>
-        <label style="display:inline-flex; gap:0.4rem; align-items:center; color:#cbd5e1; font-size:0.85rem; margin-left:0.6rem;"><input type="checkbox" id="chkFaixa" checked onchange="document.getElementById('guiaFaixa').style.display = this.checked ? 'block' : 'none'"> Mostrar faixa e aeroporto</label>
+        <span style="color:var(--text-muted); font-size:0.8rem; margin-left:0.6rem;">Antes:</span>
+        <button class="btn-pill active" id="btnS2" onclick="trocarAntes('sentinel2')">Sentinel-2 20/10 (10 m)</button>
+        <button class="btn-pill" id="btnPlanet" onclick="trocarAntes('planet')">PlanetScope 27/10 (3 m)</button>
+        <label style="display:inline-flex; gap:0.4rem; align-items:center; color:#cbd5e1; font-size:0.85rem; margin-left:0.6rem;"><input type="checkbox" id="chkFaixa" checked onchange="['guiaFaixa','legendaFaixa'].forEach(i => document.getElementById(i).style.display = this.checked ? 'block' : 'none')"> Mostrar faixa e aeroporto</label>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.7rem; align-items:center;">
+        <span style="color:var(--text-muted); font-size:0.8rem;"><i class="fa-solid fa-magnifying-glass-plus"></i> Aproximar:</span>
+        <button class="btn-pill zoom-pill" data-zoom="mata" onclick="aproximar('mata')">Mata a oeste (−8 a −1 km)</button>
+        <button class="btn-pill zoom-pill" data-zoom="aero" onclick="aproximar('aero')">Aeroporto (−2 a +3 km)</button>
+        <button class="btn-pill zoom-pill" data-zoom="leste" onclick="aproximar('leste')">Bairros a leste (+2 a +9 km)</button>
+        <button class="btn-pill zoom-pill active" data-zoom="tudo" onclick="aproximar('tudo')">Recorte inteiro</button>
       </div>
       <div id="comparador" style="position:relative; width:100%; aspect-ratio:2150/600; border:1px solid var(--border-subtle); border-radius:10px; overflow:hidden; background:#000; touch-action:none;">
-        <img id="imgDepois" src="assets/sentinel2/falsa_depois.jpg" alt="Sentinel-2, 12/11/2026, depois do evento" style="position:absolute; inset:0; width:100%; height:100%; display:block;" />
-        <img id="imgAntes" src="assets/sentinel2/falsa_antes.jpg" alt="Sentinel-2, 20/10/2026, antes do evento" style="position:absolute; inset:0; width:100%; height:100%; display:block; clip-path:inset(0 50% 0 0);" />
-        <div id="guiaFaixa" style="position:absolute; inset:0; pointer-events:none;">
+        <div class="camada" style="position:absolute; inset:0;"><div class="vista" style="position:absolute;"><img id="imgDepois" src="assets/sentinel2/falsa_depois.jpg" alt="Sentinel-2, 12/11/2026, depois do evento" style="width:100%; height:100%; display:block;" /></div></div>
+        <div class="camada" id="camadaAntes" style="position:absolute; inset:0; clip-path:inset(0 50% 0 0);"><div class="vista" style="position:absolute;"><img id="imgAntes" src="assets/sentinel2/falsa_antes.jpg" alt="Sentinel-2, 20/10/2026, antes do evento" style="width:100%; height:100%; display:block;" /></div></div>
+        <div class="camada" id="guiaFaixa" style="position:absolute; inset:0; pointer-events:none;"><div class="vista" style="position:absolute;">
           <svg viewBox="0 0 2150 600" preserveAspectRatio="none" style="position:absolute; inset:0; width:100%; height:100%;">
             <line x1="0" y1="366.3" x2="2150" y2="350.4" stroke="#facc15" stroke-width="2" stroke-dasharray="14 10" vector-effect="non-scaling-stroke"/>
             <line x1="0" y1="286.3" x2="2150" y2="270.4" stroke="#facc15" stroke-width="2" stroke-dasharray="14 10" vector-effect="non-scaling-stroke"/>
             <line x1="0" y1="406.3" x2="2150" y2="390.4" stroke="#f43f5e" stroke-width="2" stroke-dasharray="6 8" vector-effect="non-scaling-stroke"/>
           </svg>
           <div style="position:absolute; left:39.5%; top:58.3%; transform:translate(-50%,-50%); color:#facc15; font-size:1.3rem; text-shadow:0 0 4px #000;">★</div>
-          <div style="position:absolute; left:41%; top:61%; color:#fff; font:600 0.72rem 'JetBrains Mono',monospace; text-shadow:0 0 4px #000;">Aeroporto</div>
-          <div style="position:absolute; left:1%; top:27%; color:#facc15; font:600 0.72rem 'JetBrains Mono',monospace; text-shadow:0 0 4px #000;">faixa: 0,4–1,2 km ao norte da trilha</div>
-          <div style="position:absolute; left:1%; top:72%; color:#fda4af; font:600 0.72rem 'JetBrains Mono',monospace; text-shadow:0 0 4px #000;">trilha do radar (núcleo, 10:24–10:36)</div>
-        </div>
+          <div style="position:absolute; left:40.2%; top:61%; color:#fff; font:600 0.72rem 'JetBrains Mono',monospace; text-shadow:0 0 4px #000;">Aeroporto</div>
+        </div></div>
+        <div id="legendaFaixa" style="position:absolute; left:10px; bottom:8px; background:rgba(7,10,18,0.8); padding:3px 8px; border-radius:6px; font:600 0.7rem 'JetBrains Mono',monospace; pointer-events:none;"><span style="color:#facc15;">- - faixa de dano, 0,4–1,2 km ao norte da trilha</span> &nbsp; <span style="color:#fda4af;">· · trilha do radar (núcleo, 10:24–10:36)</span></div>
         <div id="divisor" style="position:absolute; top:0; bottom:0; left:50%; width:3px; background:#fff; box-shadow:0 0 6px #000; pointer-events:none;"></div>
-        <div style="position:absolute; top:8px; left:10px; background:rgba(7,10,18,0.8); padding:2px 8px; border-radius:6px; font:700 0.78rem 'JetBrains Mono',monospace;">ANTES · 20/10</div>
-        <div style="position:absolute; top:8px; right:10px; background:rgba(7,10,18,0.8); padding:2px 8px; border-radius:6px; font:700 0.78rem 'JetBrains Mono',monospace;">DEPOIS · 12/11</div>
+        <div style="position:absolute; top:8px; left:10px; background:rgba(7,10,18,0.8); padding:2px 8px; border-radius:6px; font:700 0.78rem 'JetBrains Mono',monospace;" id="rotuloAntes">ANTES · 20/10 · Sentinel-2</div>
+        <div style="position:absolute; top:8px; right:10px; background:rgba(7,10,18,0.8); padding:2px 8px; border-radius:6px; font:700 0.78rem 'JetBrains Mono',monospace;">DEPOIS · 12/11 · Sentinel-2</div>
         <input type="range" id="slComparador" min="0" max="100" value="50" aria-label="Posição do divisor entre antes e depois" style="position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:ew-resize; margin:0;" oninput="moverDivisor(this.value)" />
       </div>
-      <div style="position:relative; height:1.2rem; font:500 0.75rem 'JetBrains Mono',monospace; color:var(--text-muted); margin-top:0.25rem;"><span style="position:absolute; left:2.3%; transform:translateX(-50%);">−8</span><span style="position:absolute; left:20.9%; transform:translateX(-50%);">−4</span><span style="position:absolute; left:39.5%; transform:translateX(-50%);">0</span><span style="position:absolute; left:58.1%; transform:translateX(-50%);">+4</span><span style="position:absolute; left:76.7%; transform:translateX(-50%);">+8</span><span style="position:absolute; left:95.3%; transform:translateX(-50%);">+12</span></div>
-      <div style="text-align:center; font:500 0.75rem 'JetBrains Mono',monospace; color:var(--text-muted);">km a leste do aeroporto</div>
+      <div id="reguaKm" style="position:relative; height:1.2rem; font:500 0.75rem 'JetBrains Mono',monospace; color:var(--text-muted); margin-top:0.25rem;"></div>
+      <div style="text-align:center; font:500 0.75rem 'JetBrains Mono',monospace; color:var(--text-muted);">km a leste do aeroporto · pixel de 10 m (Sentinel-2) e 3 m (PlanetScope)</div>
       <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); margin-top:1.2rem;">
         <div class="gallery-item">
           <a href="assets/sentinel2/analise_ndvi.png" target="_blank" rel="noopener"><img src="assets/sentinel2/analise_ndvi.png" alt="Falsa-cor antes e depois, diferença de NDVI e perfil transversal à trilha" loading="lazy" /></a>
@@ -807,7 +816,7 @@
           <p>A assinatura de CC baixo acompanha a área construída, não a mata derrubada, e às 10:30 se espalha de 0,3 km ao sul a 3,5 km ao norte da trilha, na frente do núcleo. Telhas de fibrocimento erguidas pela rajada explicam o sinal. <a href="radar/figuras/detritos_radar.kmz" download style="color:var(--cyan);"><i class="fa-solid fa-download"></i> KMZ dos gates para o Google Earth</a></p>
         </div>
       </div>
-      <p style="margin-top:0.8rem; color:var(--text-muted); font-size:0.8rem;">Dados: Copernicus Sentinel-2 (ESA), catálogo Earth Search; recortes gerados por <code>satelite/sentinel2_web.py</code>. As cenas PlanetScope têm licença que não permite redistribuição e não aparecem aqui. As linhas da faixa são aproximadas.</p>
+      <p style="margin-top:0.8rem; color:var(--text-muted); font-size:0.8rem;">Dados: Copernicus Sentinel-2 (ESA), catálogo Earth Search; recortes gerados por <code>satelite/sentinel2_web.py</code>. Imagem PlanetScope © Planet Labs PBC, 27/10/2026, recorte gerado por <code>satelite/planet/planet_web.py</code>. As linhas da faixa são aproximadas.</p>
     </section>
 
     <!-- QUADRO 5: REPORTAGENS -->
@@ -899,12 +908,51 @@
     }
 
     function moverDivisor(v) {
-      document.getElementById('imgAntes').style.clipPath = `inset(0 ${100 - v}% 0 0)`;
+      document.getElementById('camadaAntes').style.clipPath = `inset(0 ${100 - v}% 0 0)`;
       document.getElementById('divisor').style.left = `${v}%`;
     }
 
+    // Janelas de aproximação em pixels da imagem (2150 × 600, 10 m por pixel; aeroporto em x = 850)
+    const JANELAS = {
+      tudo:  [0, 0, 2150, 600],
+      mata:  [50, 150, 700, 350],
+      aero:  [650, 150, 500, 350],
+      leste: [1050, 150, 700, 350]
+    };
+
+    function aproximar(nome) {
+      const [x0, y0, w, h] = JANELAS[nome];
+      document.getElementById('comparador').style.aspectRatio = `${w}/${h}`;
+      document.querySelectorAll('#comparador .vista').forEach(v => {
+        v.style.width = `${2150 / w * 100}%`;
+        v.style.height = `${600 / h * 100}%`;
+        v.style.left = `${-x0 / w * 100}%`;
+        v.style.top = `${-y0 / h * 100}%`;
+      });
+      document.querySelectorAll('.zoom-pill').forEach(b => b.classList.toggle('active', b.dataset.zoom === nome));
+      const passo = w > 1000 ? 4 : 1;
+      let html = '';
+      for (let km = -8; km <= 12; km += passo) {
+        const pos = ((8.5 + km) * 100 - x0) / w * 100;
+        if (pos >= 1 && pos <= 99) html += `<span style="position:absolute; left:${pos}%; transform:translateX(-50%);">${km > 0 ? '+' : km < 0 ? '−' : ''}${Math.abs(km)}</span>`;
+      }
+      document.getElementById('reguaKm').innerHTML = html;
+    }
+    aproximar('tudo');
+
+    let fonteAntes = 'sentinel2', composicao = 'falsa';
+
+    function trocarAntes(fonte) {
+      fonteAntes = fonte;
+      document.getElementById('imgAntes').src = `assets/${fonte}/${composicao}_antes.jpg`;
+      document.getElementById('rotuloAntes').textContent = fonte === 'planet' ? 'ANTES · 27/10 · PlanetScope' : 'ANTES · 20/10 · Sentinel-2';
+      document.getElementById('btnS2').classList.toggle('active', fonte === 'sentinel2');
+      document.getElementById('btnPlanet').classList.toggle('active', fonte === 'planet');
+    }
+
     function trocarComposicao(tipo) {
-      document.getElementById('imgAntes').src = `assets/sentinel2/${tipo}_antes.jpg`;
+      composicao = tipo;
+      document.getElementById('imgAntes').src = `assets/${fonteAntes}/${tipo}_antes.jpg`;
       document.getElementById('imgDepois').src = `assets/sentinel2/${tipo}_depois.jpg`;
       document.getElementById('btnFalsa').classList.toggle('active', tipo === 'falsa');
       document.getElementById('btnCor').classList.toggle('active', tipo === 'cor');
