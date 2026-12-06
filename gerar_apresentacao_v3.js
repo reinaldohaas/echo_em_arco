@@ -52,21 +52,21 @@ fonte(s, "Imagem: reprodução de reportagem em vídeo. Horários locais (UTC−
 
 // 2
 s = novo("Cinco hipóteses, com requisitos claros",
-  "São cinco hipóteses. T é o tornado supercelular. S é o tornado de sistema convectivo de mesoescala. M é a microexplosão. As duas últimas são condicionais: T M só ocorre se houver supercélula e microexplosão, e S M, se houver microexplosão e tornado de sistema convectivo. Um misto nunca é mais provável que o menos provável dos seus requisitos.");
-[["T", "Tornado supercelular", "Exige supercélula e tornado", COR.coral], ["S", "Tornado de SCM", "Exige vórtice na superfície, dentro do sistema convectivo", COR.ambar], ["M", "Microexplosão", "Exige saída de ar descendente com menos de 4 km", COR.ciano]].forEach((h, i) => {
+  "São cinco hipóteses. T é o tornado supercelular. S é o tornado de linha, dentro de um sistema convectivo quase linear, como a linha de instabilidade ou o eco em arco. M é a explosão descendente, ou microexplosão. As duas últimas são condicionais: T M só ocorre se houver supercélula e microexplosão, e S M, se houver microexplosão e tornado de linha. Um misto nunca é mais provável que o menos provável dos seus requisitos.");
+[["T", "Tornado supercelular", "Exige supercélula e tornado", COR.coral], ["S", "Tornado de QLCS", "Exige vórtice na superfície dentro da linha, sem supercélula", COR.ambar], ["M", "Explosão descendente", "Ar descendente que diverge no solo; microexplosão se < 4 km", COR.ciano]].forEach((h, i) => {
   const x = 0.5 + i * 4.17;
   cartao(s, x, 1.35, 3.99, 2.3);
   texto(s, h[0], { x: x + 0.25, y: 1.45, w: 1, h: 0.8, fontSize: 44, bold: true, color: h[3] });
   texto(s, h[1], { x: x + 0.25, y: 2.25, w: 3.5, h: 0.4, fontSize: 18, bold: true });
   texto(s, h[2], { x: x + 0.25, y: 2.68, w: 3.5, h: 0.85, fontSize: 15, color: COR.suave });
 });
-[["TM", "Só se houver supercélula e microexplosão"], ["SM", "Só se houver microexplosão e tornado de SCM"]].forEach((h, i) => {
+[["TM", "Só se houver supercélula e microexplosão"], ["SM", "Só se houver microexplosão e tornado de QLCS"]].forEach((h, i) => {
   const x = 0.5 + i * 6.25;
   cartao(s, x, 3.9, 6.08, 1.3);
   texto(s, h[0], { x: x + 0.25, y: 4.05, w: 1.3, h: 1, fontSize: 36, bold: true, color: COR.verde, valign: "middle" });
   texto(s, h[1], { x: x + 1.55, y: 4.05, w: 4.3, h: 1, fontSize: 18, valign: "middle" });
 });
-fonte(s, "SCM: sistema convectivo de mesoescala. Definições do autor.");
+fonte(s, "QLCS: sistema convectivo quase linear (linha de instabilidade ou eco em arco). Siglas deste trabalho; termos da literatura: Trapp et al. (2005), Fujita.");
 
 // 3
 s = novo("O radar mostra uma linha em arco",
@@ -151,14 +151,14 @@ fonte(s, "Ashley et al. (2019), tabela 2. Wakimoto (2001), indicado pelo autor p
 
 // 10
 s = novo("A contagem: M à frente, T sem apoio",
-  "Contando as evidências, o tornado supercelular tem zero a favor e nove contra. O misto com supercélula também depende de um requisito sem apoio. A microexplosão tem doze a favor e nenhum contra; o misto com tornado de sistema convectivo tem doze a favor e um contra. A largura da faixa de dano pesa contra os tornados e a favor do vento descendente. A contagem não é probabilidade: os pesos são julgamento, e vários itens não são independentes. As classificações de S, T M e S M ainda são preliminares.");
+  "Contando as evidências, o tornado supercelular tem zero a favor e nove contra. O misto com supercélula também depende de um requisito sem apoio. A microexplosão tem doze a favor e nenhum contra; o misto com tornado de linha tem doze a favor e um contra. A largura da faixa de dano pesa contra os tornados e a favor do vento descendente. A contagem não é probabilidade: os pesos são julgamento, e vários itens não são independentes. As classificações de S, T M e S M ainda são preliminares.");
 const cab = (t) => ({ text: t, options: { bold: true, color: COR.fundo, fill: { color: COR.ciano }, fontSize: 16, align: "left" } });
 const cel = (t, c, b) => ({ text: t, options: { color: c || COR.texto, bold: !!b, fill: { color: COR.painel }, fontSize: 16 } });
 s.addTable([
   [cab("Hipótese"), cab("A favor"), cab("Contra")],
   [cel("M: microexplosão", COR.texto, true), cel("12 (3 médios, 9 fracos)", COR.verde, true), cel("0", COR.verde, true)],
-  [cel("SM: microexplosão e tornado de SCM", COR.texto, true), cel("12 (3 médios, 9 fracos)", COR.verde), cel("1 (fraco)")],
-  [cel("S: tornado de SCM", COR.texto, true), cel("5 (fracos)"), cel("5 (1 médio, 4 fracos)")],
+  [cel("SM: microexplosão e tornado de QLCS", COR.texto, true), cel("12 (3 médios, 9 fracos)", COR.verde), cel("1 (fraco)")],
+  [cel("S: tornado de QLCS", COR.texto, true), cel("5 (fracos)"), cel("5 (1 médio, 4 fracos)")],
   [cel("TM: supercélula e microexplosão", COR.texto, true), cel("7 (3 médios, 4 fracos)"), cel("5 (2 fortes, 3 fracos)", COR.coral)],
   [cel("T: tornado supercelular", COR.texto, true), cel("0", COR.coral, true), cel("9 (1 forte, 1 médio, 7 fracos)", COR.coral, true)],
 ], { x: 0.5, y: 1.3, w: 12.33, colW: [5.33, 3.5, 3.5], rowH: 0.56, border: { type: "solid", color: COR.fundo, pt: 2 }, fontFace: "Arial", valign: "middle" });
@@ -167,7 +167,7 @@ fonte(s, "Dos 28 aspectos, 17 entram nesta contagem. S, TM e SM: classificação
 
 // 11
 s = novo("O que falta para encerrar o caso",
-  "O que separa microexplosão pura de microexplosão com tornado? Faltam três dados: a direção de queda das árvores e estruturas, o vento no aeroporto durante a passagem e o perfil de temperatura potencial equivalente. Até lá, a microexplosão é a hipótese principal, e o tornado de sistema convectivo não está descartado. Isto é ciência, não veredito: o código e os resultados estão no GitHub, para qualquer pessoa usar e refutar.");
+  "O que separa microexplosão pura de microexplosão com tornado? Faltam três dados: a direção de queda das árvores e estruturas, o vento no aeroporto durante a passagem e o perfil de temperatura potencial equivalente. Até lá, a microexplosão é a hipótese principal, e o tornado de linha não está descartado. Isto é ciência, não veredito: o código e os resultados estão no GitHub, para qualquer pessoa usar e refutar.");
 [["1", "Direção de queda", "Árvores e estruturas, georreferenciadas ao longo da trilha", COR.ambar], ["2", "Vento no aeroporto", "Série de vento e pressão durante a passagem", COR.ciano], ["3", "Perfil de θe", "Sondagem ou reanálise do dia", COR.verde]].forEach((h, i) => {
   const x = 0.5 + i * 4.17;
   cartao(s, x, 1.35, 3.99, 2.55);

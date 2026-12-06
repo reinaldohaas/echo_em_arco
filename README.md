@@ -13,7 +13,7 @@ Vídeos e fotos publicados, com a contagem a favor e contra cada hipótese, est�
 | Contagem | A favor | Contra |
 |---|---|---|
 | Vento linear | 12 (3 médios, 9 fracos) | 0 |
-| Tornado supercelular | 0 | 8 (1 forte, 1 médio, 6 fracos) |
+| Tornado supercelular | 0 | 9 (1 forte, 1 médio, 7 fracos) |
 
 Os pesos são julgamento e vários itens não são independentes. Tornado de sistema linear fica fora da contagem. Como taxa de base, Ashley et al. (2019) atribuem a sistemas lineares nos EUA ~15 relatos de vento severo por relato de tornado, mas ~2 por 1 em vento significativo; isso não é observação deste caso nem contagem de microexplosões.
 

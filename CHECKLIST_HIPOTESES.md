@@ -18,10 +18,12 @@ Pré-avaliação com radar, satélite, vídeos e fotos publicados. Vídeo e foto
 
 - **L. Vento linear:** *downburst* ou microexplosão, ou jato traseiro com mesovórtice.
 - **T. Tornado supercelular (definição do autor):** vórtice na superfície, gerado por supercélula com mesociclone, causando os danos principais.
-- **S. Tornado de SCM:** vórtice na superfície dentro do sistema convectivo de mesoescala, sem supercélula. Fica fora da contagem principal e não é descartado por estes dados.
-- **M. Microexplosão:** saída de ar descendente com menos de 4 km; é o caso mais restrito de L.
+- **S. Tornado de QLCS:** vórtice na superfície dentro de um sistema convectivo quase linear (QLCS: linha de instabilidade ou eco em arco), sem supercélula. Fica fora da contagem principal e não é descartado por estes dados.
+- **M. Explosão descendente (microexplosão):** corrente descendente que diverge junto ao solo; chama-se microexplosão quando a saída tem menos de 4 km, escala não demonstrada neste caso. É o caso mais restrito de L.
 - **TM. Supercélula e microexplosão:** só pode ocorrer se houver supercélula e microexplosão (definição do autor).
-- **SM. Microexplosão e tornado de SCM:** só pode ocorrer se houver microexplosão e tornado de SCM (definição do autor).
+- **SM. Microexplosão e tornado de QLCS:** só pode ocorrer se houver microexplosão e tornado de QLCS (definição do autor).
+
+As siglas L, T, S, M, TM e SM são deste trabalho, não uma nomenclatura estabelecida. Os termos por trás delas são os da literatura: tornado de supercélula, tornado de QLCS (Trapp et al. 2005; Ashley et al. 2019) e explosão descendente (*downburst*), que inclui a microexplosão. TM e SM não têm nome próprio. A matriz se inspira na análise de hipóteses concorrentes (Heuer 1999).
 
 Uma combinação das duas fica fora da contagem porque nenhum dado aqui mostra um vórtice na superfície. Ela não é impossível: Atkins et al. (2005) documentam, na mesma linha em arco, uma faixa de vento linear de ~8 km por 50 km e cinco tornados F0–F1.
 
@@ -71,7 +73,7 @@ Os itens 14 a 17 ficam fora da contagem porque são relatos ou avaliações sem 
 
 ## Matriz das cinco hipóteses
 
-Os 28 aspectos valem para todas as hipóteses. Cada linha tem um estado em cada coluna, e cada hipótese soma 28. As colunas T e M repetem as colunas T e L do checklist; **S, TM e SM são proposta minha, a confirmar pelo autor**. Regra dos mistos, do autor: TM exige supercélula e microexplosão; SM exige microexplosão e tornado de SCM. Os itens a favor de M valem para os dois, porque M é requisito de ambos; o que nega um requisito pesa contra o misto.
+Os 28 aspectos valem para todas as hipóteses. Cada linha tem um estado em cada coluna, e cada hipótese soma 28. As colunas T e M repetem as colunas T e L do checklist; **S, TM e SM são proposta minha, a confirmar pelo autor**. Regra dos mistos, do autor: TM exige supercélula e microexplosão; SM exige microexplosão e tornado de QLCS. Os itens a favor de M valem para os dois, porque M é requisito de ambos; o que nega um requisito pesa contra o misto.
 
 "—" = observado, mas não separa; "fora" = relato sem dados publicados ou taxa de base; "falta" = dado ainda não disponível.
 
@@ -114,7 +116,7 @@ Os 28 aspectos valem para todas as hipóteses. Cada linha tem um estado em cada 
 | **TM** | 7 (3 M, 4 f) | 5 (2 F, 3 f) | 8 | 5 | 3 | 28 |
 | **SM** | 12 (3 M, 9 f) | 1 (1 f) | 7 | 5 | 3 | 28 |
 
-**Leitura:** T e TM têm um requisito sem apoio, a supercélula, que o radar não mostra. M e SM ficam praticamente empatadas: só o item 1 as separa, com peso fraco. A largura da faixa (item 6) favorece vento descendente e pesa contra T e S. Os dados atuais não distinguem microexplosão pura de microexplosão com tornado de SCM embutido.
+**Leitura:** T e TM têm um requisito sem apoio, a supercélula, que o radar não mostra. M e SM ficam praticamente empatadas: só o item 1 as separa, com peso fraco. A largura da faixa (item 6) favorece vento descendente e pesa contra T e S. Os dados atuais não distinguem microexplosão pura de microexplosão com tornado de QLCS embutido.
 
 - **Requisitos:** T e TM dependem de supercélula, não demonstrada. Nenhum requisito de M ou S está provado: a escala de microexplosão (< 4 km) e o vórtice na superfície seguem sem medida direta. Um misto só pode ser tão provável quanto o menos provável dos seus requisitos.
 - **Mistos:** a contagem não penaliza complexidade: SM soma as evidências de M e S sem registrar que precisa das duas no mesmo lugar e hora. Isso não é impossível (Atkins et al. 2005).
