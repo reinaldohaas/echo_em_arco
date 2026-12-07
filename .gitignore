@@ -13,6 +13,9 @@ radar/mi/
 radar/sg/
 satelite/dados_goes19/
 satelite/dados_goes19_vis/
+ambiente/dados_gfs/
+ambiente/wrf/era5/
+ambiente/dados_epagri/
 assets/jornais/
 assets/radar_4paineis_chapeco_1030.jpg
 assets/radar_bow_echo_topo_71c.jpg
@@ -50,3 +53,6 @@ assets/radar_v2/z.png
 **/chapeco_corte_vertical_rhi_1030.png
 
 satelite/figuras/zoom_*.png
+
+satelite/dados_goes19_tre/
+satelite/drone/

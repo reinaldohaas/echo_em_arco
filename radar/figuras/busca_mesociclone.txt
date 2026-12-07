@@ -1,0 +1,350 @@
+
+=== limiar 0.005 1/s, Vrot 15.0 m/s, vórtice somado: None
+1230 gates analisados 127036 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1236 gates analisados 134233 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1242 gates analisados 141020 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1248 gates analisados 148681 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1254 gates analisados 160319 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1300 gates analisados 167310 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1306 gates analisados 183185 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+     núcleo ciclônico: x -31 y -50 km, 3.2 km acima do radar, Vrot 15 m/s
+     núcleo ciclônico: x -51 y -28 km, 7.2 km acima do radar, Vrot 16 m/s
+1312 gates analisados 205716 | núcleos cicl./anticicl. 2 0 | colunas >= 3 km 0 0
+     núcleo ciclônico: x -20 y -44 km, 1.6 km acima do radar, Vrot 20 m/s
+     núcleo ciclônico: x -22 y -52 km, 1.9 km acima do radar, Vrot 19 m/s
+     núcleo ciclônico: x -23 y -54 km, 2.6 km acima do radar, Vrot 15 m/s
+     núcleo ciclônico: x -22 y -33 km, 1.7 km acima do radar, Vrot 19 m/s
+     núcleo ciclônico: x -22 y -43 km, 2.6 km acima do radar, Vrot 18 m/s
+     núcleo ciclônico: x -23 y -29 km, 1.9 km acima do radar, Vrot 18 m/s
+     núcleo ciclônico: x -22 y -42 km, 3.2 km acima do radar, Vrot 17 m/s
+     núcleo ciclônico: x -24 y -31 km, 2.6 km acima do radar, Vrot 18 m/s
+     núcleo ciclônico: x -26 y -33 km, 4.3 km acima do radar, Vrot 15 m/s
+     núcleo ciclônico: x -28 y -44 km, 6.9 km acima do radar, Vrot 16 m/s
+     núcleo ciclônico: x -37 y -26 km, 6.6 km acima do radar, Vrot 17 m/s
+     núcleo ciclônico: x -33 y -21 km, 6.8 km acima do radar, Vrot 17 m/s
+1318 gates analisados 240435 | núcleos cicl./anticicl. 12 0 | colunas >= 3 km 0 0
+     núcleo ciclônico: x -12 y -56 km, 2.0 km acima do radar, Vrot 17 m/s
+     núcleo ciclônico: x -11 y -44 km, 1.5 km acima do radar, Vrot 18 m/s
+     núcleo ciclônico: x -12 y -44 km, 2.0 km acima do radar, Vrot 21 m/s
+     núcleo ciclônico: x -12 y -55 km, 2.5 km acima do radar, Vrot 17 m/s
+     núcleo ciclônico: x -11 y -35 km, 1.6 km acima do radar, Vrot 22 m/s
+     núcleo ciclônico: x -22 y -18 km, 3.8 km acima do radar, Vrot 16 m/s
+     núcleo ciclônico: x -22 y -18 km, 4.7 km acima do radar, Vrot 22 m/s
+1324 gates analisados 266644 | núcleos cicl./anticicl. 7 0 | colunas >= 3 km 0 0
+     núcleo ciclônico: x -2 y -53 km, 1.8 km acima do radar, Vrot 16 m/s
+     núcleo ciclônico: x -3 y -47 km, 1.6 km acima do radar, Vrot 19 m/s
+     núcleo ciclônico: x -3 y -52 km, 2.4 km acima do radar, Vrot 17 m/s
+     núcleo ciclônico: x -0 y -29 km, 1.7 km acima do radar, Vrot 19 m/s
+     núcleo ciclônico: x 0 y -37 km, 2.1 km acima do radar, Vrot 19 m/s
+     núcleo ciclônico: x -1 y -42 km, 2.4 km acima do radar, Vrot 20 m/s
+     núcleo ciclônico: x -0 y -21 km, 1.6 km acima do radar, Vrot 16 m/s
+     núcleo ciclônico: x -3 y -46 km, 3.4 km acima do radar, Vrot 20 m/s
+     núcleo ciclônico: x -4 y -51 km, 3.7 km acima do radar, Vrot 16 m/s
+     núcleo ciclônico: x -3 y -45 km, 4.1 km acima do radar, Vrot 17 m/s
+     núcleo ciclônico: x -5 y -49 km, 4.5 km acima do radar, Vrot 16 m/s
+     núcleo ciclônico: x -2 y -22 km, 3.4 km acima do radar, Vrot 17 m/s
+     núcleo ciclônico: x -2 y -31 km, 4.6 km acima do radar, Vrot 18 m/s
+     núcleo ciclônico: x -3 y -22 km, 5.1 km acima do radar, Vrot 19 m/s
+     núcleo ciclônico: x -1 y -31 km, 7.2 km acima do radar, Vrot 19 m/s
+     núcleo ciclônico: x -4 y -21 km, 6.1 km acima do radar, Vrot 21 m/s
+1330 gates analisados 277213 | núcleos cicl./anticicl. 16 0 | colunas >= 3 km 2 0
+     núcleo ciclônico: x 10 y -38 km, 1.8 km acima do radar, Vrot 16 m/s
+     núcleo ciclônico: x 7 y -45 km, 2.1 km acima do radar, Vrot 17 m/s
+     núcleo ciclônico: x 7 y -46 km, 2.7 km acima do radar, Vrot 16 m/s
+     núcleo ciclônico: x 7 y -45 km, 3.4 km acima do radar, Vrot 15 m/s
+     núcleo ciclônico: x 6 y -53 km, 4.0 km acima do radar, Vrot 16 m/s
+     núcleo ciclônico: x 10 y -31 km, 3.3 km acima do radar, Vrot 16 m/s
+     núcleo ciclônico: x 9 y -20 km, 4.9 km acima do radar, Vrot 15 m/s
+1336 gates analisados 284103 | núcleos cicl./anticicl. 7 0 | colunas >= 3 km 0 0
+1342 gates analisados 324309 | núcleos cicl./anticicl. 0 1 | colunas >= 3 km 0 0
+1348 gates analisados 364362 | núcleos cicl./anticicl. 0 1 | colunas >= 3 km 0 0
+1354 gates analisados 375043 | núcleos cicl./anticicl. 0 2 | colunas >= 3 km 0 0
+
+ciclônico: 2 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+    1 13:30 x -1 y -30 km | 1.7-7.2 km | Vrot 19 m/s | cis 9.1e-3 | n 3 | aeroporto 21 km
+    1 13:30 x -2 y -21 km | 1.6-6.1 km | Vrot 21 m/s | cis 10.7e-3 | n 4 | aeroporto 12 km
+
+anticiclônico: 0 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+
+=== limiar 0.005 1/s, Vrot 15.0 m/s, vórtice somado: [20.0, 2.5, -60.0, -10.0]
+1230 gates analisados 127035 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1236 gates analisados 134229 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1242 gates analisados 141014 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1248 gates analisados 148640 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1254 gates analisados 160179 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1300 gates analisados 167255 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1306 gates analisados 183085 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1312 gates analisados 205668 | núcleos cicl./anticicl. 4 1 | colunas >= 3 km 0 0
+1318 gates analisados 240440 | núcleos cicl./anticicl. 16 2 | colunas >= 3 km 1 0
+1324 gates analisados 266640 | núcleos cicl./anticicl. 17 0 | colunas >= 3 km 1 0
+1330 gates analisados 277208 | núcleos cicl./anticicl. 16 0 | colunas >= 3 km 2 0
+1336 gates analisados 284113 | núcleos cicl./anticicl. 8 0 | colunas >= 3 km 1 0
+1342 gates analisados 324307 | núcleos cicl./anticicl. 6 1 | colunas >= 3 km 1 0
+1348 gates analisados 364356 | núcleos cicl./anticicl. 3 1 | colunas >= 3 km 0 0
+1354 gates analisados 374855 | núcleos cicl./anticicl. 3 2 | colunas >= 3 km 1 0
+
+ciclônico: 7 colunas, 2 trilhas com >= 2 volumes, 0 com >= 3
+    2 13:18 x -44 y -10 km | 1.9-7.4 km | Vrot 18 m/s | cis 8.0e-3 | n 4 | aeroporto 40 km
+    2 13:24 x -31 y -11 km | 1.6-6.9 km | Vrot 25 m/s | cis 11.1e-3 | n 9 | aeroporto 26 km
+    2 13:30 x -1 y -30 km | 1.7-7.2 km | Vrot 19 m/s | cis 9.1e-3 | n 3 | aeroporto 21 km
+    2 13:36 x 10 y -32 km | 3.3-7.0 km | Vrot 16 m/s | cis 6.5e-3 | n 2 | aeroporto 27 km
+    1 13:30 x -2 y -21 km | 1.6-6.1 km | Vrot 20 m/s | cis 10.6e-3 | n 4 | aeroporto 12 km
+    1 13:42 x 12 y -13 km | 1.7-7.0 km | Vrot 22 m/s | cis 9.6e-3 | n 6 | aeroporto 17 km
+    1 13:54 x 41 y -15 km | 1.6-7.7 km | Vrot 16 m/s | cis 7.0e-3 | n 3 | aeroporto 46 km
+
+anticiclônico: 0 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+
+=== limiar 0.005 1/s, Vrot 15.0 m/s, vórtice somado: [20.0, 2.5, -50.0, 20.0]
+1230 gates analisados 127035 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1236 gates analisados 134233 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1242 gates analisados 141010 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1248 gates analisados 148629 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1254 gates analisados 160294 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1300 gates analisados 167303 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1306 gates analisados 183203 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1312 gates analisados 205723 | núcleos cicl./anticicl. 2 0 | colunas >= 3 km 0 0
+1318 gates analisados 240440 | núcleos cicl./anticicl. 12 1 | colunas >= 3 km 0 0
+1324 gates analisados 266642 | núcleos cicl./anticicl. 7 0 | colunas >= 3 km 0 0
+1330 gates analisados 277217 | núcleos cicl./anticicl. 16 0 | colunas >= 3 km 2 0
+1336 gates analisados 284077 | núcleos cicl./anticicl. 6 0 | colunas >= 3 km 0 0
+1342 gates analisados 324291 | núcleos cicl./anticicl. 0 1 | colunas >= 3 km 0 0
+1348 gates analisados 364340 | núcleos cicl./anticicl. 0 1 | colunas >= 3 km 0 0
+1354 gates analisados 375049 | núcleos cicl./anticicl. 0 2 | colunas >= 3 km 0 0
+
+ciclônico: 2 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+    1 13:30 x -1 y -30 km | 1.7-7.2 km | Vrot 19 m/s | cis 9.1e-3 | n 3 | aeroporto 21 km
+    1 13:30 x -2 y -21 km | 1.6-6.1 km | Vrot 20 m/s | cis 10.7e-3 | n 4 | aeroporto 12 km
+
+anticiclônico: 0 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+
+=== limiar 0.005 1/s, Vrot 15.0 m/s, vórtice somado: [20.0, 2.5, -45.0, -35.0]
+1230 gates analisados 127033 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1236 gates analisados 134227 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1242 gates analisados 140993 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1248 gates analisados 148560 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1254 gates analisados 160198 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1300 gates analisados 167355 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1306 gates analisados 183043 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1312 gates analisados 205482 | núcleos cicl./anticicl. 4 1 | colunas >= 3 km 0 0
+1318 gates analisados 240316 | núcleos cicl./anticicl. 15 0 | colunas >= 3 km 1 0
+1324 gates analisados 266592 | núcleos cicl./anticicl. 9 0 | colunas >= 3 km 0 0
+1330 gates analisados 276705 | núcleos cicl./anticicl. 18 0 | colunas >= 3 km 3 0
+1336 gates analisados 283995 | núcleos cicl./anticicl. 10 0 | colunas >= 3 km 1 0
+1342 gates analisados 324239 | núcleos cicl./anticicl. 3 1 | colunas >= 3 km 0 0
+1348 gates analisados 364341 | núcleos cicl./anticicl. 3 1 | colunas >= 3 km 0 0
+1354 gates analisados 374992 | núcleos cicl./anticicl. 0 2 | colunas >= 3 km 0 0
+
+ciclônico: 5 colunas, 1 trilhas com >= 2 volumes, 0 com >= 3
+    1 13:18 x -29 y -36 km | 1.6-5.8 km | Vrot 22 m/s | cis 9.8e-3 | n 4 | aeroporto 36 km
+    1 13:30 x -2 y -42 km | 1.9-5.8 km | Vrot 27 m/s | cis 11.7e-3 | n 5 | aeroporto 33 km
+    2 13:30 x -1 y -30 km | 1.6-7.0 km | Vrot 28 m/s | cis 10.6e-3 | n 3 | aeroporto 21 km
+    2 13:36 x 12 y -36 km | 1.8-7.2 km | Vrot 25 m/s | cis 9.8e-3 | n 7 | aeroporto 31 km
+    1 13:30 x -2 y -22 km | 1.6-6.1 km | Vrot 21 m/s | cis 10.7e-3 | n 4 | aeroporto 12 km
+
+anticiclônico: 0 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+
+=== limiar 0.005 1/s, Vrot 15.0 m/s, vórtice somado: [20.0, 2.5, -70.0, 0.0]
+1230 gates analisados 127036 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1236 gates analisados 134229 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1242 gates analisados 141012 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1248 gates analisados 148698 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1254 gates analisados 160278 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1300 gates analisados 167200 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1306 gates analisados 183147 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1312 gates analisados 205529 | núcleos cicl./anticicl. 3 0 | colunas >= 3 km 0 0
+1318 gates analisados 240325 | núcleos cicl./anticicl. 15 0 | colunas >= 3 km 0 0
+1324 gates analisados 266639 | núcleos cicl./anticicl. 9 0 | colunas >= 3 km 0 0
+1330 gates analisados 277215 | núcleos cicl./anticicl. 15 0 | colunas >= 3 km 2 0
+1336 gates analisados 284101 | núcleos cicl./anticicl. 7 0 | colunas >= 3 km 0 0
+1342 gates analisados 324322 | núcleos cicl./anticicl. 0 1 | colunas >= 3 km 0 0
+1348 gates analisados 364346 | núcleos cicl./anticicl. 6 2 | colunas >= 3 km 1 0
+1354 gates analisados 374939 | núcleos cicl./anticicl. 5 2 | colunas >= 3 km 1 0
+
+ciclônico: 4 colunas, 1 trilhas com >= 2 volumes, 0 com >= 3
+    1 13:30 x -1 y -30 km | 1.7-7.2 km | Vrot 19 m/s | cis 9.1e-3 | n 3 | aeroporto 21 km
+    1 13:30 x -2 y -21 km | 1.6-6.1 km | Vrot 20 m/s | cis 10.6e-3 | n 4 | aeroporto 12 km
+    2 13:48 x 17 y -4 km | 1.7-6.3 km | Vrot 20 m/s | cis 9.5e-3 | n 6 | aeroporto 23 km
+    2 13:54 x 32 y -5 km | 1.6-7.4 km | Vrot 19 m/s | cis 9.3e-3 | n 5 | aeroporto 36 km
+
+anticiclônico: 0 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+
+=== limiar 0.005 1/s, Vrot 15.0 m/s, vórtice somado: [20.0, 2.5, -55.0, -25.0]
+1230 gates analisados 127035 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1236 gates analisados 134227 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1242 gates analisados 141029 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1248 gates analisados 148623 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1254 gates analisados 160206 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1300 gates analisados 167136 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1306 gates analisados 183000 | núcleos cicl./anticicl. 1 0 | colunas >= 3 km 0 0
+1312 gates analisados 205562 | núcleos cicl./anticicl. 6 0 | colunas >= 3 km 0 0
+1318 gates analisados 240261 | núcleos cicl./anticicl. 17 0 | colunas >= 3 km 1 0
+1324 gates analisados 266629 | núcleos cicl./anticicl. 13 0 | colunas >= 3 km 1 0
+1330 gates analisados 277231 | núcleos cicl./anticicl. 27 0 | colunas >= 3 km 3 0
+1336 gates analisados 284117 | núcleos cicl./anticicl. 15 0 | colunas >= 3 km 1 0
+1342 gates analisados 324310 | núcleos cicl./anticicl. 4 1 | colunas >= 3 km 0 0
+1348 gates analisados 364312 | núcleos cicl./anticicl. 5 1 | colunas >= 3 km 1 0
+1354 gates analisados 374746 | núcleos cicl./anticicl. 1 2 | colunas >= 3 km 0 0
+
+ciclônico: 7 colunas, 1 trilhas com >= 2 volumes, 1 com >= 3
+  * 4 13:18 x -39 y -25 km | 1.5-7.4 km | Vrot 23 m/s | cis 11.1e-3 | n 8 | aeroporto 38 km
+  * 4 13:24 x -26 y -27 km | 1.5-6.7 km | Vrot 21 m/s | cis 9.7e-3 | n 5 | aeroporto 28 km
+  * 4 13:30 x -11 y -25 km | 1.6-6.8 km | Vrot 20 m/s | cis 10.1e-3 | n 9 | aeroporto 17 km
+  * 4 13:36 x 3 y -28 km | 1.7-7.0 km | Vrot 20 m/s | cis 8.9e-3 | n 7 | aeroporto 20 km
+    1 13:30 x -1 y -30 km | 1.7-7.2 km | Vrot 19 m/s | cis 8.9e-3 | n 4 | aeroporto 21 km
+    1 13:30 x -2 y -21 km | 1.6-6.0 km | Vrot 20 m/s | cis 10.7e-3 | n 4 | aeroporto 12 km
+    1 13:48 x 32 y -29 km | 1.6-7.3 km | Vrot 21 m/s | cis 8.5e-3 | n 5 | aeroporto 42 km
+
+anticiclônico: 0 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+
+=== limiar 0.005 1/s, Vrot 15.0 m/s, vórtice somado: [20.0, 2.5, -40.0, -15.0]
+1230 gates analisados 127033 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1236 gates analisados 134230 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1242 gates analisados 140907 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1248 gates analisados 148436 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1254 gates analisados 159929 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1300 gates analisados 166984 | núcleos cicl./anticicl. 1 0 | colunas >= 3 km 0 0
+1306 gates analisados 183110 | núcleos cicl./anticicl. 4 0 | colunas >= 3 km 0 0
+1312 gates analisados 205734 | núcleos cicl./anticicl. 6 0 | colunas >= 3 km 1 0
+1318 gates analisados 240415 | núcleos cicl./anticicl. 18 0 | colunas >= 3 km 1 0
+1324 gates analisados 266597 | núcleos cicl./anticicl. 10 0 | colunas >= 3 km 1 0
+1330 gates analisados 277233 | núcleos cicl./anticicl. 17 0 | colunas >= 3 km 2 0
+1336 gates analisados 284104 | núcleos cicl./anticicl. 6 0 | colunas >= 3 km 0 0
+1342 gates analisados 324299 | núcleos cicl./anticicl. 3 1 | colunas >= 3 km 0 0
+1348 gates analisados 364354 | núcleos cicl./anticicl. 0 1 | colunas >= 3 km 0 0
+1354 gates analisados 375076 | núcleos cicl./anticicl. 0 2 | colunas >= 3 km 0 0
+
+ciclônico: 5 colunas, 2 trilhas com >= 2 volumes, 0 com >= 3
+    2 13:12 x -40 y -15 km | 1.7-5.0 km | Vrot 17 m/s | cis 7.2e-3 | n 4 | aeroporto 35 km
+    2 13:18 x -26 y -15 km | 1.7-5.9 km | Vrot 19 m/s | cis 9.9e-3 | n 5 | aeroporto 22 km
+    2 13:24 x -22 y -17 km | 3.8-6.9 km | Vrot 25 m/s | cis 10.8e-3 | n 4 | aeroporto 19 km
+    2 13:30 x -3 y -21 km | 1.6-6.0 km | Vrot 19 m/s | cis 10.6e-3 | n 3 | aeroporto 12 km
+    1 13:30 x -1 y -30 km | 1.7-7.2 km | Vrot 20 m/s | cis 9.1e-3 | n 3 | aeroporto 21 km
+
+anticiclônico: 0 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+
+=== limiar 0.005 1/s, Vrot 15.0 m/s, vórtice somado: [20.0, 2.5, -50.0, 5.0]
+1230 gates analisados 127035 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1236 gates analisados 134233 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1242 gates analisados 141022 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1248 gates analisados 148521 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1254 gates analisados 160161 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1300 gates analisados 167120 | núcleos cicl./anticicl. 2 0 | colunas >= 3 km 0 0
+1306 gates analisados 183125 | núcleos cicl./anticicl. 1 0 | colunas >= 3 km 0 0
+1312 gates analisados 205525 | núcleos cicl./anticicl. 6 1 | colunas >= 3 km 1 0
+1318 gates analisados 240339 | núcleos cicl./anticicl. 19 1 | colunas >= 3 km 1 0
+1324 gates analisados 266650 | núcleos cicl./anticicl. 7 0 | colunas >= 3 km 0 0
+1330 gates analisados 277217 | núcleos cicl./anticicl. 16 0 | colunas >= 3 km 2 0
+1336 gates analisados 284082 | núcleos cicl./anticicl. 7 0 | colunas >= 3 km 0 0
+1342 gates analisados 324299 | núcleos cicl./anticicl. 1 2 | colunas >= 3 km 0 0
+1348 gates analisados 364350 | núcleos cicl./anticicl. 3 1 | colunas >= 3 km 0 0
+1354 gates analisados 375026 | núcleos cicl./anticicl. 1 2 | colunas >= 3 km 0 0
+
+ciclônico: 4 colunas, 1 trilhas com >= 2 volumes, 0 com >= 3
+    2 13:12 x -54 y 5 km | 3.6-7.5 km | Vrot 20 m/s | cis 8.6e-3 | n 3 | aeroporto 51 km
+    2 13:18 x -35 y 4 km | 1.6-5.4 km | Vrot 24 m/s | cis 10.2e-3 | n 5 | aeroporto 33 km
+    1 13:30 x -1 y -30 km | 1.7-7.2 km | Vrot 19 m/s | cis 9.1e-3 | n 3 | aeroporto 21 km
+    1 13:30 x -2 y -21 km | 1.6-6.1 km | Vrot 21 m/s | cis 10.7e-3 | n 4 | aeroporto 12 km
+
+anticiclônico: 0 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+
+=== limiar 0.005 1/s, Vrot 15.0 m/s, vórtice somado: [20.0, 2.5, -65.0, -40.0]
+1230 gates analisados 127036 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1236 gates analisados 134230 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1242 gates analisados 141018 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1248 gates analisados 148667 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1254 gates analisados 160292 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1300 gates analisados 167256 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1306 gates analisados 183118 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1312 gates analisados 205709 | núcleos cicl./anticicl. 2 0 | colunas >= 3 km 0 0
+1318 gates analisados 240451 | núcleos cicl./anticicl. 15 0 | colunas >= 3 km 0 0
+1324 gates analisados 266633 | núcleos cicl./anticicl. 11 0 | colunas >= 3 km 0 0
+1330 gates analisados 277220 | núcleos cicl./anticicl. 18 0 | colunas >= 3 km 2 0
+1336 gates analisados 284115 | núcleos cicl./anticicl. 5 0 | colunas >= 3 km 0 0
+1342 gates analisados 324303 | núcleos cicl./anticicl. 4 1 | colunas >= 3 km 0 0
+1348 gates analisados 364354 | núcleos cicl./anticicl. 3 1 | colunas >= 3 km 0 0
+1354 gates analisados 375061 | núcleos cicl./anticicl. 4 2 | colunas >= 3 km 0 0
+
+ciclônico: 2 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+    1 13:30 x -1 y -30 km | 1.7-7.2 km | Vrot 19 m/s | cis 9.0e-3 | n 3 | aeroporto 21 km
+    1 13:30 x -2 y -21 km | 1.6-6.1 km | Vrot 21 m/s | cis 10.7e-3 | n 4 | aeroporto 12 km
+
+anticiclônico: 0 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+
+=== limiar 0.005 1/s, Vrot 15.0 m/s, vórtice somado: [20.0, 2.5, -45.0, -5.0]
+1230 gates analisados 127035 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1236 gates analisados 134230 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1242 gates analisados 141007 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1248 gates analisados 148360 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1254 gates analisados 160053 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1300 gates analisados 167099 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1306 gates analisados 182904 | núcleos cicl./anticicl. 2 0 | colunas >= 3 km 1 0
+1312 gates analisados 205709 | núcleos cicl./anticicl. 8 1 | colunas >= 3 km 1 0
+1318 gates analisados 240409 | núcleos cicl./anticicl. 18 0 | colunas >= 3 km 1 0
+1324 gates analisados 266630 | núcleos cicl./anticicl. 7 0 | colunas >= 3 km 0 0
+1330 gates analisados 277230 | núcleos cicl./anticicl. 16 0 | colunas >= 3 km 2 0
+1336 gates analisados 284100 | núcleos cicl./anticicl. 9 0 | colunas >= 3 km 0 0
+1342 gates analisados 324304 | núcleos cicl./anticicl. 2 1 | colunas >= 3 km 0 0
+1348 gates analisados 364350 | núcleos cicl./anticicl. 3 1 | colunas >= 3 km 0 0
+1354 gates analisados 375028 | núcleos cicl./anticicl. 0 2 | colunas >= 3 km 0 0
+
+ciclônico: 5 colunas, 1 trilhas com >= 2 volumes, 1 com >= 3
+  * 3 13:06 x -59 y -5 km | 3.8-7.2 km | Vrot 26 m/s | cis 7.8e-3 | n 2 | aeroporto 55 km
+  * 3 13:12 x -45 y -5 km | 1.8-5.9 km | Vrot 27 m/s | cis 11.3e-3 | n 5 | aeroporto 40 km
+  * 3 13:18 x -31 y -6 km | 1.7-6.9 km | Vrot 27 m/s | cis 10.6e-3 | n 6 | aeroporto 27 km
+    1 13:30 x -1 y -30 km | 1.7-7.2 km | Vrot 20 m/s | cis 9.1e-3 | n 3 | aeroporto 21 km
+    1 13:30 x -2 y -21 km | 1.6-6.1 km | Vrot 21 m/s | cis 10.6e-3 | n 4 | aeroporto 12 km
+
+anticiclônico: 0 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+
+=== limiar 0.005 1/s, Vrot 15.0 m/s, vórtice somado: [20.0, 2.5, -75.0, 15.0]
+1230 gates analisados 127036 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1236 gates analisados 134229 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1242 gates analisados 141012 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1248 gates analisados 148674 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1254 gates analisados 160331 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1300 gates analisados 167195 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1306 gates analisados 183057 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1312 gates analisados 205605 | núcleos cicl./anticicl. 3 0 | colunas >= 3 km 0 0
+1318 gates analisados 240322 | núcleos cicl./anticicl. 15 0 | colunas >= 3 km 1 0
+1324 gates analisados 266429 | núcleos cicl./anticicl. 8 0 | colunas >= 3 km 0 0
+1330 gates analisados 277218 | núcleos cicl./anticicl. 16 0 | colunas >= 3 km 2 0
+1336 gates analisados 284085 | núcleos cicl./anticicl. 6 0 | colunas >= 3 km 0 0
+1342 gates analisados 324303 | núcleos cicl./anticicl. 1 1 | colunas >= 3 km 0 0
+1348 gates analisados 364336 | núcleos cicl./anticicl. 6 2 | colunas >= 3 km 1 0
+1354 gates analisados 375039 | núcleos cicl./anticicl. 2 2 | colunas >= 3 km 0 0
+
+ciclônico: 4 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+    1 13:18 x -60 y 15 km | 2.6-7.5 km | Vrot 18 m/s | cis 7.0e-3 | n 2 | aeroporto 61 km
+    1 13:30 x -1 y -30 km | 1.7-7.2 km | Vrot 19 m/s | cis 9.1e-3 | n 3 | aeroporto 21 km
+    1 13:30 x -2 y -21 km | 1.6-6.1 km | Vrot 20 m/s | cis 10.7e-3 | n 4 | aeroporto 12 km
+    1 13:48 x 12 y 11 km | 1.6-7.0 km | Vrot 22 m/s | cis 10.7e-3 | n 6 | aeroporto 26 km
+
+anticiclônico: 0 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3
+
+=== limiar 0.005 1/s, Vrot 15.0 m/s, vórtice somado: [20.0, 2.5, -60.0, -20.0]
+1230 gates analisados 127035 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1236 gates analisados 134229 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1242 gates analisados 141020 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1248 gates analisados 148647 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1254 gates analisados 160212 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1300 gates analisados 167104 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1306 gates analisados 183008 | núcleos cicl./anticicl. 0 0 | colunas >= 3 km 0 0
+1312 gates analisados 205715 | núcleos cicl./anticicl. 3 0 | colunas >= 3 km 0 0
+1318 gates analisados 240463 | núcleos cicl./anticicl. 16 0 | colunas >= 3 km 1 0
+1324 gates analisados 266621 | núcleos cicl./anticicl. 13 0 | colunas >= 3 km 1 0
+1330 gates analisados 277227 | núcleos cicl./anticicl. 24 0 | colunas >= 3 km 3 0
+1336 gates analisados 284108 | núcleos cicl./anticicl. 12 0 | colunas >= 3 km 1 0
+1342 gates analisados 324297 | núcleos cicl./anticicl. 5 1 | colunas >= 3 km 1 0
+1348 gates analisados 364301 | núcleos cicl./anticicl. 3 1 | colunas >= 3 km 0 0
+1354 gates analisados 374917 | núcleos cicl./anticicl. 2 2 | colunas >= 3 km 0 0
+
+ciclônico: 7 colunas, 1 trilhas com >= 2 volumes, 1 com >= 3
+    1 13:18 x -45 y -21 km | 1.6-7.3 km | Vrot 17 m/s | cis 7.4e-3 | n 4 | aeroporto 42 km
+    1 13:24 x -12 y -35 km | 1.6-5.2 km | Vrot 22 m/s | cis 9.0e-3 | n 2 | aeroporto 27 km
+    1 13:30 x -1 y -30 km | 1.7-7.2 km | Vrot 19 m/s | cis 9.0e-3 | n 3 | aeroporto 21 km
+    1 13:30 x -2 y -21 km | 1.6-6.1 km | Vrot 20 m/s | cis 10.8e-3 | n 4 | aeroporto 12 km
+  * 3 13:30 x -16 y -22 km | 1.8-6.2 km | Vrot 28 m/s | cis 10.6e-3 | n 7 | aeroporto 17 km
+  * 3 13:36 x -2 y -22 km | 1.7-5.4 km | Vrot 24 m/s | cis 11.3e-3 | n 6 | aeroporto 13 km
+  * 3 13:42 x 12 y -23 km | 1.7-5.5 km | Vrot 22 m/s | cis 9.6e-3 | n 5 | aeroporto 21 km
+
+anticiclônico: 0 colunas, 0 trilhas com >= 2 volumes, 0 com >= 3

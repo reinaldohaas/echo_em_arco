@@ -130,15 +130,15 @@ texto(s, "Trilha reta não indica vento em linha reta. Falta o mapa oficial.", {
 fonte(s, "Figura em UTC (10:30 local = 13:30 UTC). Bairros indicam área aproximada, não a faixa de dano. Geometria: © colaboradores do OpenStreetMap.");
 
 // 8b
-s = novo("A faixa de dano vista do espaço",
-  "As imagens do satélite Sentinel-2 mostram o rastro. Comparando vinte de outubro com doze de novembro, aparece uma faixa contínua de mata derrubada, logo ao norte da trilha do radar, por pelo menos seis quilômetros a oeste do aeroporto. Dentro da faixa, quarenta e dois por cento da mata perdeu vegetação; fora dela, menos de um por cento. A colheita não explica isso: é dano de vento. A faixa tem cerca de seiscentos metros de largura, com dano leve. Um tornado com essa largura seria, em geral, forte, e exigiria a supercélula que o radar não mostra. Rajadas descendentes podem ter essa largura. Por isso, a faixa favorece a microexplosão, mas só a direção de queda das árvores decide.");
+s = novo("A faixa do temporal vista do espaço",
+  "As imagens do satélite Sentinel-2 mostram o rastro. Comparando vinte de outubro com doze de novembro, aparece uma faixa de queda de vegetação logo ao norte da trilha do radar, com cerca de seiscentos metros de largura, por pelo menos seis quilômetros a oeste do aeroporto. Nos mesmos meses de 2024 e 2025 essa faixa não existe: ela é do temporal. Dentro dela o dano aparece talhão por talhão, mas os limites da faixa cortam os talhões. A causa pode ser vento ou granizo, e o satélite não separa os dois. Se for vento, um tornado com essa largura seria, em geral, forte, e exigiria a supercélula que o radar não mostra. A faixa entra com peso fraco a favor do vento da linha em arco. Só a direção de queda das árvores decide.");
 s.addImage(encaixar("assets/sentinel2/falsa_antes.jpg", 2150, 600, 0.5, 1.2, 8.6, 2.4));
 s.addImage(encaixar("assets/sentinel2/falsa_depois.jpg", 2150, 600, 0.5, 3.65, 8.6, 2.4));
 texto(s, "20/10 (antes)", { x: 0.6, y: 1.25, w: 2.2, h: 0.35, fontSize: 14, bold: true, color: COR.texto, fill: { color: COR.fundo } });
 texto(s, "12/11 (depois)", { x: 0.6, y: 3.7, w: 2.2, h: 0.35, fontSize: 14, bold: true, color: COR.texto, fill: { color: COR.fundo } });
-numero(s, 9.35, 1.2, 3.48, "~0,6 km", "Largura da faixa, por pelo menos 6 km", COR.ciano, 30);
-numero(s, 9.35, 2.9, 3.48, "42% × 0,6%", "Mata com perda de NDVI: na faixa × fora", COR.ambar, 26);
-texto(s, "Falsa-cor: vegetação em vermelho. Copernicus Sentinel-2 (ESA). Máscara de mata: PlanetScope de 27/10.", { x: 9.35, y: 4.6, w: 3.48, h: 1.4, fontSize: 12, color: COR.suave, valign: "top" });
+numero(s, 9.35, 1.2, 3.48, "~0,6 km", "Largura da faixa, por pelo menos 6 km; ausente em 2024 e 2025", COR.ciano, 30);
+numero(s, 9.35, 2.9, 3.48, "6,5×", "Perda de NDVI na faixa × fora dela; vento ou granizo", COR.ambar, 26);
+texto(s, "Falsa-cor: vegetação em vermelho. Copernicus Sentinel-2 (ESA). NDVI ≥ 0,80 no PlanetScope de 27/10 inclui lavoura densa.", { x: 9.35, y: 4.6, w: 3.48, h: 1.4, fontSize: 12, color: COR.suave, valign: "top" });
 
 // 9
 s = novo("Taxa de base: vento severo é mais relatado",
@@ -151,7 +151,7 @@ fonte(s, "Ashley et al. (2019), tabela 2. Wakimoto (2001), indicado pelo autor p
 
 // 10
 s = novo("A contagem: M à frente, T sem apoio",
-  "Contando as evidências, o tornado supercelular tem zero a favor e nove contra. O misto com supercélula também depende de um requisito sem apoio. A microexplosão tem doze a favor e nenhum contra; o misto com tornado de linha tem doze a favor e um contra. A largura da faixa de dano pesa contra os tornados e a favor do vento descendente. A contagem não é probabilidade: os pesos são julgamento, e vários itens não são independentes. As classificações de S, T M e S M ainda são preliminares.");
+  "Contando as evidências, o tornado supercelular tem zero a favor e nove contra. O misto com supercélula também depende de um requisito sem apoio. A microexplosão tem doze a favor e nenhum contra; o misto com tornado de linha tem doze a favor e um contra. A faixa do satélite, que só existe em 2026, pesa de leve contra os tornados e a favor do vento descendente. A contagem não é probabilidade: os pesos são julgamento, e vários itens não são independentes. As classificações de S, T M e S M ainda são preliminares.");
 const cab = (t) => ({ text: t, options: { bold: true, color: COR.fundo, fill: { color: COR.ciano }, fontSize: 16, align: "left" } });
 const cel = (t, c, b) => ({ text: t, options: { color: c || COR.texto, bold: !!b, fill: { color: COR.painel }, fontSize: 16 } });
 s.addTable([

@@ -16,14 +16,13 @@ Pré-avaliação com radar, satélite, vídeos e fotos publicados. Vídeo e foto
 
 ## Hipóteses
 
-- **L. Vento linear:** *downburst* ou microexplosão, ou jato traseiro com mesovórtice.
+- **L. Vento forte em linha reta:** vento danoso não tornádico da linha em arco, por explosões descendentes (*downbursts*, entre elas a microexplosão), jato de influxo traseiro ou frente de rajada, com ou sem reforço de mesovórtices. Até 6 dez. 2026, a matriz usava no lugar dela M (microexplosão), caso mais restrito, cuja escala de menos de 4 km não foi demonstrada.
 - **T. Tornado supercelular (definição do autor):** vórtice na superfície, gerado por supercélula com mesociclone, causando os danos principais.
 - **S. Tornado de QLCS:** vórtice na superfície dentro de um sistema convectivo quase linear (QLCS: linha de instabilidade ou eco em arco), sem supercélula. Fica fora da contagem principal e não é descartado por estes dados.
-- **M. Explosão descendente (microexplosão):** corrente descendente que diverge junto ao solo; chama-se microexplosão quando a saída tem menos de 4 km, escala não demonstrada neste caso. É o caso mais restrito de L.
-- **TM. Supercélula e microexplosão:** só pode ocorrer se houver supercélula e microexplosão (definição do autor).
-- **SM. Microexplosão e tornado de QLCS:** só pode ocorrer se houver microexplosão e tornado de QLCS (definição do autor).
+- **TL. Supercélula e vento em linha reta:** só pode ocorrer se houver supercélula e vento em linha reta (definição do autor).
+- **SL. Vento em linha reta e tornado de QLCS:** só pode ocorrer se houver vento em linha reta e tornado de QLCS (definição do autor).
 
-As siglas L, T, S, M, TM e SM são deste trabalho, não uma nomenclatura estabelecida. Os termos por trás delas são os da literatura: tornado de supercélula, tornado de QLCS (Trapp et al. 2005; Ashley et al. 2019) e explosão descendente (*downburst*), que inclui a microexplosão. TM e SM não têm nome próprio. A matriz se inspira na análise de hipóteses concorrentes (Heuer 1999).
+As siglas L, T, S, TL e SL são deste trabalho, não uma nomenclatura estabelecida. Os termos por trás delas são os da literatura: tornado de supercélula, tornado de QLCS (Trapp et al. 2005; Ashley et al. 2019) e explosão descendente (*downburst*), que inclui a microexplosão. TL e SL não têm nome próprio. A matriz se inspira na análise de hipóteses concorrentes (Heuer 1999).
 
 Uma combinação das duas fica fora da contagem porque nenhum dado aqui mostra um vórtice na superfície. Ela não é impossível: Atkins et al. (2005) documentam, na mesma linha em arco, uma faixa de vento linear de ~8 km por 50 km e cinco tornados F0–F1.
 
@@ -40,7 +39,7 @@ Peso: **F** = forte, **M** = médio, **f** = fraco. Só o item 24 recebeu peso f
 | 3 | Vento severo por pelo menos ~1 min: destroços às 10:30:31, palmeiras dobradas às 10:31:29 | Vídeo | a favor M | contra M | Vento danoso de macroexplosão dura 2–5 min (NWS). A 40 m/s, 1 min equivale a ~2,4 km. A câmera não mede vento |
 | 4 | Palmeiras dobradas para o mesmo lado de 10:31:14 a 10:31:29 | Vídeo | a favor f | contra f | Só ~15 s, numa câmera. A direção do vento segue a dos danos só de forma indireta |
 | 5 | Dano espalhado em volta do aeroporto; carros ainda em fileiras e muitas árvores de pé | Drone | a favor M | contra f | Compatível com faixa larga de vento linear (Atkins et al. 2005). Imagens oblíquas e amostradas |
-| 6 | Faixa de dano contínua, com ~0,6 km de largura a meia altura (perda em mata de 0,4 a 1,2 km ao norte da reta do radar), por pelo menos 6 km a oeste do aeroporto; na mata, 42% dos pixels da faixa perderam NDVI, contra 0,6% fora dela | Sentinel-2 e PlanetScope (`satelite/sentinel2_rastro.py`, `satelite/planet/planet_floresta.py`) | a favor f | contra f | A forma contínua lembra os rastros de tornado do sul do Brasil (Lopes e Nascimento 2024), mas a largura pesa mais: em média, a largura da trilha cresce com a intensidade (Brooks 2004), e 0,6 km de dano contínuo indicaria tornado forte, que exigiria a estrutura supercelular ausente (itens 24, 25 e 27). O dano visto é da ordem de EF1 (item 19), e tornados de sistemas lineares tendem a ser fracos (Trapp et al. 2005). Rajadas descendentes podem ter essa largura. Peso fraco: a largura depende do limiar de NDVI, e 10 m de resolução não mostram o sentido de queda. Substitui a distância entre centros de bairros, que não media a largura da faixa |
+| 6 | Faixa contínua de queda de NDVI, com ~0,6 km de largura a meia altura (0,4 a 1,2 km ao norte da reta do radar), por pelo menos 6 km a oeste do aeroporto, ausente nos mesmos meses de 2024 e 2025; nos pixels com NDVI PlanetScope ≥ 0,80, 42% da faixa perderam NDVI, contra 0,6% fora dela | Sentinel-2 e PlanetScope (`satelite/sentinel2_rastro.py`, `satelite/faixa_outros_anos.py`, `satelite/planet/planet_floresta.py`, `satelite/planet/planet_colheita.py`) | a favor f | contra f | Ligada ao evento: no mesmo trecho e na mesma época, 2024 quase não tem perda e 2025 tem perda espalhada, sem faixa (razão faixa/fundo de 0,2–0,4 e 1,4–1,7, contra 6,5 em 2026, e 57 na vegetação densa). Dentro da faixa o dano aparece talhão por talhão, mas os limites norte e sul cortam os talhões. A causa pode ser vento ou granizo, que o NDVI não separa; a perda cresceu de 33% em 09/11 para 45% em 12/11 (folhas danificadas secando ou limpeza), e a máscara NDVI ≥ 0,80 não separa mata de lavoura densa. Se for vento, a largura pesa: em média, a largura da trilha cresce com a intensidade (Brooks 2004), e 0,6 km de dano contínuo indicaria tornado forte, que exigiria a estrutura supercelular ausente (itens 24, 25 e 27); o dano visto é da ordem de EF1 (item 19), e tornados de sistemas lineares tendem a ser fracos (Trapp et al. 2005). A faixa de ~0,6 km por ≥ 6 km também se ajusta mal ao desenho de uma única microexplosão e melhor ao vento da linha em arco. Peso fraco: a causa é incerta, a largura depende do limiar de NDVI, e 10 m de resolução não mostram o sentido de queda |
 | 7 | Bairros citados ficam a leste do aeroporto, alinhados com o núcleo do radar | Mapa e radar | — | — | Confirma a trilha, não o mecanismo |
 | 8 | Coluna de ZDR às 10:12–10:18 e topos mais frios até 10:20 | Radar e satélite | — | — | Indica corrente ascendente forte (Kumjian e Ryzhkov 2008, citação indireta). *Overshoots* se associam tanto a vento danoso quanto a tornados (Bedka et al. 2010). Antes era a favor de L; agora é neutro |
 | 9 | Z perto do solo: 58, 59,5 e 58 dBZ com CC ≥ 0,90 | Radar | a favor f | — | Microexplosão úmida tem refletividade alta (Atkins e Wakimoto 1991), mas não há descida nítida de um máximo |
@@ -52,12 +51,12 @@ Peso: **F** = forte, **M** = médio, **f** = fraco. Só o item 24 recebeu peso f
 | 15 | Rotação e assinatura de mesovórtice relatadas pela Defesa Civil | Imprensa | fora | fora | Produtos não publicados. Mesovórtice também ocorre com vento linear (Wakimoto et al. 2006b) |
 | 16 | Confirmação oficial de tornado | Defesa Civil de SC | fora | fora | Sem dados publicados; o relatório ressalva que nem todos os bairros foram atingidos diretamente |
 | 17 | Outro tornado relatado em Xanxerê às 10:48 | Defesa Civil de SC | fora | fora | Sem dados publicados; não diz respeito a este caso |
-| 18 | Rajadas de 93 km/h (estação da Defesa Civil) e 126 km/h (equipamento do INMET, que as reportagens situam em outro ponto da cidade) | Imprensa | — | — | É rajada, não vento sustentado, e não há medida confirmada no aeroporto |
+| 18 | Rajada de 35,1 m/s (126 km/h) na estação A895 do INMET, entre 10:00 e 11:00, com pressão subindo até 6,5 hPa e sem queda (mínima de 929,1 hPa, contra 929,3 antes). Depois, 29,1 m/s em Joaçaba (11–12 h) e 36,4 m/s em Caçador (12–13 h), a 109 e 170 km a leste; antes, 28,0 m/s em Caibi, 60 km a oeste (10–11 h). Entre elas, Concórdia teve só 19,1 m/s. Rajada de 93 km/h na estação da Defesa Civil | INMET, dados brutos horários (`ambiente/era5_inmet.py`); Epagri/Ciram, para Caibi e Concórdia (`ambiente/epagri.py`); imprensa, para os 93 km/h | — | — | Mantido neutro até decisão do autor. A A895 fica ~6 km a norte-nordeste do aeroporto e ~5 km ao norte da trilha do núcleo: a rajada não vem da faixa de ~0,6 km (item 6). Vento de 28 m/s ou mais em quatro estações, em pulsos, ao longo de ~230 km favorece um mecanismo da escala da linha, e não exclui vórtice ou *downburst* embutido. A medida não é do aeroporto, e a resolução horária não exclui queda de pressão breve em outro ponto |
 | 19 | Danos vistos: coberturas e estruturas leves de aço; nada varrido até a base | Vídeo e fotos | — | — | Painéis arrancados de edifício metálico: 155 km/h, faixa de 125–195 ([guia EF do Canadá](https://www.canada.ca/en/environment-climate-change/services/seasonal-weather-hazards/publications/enhanced-fujita-scale-damage-indicators/chapter-21.html)). A escala não separa os mecanismos. Não vi apoio para F2–F3 |
 | 20 | **Direção de queda de árvores e estruturas** | Falta | ? | ? | **É o teste mais direto:** queda convergente indica tornado, divergente indica *downburst* (NWS 2007). Pode ser ambíguo (Rodríguez et al.), e dano de tornado pode estar dentro do de *downburst* (NWS 2007) |
 | 21 | **Vento no aeroporto durante a passagem** | Falta | ? | ? | O último METAR é de 10:00 local (item 22). Queda brusca de pressão junto ao pico de vento indica tornado (Karstens et al. 2010, citação indireta) |
-| 22 | METAR de 10:00 local: 16 kt de 360°, rajada de 36 kt (30 e 67 km/h), 25/24 °C | METAR | — | — | É 30 min antes da passagem. Ar seco em níveis médios sobre camada úmida em baixos níveis é típico de microexplosão úmida (Atkins e Wakimoto 1991); base baixa favorece tornado significativo em supercélulas (Rasmussen e Blanchard 1998, citação indireta) |
-| 23 | **Perfil de $\theta_e$ (temperatura potencial equivalente) em sondagem ou reanálise** | Falta | ? | ? | Diferença acima de 20 K entre a superfície e o mínimo em altura marcou dias de microexplosão úmida; abaixo de 13 K, dias sem elas (Atkins e Wakimoto 1991). Região e época diferentes |
+| 22 | METAR de 10:00 local: 16 kt de 360°, rajada de 36 kt (30 e 67 km/h), 25/24 °C | METAR | — | — | É 30 min antes da passagem. O Td de 24 °C não tem apoio nas estações vizinhas (Nonoai, a 28 km, 23,9/21,2 °C na mesma hora) nem na da Epagri em Chapecó (24,4 °C e Td de ~20 °C). Ar seco em níveis médios sobre camada úmida em baixos níveis é típico de microexplosão úmida (Atkins e Wakimoto 1991); base baixa favorece tornado significativo em supercélulas (Rasmussen e Blanchard 1998, citação indireta) |
+| 23 | **Perfil de $\theta_e$ (temperatura potencial equivalente) sobre Chapecó.** Há só estimativas: diferença de 30 K na sondagem de Foz do Iguaçu (12 UTC, 250 km a noroeste); em Chapecó, 11 K no ERA5 bruto das 13 UTC e de 17 a 25 K com a superfície medida pela Epagri | Falta o perfil local (`ambiente/sondagem_foz.py`, `ambiente/era5_inmet.py`, `ambiente/epagri.py`) | ? | ? | Com a superfície medida, a diferença passa dos 13 K, mas fica dos dois lados dos 20 K, por isso o item continua faltando. Diferença acima de 20 K entre a superfície e o mínimo em altura marcou dias de microexplosão úmida; abaixo de 13 K, dias sem elas (Atkins e Wakimoto 1991). Região e época diferentes |
 | 24 | Sem BWER: em 11 volumes de 10:00 a 11:00, um único candidato, de 1 km², a 16 km da trilha | Radar (`radar/analise_bwer_gancho_granizo.py`) | a favor f | contra F | Classificação do autor, para T: BWER é assinatura de corrente ascendente forte em supercélulas ([NWS](https://www.weather.gov/media/lmk/soo/Supercell_Structure.pdf)). Critério simples, grade de 1 km; exclui 10 km em volta do radar |
 | 25 | Sem eco em gancho evidente a 0,5° e 1,3°, de 10:12 a 10:36; só uma pequena saliência na borda da linha às 10:24 | Radar (`radar/figuras/gancho_baixos_niveis.png`) | a favor f | contra f | Classificação do autor: a presença de gancho não garante tornado ([NWS](https://forecast.weather.gov/glossary.php?word=ECHO)), e a ausência não exclui tornado em sistema linear. Exame visual, sem critério automático |
 | 26 | Granizo grande não sustentado, mas há granizo pequeno ou graupel: MESH de 8,5–15,5 mm até 10 km da trilha, de 10:12 a 10:24; máximo da área de 16,8–24,3 mm. De 10:06 a 10:24, gelo denso acima da fusão (4–8 km acima do radar; Z até 62,5 dBZ, ZDR corrigido ≈ 0, CC 0,95–0,99). Ele derrete entre 3,0 e 4,1 km, onde o ZDR sobe para 1,0–1,6 dB; perto do solo, o ZDR de 0,5–0,9 dB com Z ≥ 50 dBZ indica chuva misturada com gelo parcialmente derretido a partir das 10:30 | Radar (`radar/figuras/granizo_mesh.csv`, `radar/figuras/granizo_indicadores.csv`) | a favor f | contra f | Classificação do autor: granizo pequeno ou misturado à chuva continua possível. Usa 0 °C e −20 °C assumidos, sem sondagem, e a coluna é truncada perto do radar. Às 10:30, ZDR e CC baixos não separam granizo de detritos. Fórmulas de HDR e MESH a conferir nos originais. Classes por limiares simples, não um classificador validado (`radar/analise_granizo_fusao.py`). A fusão do gelo resfria o ar e pode reforçar a descida, o que é compatível com microexplosão úmida; isso é inferência |
@@ -73,18 +72,18 @@ Os itens 14 a 17 ficam fora da contagem porque são relatos ou avaliações sem 
 
 ## Matriz das cinco hipóteses
 
-Os 28 aspectos valem para todas as hipóteses. Cada linha tem um estado em cada coluna, e cada hipótese soma 28. As colunas T e M repetem as colunas T e L do checklist; **S, TM e SM são proposta minha, a confirmar pelo autor**. Regra dos mistos, do autor: TM exige supercélula e microexplosão; SM exige microexplosão e tornado de QLCS. Os itens a favor de M valem para os dois, porque M é requisito de ambos; o que nega um requisito pesa contra o misto.
+Os 28 aspectos valem para todas as hipóteses. Cada linha tem um estado em cada coluna, e cada hipótese soma 28. As colunas T e L repetem as do checklist; **S, TL e SL são proposta minha, a confirmar pelo autor**. Regra dos mistos, do autor: TL exige supercélula e vento em linha reta; SL exige vento em linha reta e tornado de QLCS. Os itens a favor de L valem para os dois, porque L é requisito de ambos; o que nega um requisito pesa contra o misto.
 
 "—" = observado, mas não separa; "fora" = relato sem dados publicados ou taxa de base; "falta" = dado ainda não disponível.
 
-| # | Aspecto | T | S | M | TM | SM |
+| # | Aspecto | T | S | L | TL | SL |
 |---|---|---|---|---|---|---|
 | 1 | Sem funil nas câmeras | contra f | contra f | a favor f | contra f | contra f |
 | 2 | Cortina de chuva | — | — | — | — | — |
 | 3 | Vento severo por ~1 min | contra M | contra M | a favor M | a favor M | a favor M |
 | 4 | Palmeiras para o mesmo lado | contra f | contra f | a favor f | a favor f | a favor f |
 | 5 | Dano espalhado, carros em fileiras | contra f | contra f | a favor M | a favor M | a favor M |
-| 6 | Faixa de dano de ~0,6 km, contínua | contra f | contra f | a favor f | a favor f | a favor f |
+| 6 | Faixa de ~0,6 km ligada ao evento (vento ou granizo) | contra f | contra f | a favor f | a favor f | a favor f |
 | 7 | Bairros alinhados com o núcleo | — | — | — | — | — |
 | 8 | Coluna de ZDR e topos frios | — | — | — | — | — |
 | 9 | Z de ~58 dBZ perto do solo | — | — | a favor f | a favor f | a favor f |
@@ -96,12 +95,12 @@ Os 28 aspectos valem para todas as hipóteses. Cada linha tem um estado em cada 
 | 15 | Rotação relatada pela Defesa Civil | fora | fora | fora | fora | fora |
 | 16 | Confirmação oficial de tornado | fora | fora | fora | fora | fora |
 | 17 | Tornado relatado em Xanxerê | fora | fora | fora | fora | fora |
-| 18 | Rajadas de 93 e 126 km/h | — | — | — | — | — |
+| 18 | Rajadas de 93 e 126 km/h; vento forte até Caçador | — | — | — | — | — |
 | 19 | Danos em estruturas leves de aço | — | — | — | — | — |
 | 20 | Direção de queda | falta | falta | falta | falta | falta |
 | 21 | Vento no aeroporto na passagem | falta | falta | falta | falta | falta |
 | 22 | METAR de 10:00 | — | — | — | — | — |
-| 23 | Perfil de $	heta_e$ | falta | falta | falta | falta | falta |
+| 23 | Perfil de $\theta_e$ | falta | falta | falta | falta | falta |
 | 24 | Sem BWER | contra F | a favor f | a favor f | contra F | a favor f |
 | 25 | Sem eco em gancho | contra f | a favor f | a favor f | contra f | a favor f |
 | 26 | Granizo grande não sustentado; granizo pequeno derretendo | contra f | — | a favor f | contra f | a favor f |
@@ -112,18 +111,34 @@ Os 28 aspectos valem para todas as hipóteses. Cada linha tem um estado em cada 
 |---|---|---|---|---|---|---|
 | **T** | 0 | 9 (1 F, 1 M, 7 f) | 11 | 5 | 3 | 28 |
 | **S** | 5 (5 f) | 5 (1 M, 4 f) | 10 | 5 | 3 | 28 |
-| **M** | 12 (3 M, 9 f) | 0 | 8 | 5 | 3 | 28 |
-| **TM** | 7 (3 M, 4 f) | 5 (2 F, 3 f) | 8 | 5 | 3 | 28 |
-| **SM** | 12 (3 M, 9 f) | 1 (1 f) | 7 | 5 | 3 | 28 |
+| **L** | 12 (3 M, 9 f) | 0 | 8 | 5 | 3 | 28 |
+| **TL** | 7 (3 M, 4 f) | 5 (2 F, 3 f) | 8 | 5 | 3 | 28 |
+| **SL** | 12 (3 M, 9 f) | 1 (1 f) | 7 | 5 | 3 | 28 |
 
-**Leitura:** T e TM têm um requisito sem apoio, a supercélula, que o radar não mostra. M e SM ficam praticamente empatadas: só o item 1 as separa, com peso fraco. A largura da faixa (item 6) favorece vento descendente e pesa contra T e S. Os dados atuais não distinguem microexplosão pura de microexplosão com tornado de QLCS embutido.
+**Leitura:** T e TL têm um requisito sem apoio, a supercélula, que foi procurada e não foi encontrada. L e SL ficam praticamente empatadas: só o item 1 as separa, com peso fraco. A faixa do Sentinel-2 (item 6) não aparece em 2024 nem em 2025, então está ligada ao evento. Se for vento, a largura favorece vento em linha reta e pesa contra T e S; como pode ser granizo, o peso é fraco. Os dados atuais não distinguem vento em linha reta sem tornado de vento em linha reta com tornado de QLCS embutido.
 
-- **Requisitos:** T e TM dependem de supercélula, não demonstrada. Nenhum requisito de M ou S está provado: a escala de microexplosão (< 4 km) e o vórtice na superfície seguem sem medida direta. Um misto só pode ser tão provável quanto o menos provável dos seus requisitos.
-- **Mistos:** a contagem não penaliza complexidade: SM soma as evidências de M e S sem registrar que precisa das duas no mesmo lugar e hora. Isso não é impossível (Atkins et al. 2005).
-- **M e L:** a coluna M herda a classificação de vento linear, que inclui macroexplosão e jato traseiro. Isso favorece M mais do que os dados demonstram; o item mais direto, o 9, é fraco, e a escala de menos de 4 km não foi demonstrada.
-- **Fora e faltantes:** os itens 14 a 17 e 28 ficam fora; os itens 20, 21 e 23 faltam. O item 28 é taxa de base e favorece M sobre S antes de olhar o caso.
-- **Item 13 (CC anômalo):** continua neutro. A assinatura acompanha a área construída, não a mata derrubada (`radar/detritos_por_trecho.py`), o que reforça que são detritos; e a altura dos fragmentos (~0,9 km acima do solo) pede corrente ascendente forte perto do solo. Essa corrente pode ser um vórtice ou a frente de rajada da própria linha, por isso o item não separa as hipóteses. Sem o limiar de Z ≥ 45 dBZ e sem o recorte em torno da trilha (CC < 0,85 e Z ≥ 35 dBZ, excluindo eco fixo e o entorno do radar com chuva forte sobre ele), o sinal das 13:30 UTC fica na borda dianteira da linha, com 80% dos gates entre 7 km a oeste e 3 km a leste do aeroporto, e aparece num único volume: um campo largo, não uma bolha compacta presa a um vórtice. A menos de 4 km do aeroporto, a 0,5°, são 135 gates, CC mediano 0,74 e ZDR mediano 0,35 dB. Às 13:36 e 13:42 o CC baixo forma um anel de até 9 km em volta do radar (radome molhado e campo próximo), que não é detrito; ao longo da trilha a leste, fora do anel, quase não há candidatos (`radar/detritos_kmz.py`, `radar/cc_baixo_mapa.py`, `radar/figuras/detritos_radar.kmz`). Granizo explica mal o sinal: os gates com CC < 0,85 perto do aeroporto têm Z moderado (48,5–50 dBZ), CC de 0,74–0,79 e ZDR abaixo da chuva vizinha, enquanto os de Z ≥ 55 dBZ só têm CC baixo a 0,5° e passam a chuva de gotas grandes (CC 0,87–0,98) a partir de 0,9°; na banda S, CC perto de 0,75 exigiria granizo grande, não indicado. Detritos de vento linear se ajustam melhor; granizo ou detritos, o sinal não indica tornado (`radar/cc_baixo_granizo.py`).
-- **O que separa M de SM:** a direção de queda (item 20): divergência geral, com ou sem faixa estreita convergente dentro dela (NWS 2007).
+- **Requisitos:** T e TL dependem de supercélula, não demonstrada. O vórtice na superfície, requisito de S, segue sem medida direta. Um misto só pode ser tão provável quanto o menos provável dos seus requisitos.
+- **Busca de supercélula (fora da contagem, não é independente dos itens 12, 24, 25 e 27):**
+  - Radar: nenhuma coluna de rotação em dois volumes seguidos, de 1,5 a 8 km acima do radar e de 20 a 110 km. Dos 11 vórtices sintéticos de 20 m/s e 2,5 km de raio, pelo menos 7 foram encontrados; um mesociclone mais fraco ou a menos de 20 km pode ter escapado. Com limites mais frouxos, uma coluna dura dois volumes e nenhuma dura três (`radar/busca_mesociclone.py`).
+  - Satélite: topos com textura de *overshooting*, sem V frio, anel frio ou pluma acima da bigorna sobre Chapecó, em exame visual. Pesa contra a supercélula sem excluí-la (Bedka et al. 2018).
+  - Método de Rosenfeld et al. (2008): inconclusivo. O escudo cobria as torres, sem pixels para medir a temperatura de glaciação (`satelite/perfil_tre.py`, `satelite/resumo_tre.py`).
+- **Mistos:** a contagem não penaliza complexidade: SL soma as evidências de L e S sem registrar que precisa das duas no mesmo lugar e hora. Isso não é impossível (Atkins et al. 2005).
+- **Mecanismo dentro de L:** os itens não separam explosão descendente de jato de influxo traseiro; o mais direto para a descida, o 9, é fraco. O item 18 (rajadas até Caçador) favorece vento da escala da linha, mas continua neutro até decisão do autor.
+- **Fora e faltantes:** os itens 14 a 17 e 28 ficam fora; os itens 20, 21 e 23 faltam em todas as hipóteses, porque são dados ainda não disponíveis (direção de queda, vento no aeroporto e perfil de θe). O item 28 é taxa de base e favorece L sobre S antes de olhar o caso.
+- **Item 13 (CC anômalo):** continua neutro. A assinatura acompanha a área construída, não a faixa de queda de NDVI (`radar/detritos_por_trecho.py`), o que reforça que são detritos; e a altura dos fragmentos (~0,9 km acima do solo) pede corrente ascendente forte perto do solo. Essa corrente pode ser um vórtice ou a frente de rajada da própria linha, por isso o item não separa as hipóteses. Sem o limiar de Z ≥ 45 dBZ e sem o recorte em torno da trilha (CC < 0,85 e Z ≥ 35 dBZ, excluindo eco fixo e o entorno do radar com chuva forte sobre ele), o sinal das 13:30 UTC fica na borda dianteira da linha, com 80% dos gates entre 7 km a oeste e 3 km a leste do aeroporto, e aparece num único volume: um campo largo, não uma bolha compacta presa a um vórtice. A menos de 4 km do aeroporto, a 0,5°, são 135 gates, CC mediano 0,74 e ZDR mediano 0,35 dB. Às 13:36 e 13:42 o CC baixo forma um anel de até 9 km em volta do radar (radome molhado e campo próximo), que não é detrito; ao longo da trilha a leste, fora do anel, quase não há candidatos (`radar/detritos_kmz.py`, `radar/cc_baixo_mapa.py`, `radar/figuras/detritos_radar.kmz`). Granizo explica mal o sinal: os gates com CC < 0,85 perto do aeroporto têm Z moderado (48,5–50 dBZ), CC de 0,74–0,79 e ZDR abaixo da chuva vizinha, enquanto os de Z ≥ 55 dBZ só têm CC baixo a 0,5° e passam a chuva de gotas grandes (CC 0,87–0,98) a partir de 0,9°; na banda S, CC perto de 0,75 exigiria granizo grande, não indicado. Detritos de vento linear se ajustam melhor; granizo ou detritos, o sinal não indica tornado (`radar/cc_baixo_granizo.py`).
+- **O que separa L de SL:** a direção de queda (item 20): divergência geral, com ou sem faixa estreita convergente dentro dela (NWS 2007).
+
+## O motor do vento: estações, sondagem e ERA5
+
+Esta seção não entra na contagem. É a leitura atual, a testar com o WRF.
+
+- **Origem do ar:** com a passagem da linha, o $\theta_e$ caiu 16 K em Nonoai e em Frederico Westphalen, para 337–338 K. Nos perfis do ERA5, esse valor só aparece a partir de 3,2 a 3,5 km acima do solo. Com mistura, parte do ar veio de mais alto.
+- **Vento em altura:** às 13 UTC, o ERA5 tem 30 m/s em 700 hPa e 36 m/s a 4,6 km sobre Chapecó.
+- **Motor acoplado:** o resfriamento por evaporação e fusão faz o ar descer, e ele traz o vento que já tinha em altura. Só a piscina fria não basta: a subida de 3 hPa uma hora depois corresponde a ~24 m/s.
+- **Em Chapecó, o ar veio de mais alto:** a temperatura caiu de 24,4 para 16,7 °C, e o $\theta_e$, de 352 para 328–333 K, perto do mínimo da sondagem de Foz (~327 K). Nonoai, a 28 km, ficou com 337 K e só 15,4 m/s. A descida mais profunda e menos misturada, no mesmo lugar do vento forte, favorece um *downburst* embutido na linha.
+- **Posição no arco:** às 10:30, o ápice estava ~60 km a noroeste do aeroporto (37 a 66 km entre 10:18 e 10:30), e Chapecó ficava no flanco direito. A flecha do arco cresceu de 31 km (10:00) para 52 km (10:30) e 82 km (10:54). Em simulações do Hemisfério Norte, os mesovórtices se formam sobretudo ao norte do ápice (Weisman e Trapp 2003), o que, espelhado, é o lado direito. O espelhamento é inferência, e a posição não prova um mesovórtice (`didatico/extrair_arco.py`).
+- **Em aberto:** isso não é prova. Caçador teve vento mais forte (36,4 m/s) com $\theta_e$ mais alto (337–338 K), e o ápice do arco ou um mesovórtice continuam possíveis.
+- **Ressalvas:** antes da linha, o ERA5 estava ~4 °C frio em Chapecó e ~3 °C nas estações vizinhas. A umidade da Epagri é média horária, por isso o $\theta_e$ aparece em faixa. Dados e contas em `ambiente/figuras/era5_inmet.txt` e `ambiente/figuras/epagri.txt`.
 
 ## O que foi visto em cada vídeo
 
@@ -153,8 +168,8 @@ Não assisti a todos os vídeos publicados. Algum outro pode mostrar um funil.
 
 1. **Direção de queda** de árvores, postes e estruturas, georreferenciada ao longo da trilha.
 2. **Imagens de drone da Defesa Civil**, ainda não publicadas: mostram a largura da faixa e possíveis marcas curvas no solo.
-3. **Série de vento e pressão do aeroporto e das estações**, de preferência de 1 minuto. Nos boletins públicos consultados, não há METAR nem SPECI de SBCH entre 13:00 UTC de 04/11 e 12:00 UTC de 05/11; depois, o vento e a temperatura vêm como `/////`. Não consegui acessar o INMET nesta verificação.
-4. **Perfil de $\theta_e$** do dia, para aplicar o teste de Atkins e Wakimoto (1991).
+3. **Série de vento e pressão do aeroporto e das estações**, de preferência de 1 minuto. Nos boletins públicos consultados, não há METAR nem SPECI de SBCH entre 13:00 UTC de 04/11 e 12:00 UTC de 05/11; depois, o vento e a temperatura vêm como `/////`. Os dados horários do INMET já foram obtidos (item 18); e os da Epagri também; a série de 1 minuto da A895 ainda não.
+4. **Perfil de $\theta_e$ sobre Chapecó**, porque as estimativas atuais não decidem (item 23), para aplicar o teste de Atkins e Wakimoto (1991).
 5. **Produtos de radar da Defesa Civil** que sustentam a rotação relatada.
 6. **Outras câmeras com relógio**: a direção dos objetos voando em várias delas permitiria medir o giro do vento.
 
@@ -178,6 +193,7 @@ Não assisti a todos os vídeos publicados. Algum outro pode mostrar um funil.
 - Atkins, N. T., e R. M. Wakimoto, 1991: Wet microburst activity over the southeastern United States. *Wea. Forecasting*, 6, 470–482. [doi](https://doi.org/10.1175/1520-0434(1991)006<0470:wmaots>2.0.co;2)
 - Trapp, R. J., et al., 2005: Tornadoes from squall lines and bow echoes. Part I. *Wea. Forecasting*. [doi:10.1175/waf-835.1](https://doi.org/10.1175/waf-835.1)
 - Van Den Broeke, M. S., e S. T. Jauernic, 2014: Spatial and temporal characteristics of polarimetric tornadic debris signatures. *J. Appl. Meteor. Climatol.* [doi:10.1175/jamc-d-14-0094.1](https://doi.org/10.1175/jamc-d-14-0094.1)
+- Weisman, M. L., e R. J. Trapp, 2003: Low-level mesovortices within squall lines and bow echoes. Part I. *Mon. Wea. Rev.*, 131, 2779–2803. [PDF](https://www.weather.gov/media/lmk/soo/QLCS_MVs_Part1_Weisman-Trapp.pdf)
 - Wakimoto, R. M., et al., 2006a: High winds generated by bow echoes. Part I. *Mon. Wea. Rev.* [doi:10.1175/mwr3215.1](https://doi.org/10.1175/mwr3215.1)
 
 **Citação indireta (original não lido; conferir antes de publicar):**
@@ -201,6 +217,8 @@ Não assisti a todos os vídeos publicados. Algum outro pode mostrar um funil.
 - [CenárioMT: Chapecó e Xanxerê](https://cenariomt.com.br/clima/tornados-atingem-chapeco-e-xanxere-em-18-minutos/)
 - [CREA-SC: estimativa F2–F3](https://portal.crea-sc.org.br/tornados-em-santa-catarina-alertam-para-seguranca-estrutural/)
 - [CNN Brasil: imagens](https://www.cnnbrasil.com.br/nacional/sul/sc/imagens-mostram-tornado-se-formando-e-atravessando-chapeco/)
+- Estações automáticas do INMET, 2026: [dados históricos](https://portal.inmet.gov.br/dadoshistoricos); extrato do dia em `ambiente/figuras/inmet_20261104.csv`
+- Estações da Epagri: [Dados Ambientais de Santa Catarina Epagri/Ciram 2024](https://ciram.epagri.sc.gov.br/dadosambientaispublicos/), com cadastro; os dados brutos não são redistribuídos aqui
 - METAR de SBCH: [NOAA Aviation Weather](https://aviationweather.gov/api/data/metar?ids=SBCH&format=raw&hours=72), conferido com [IEM](https://mesonet.agron.iastate.edu/request/download.phtml) e [Ogimet](https://www.ogimet.com/metars.phtml)
 - Imagem dos tijolos: [Henri Poincaré, citações na Britannica](https://www.britannica.com/quotes/Henri-Poincare)
 - Coordenadas dos bairros: [Nominatim/OpenStreetMap](https://nominatim.openstreetmap.org/)

@@ -6,7 +6,7 @@ salva só as figuras do artigo em artigo/figuras_en/ a 300 dpi e ignora as demai
 No fim, junta os painéis Z e CC (Figura 2) num único arquivo, como a revista pede.
 
 Uso (a partir da raiz do repositório):  python artigo/gerar_figuras_en.py [nome ...]
-nomes: echotop, campos, gancho, granizo, mapa (padrão: todos).
+nomes: campos (Figuras 2 e 3). As Figuras 1, 4, 6 e 7 saem de figuras_radar.py e a 5, de figura5.py.
 Os scripts originais também regravam seus CSV e TXT em radar/figuras e satelite/figuras, com o mesmo conteúdo.
 """
 import pathlib
@@ -26,23 +26,14 @@ DPI = 300
 
 # arquivo original -> (número da figura no artigo, nome de saída)
 ALVOS = {
-    "echotop_painel.png": "fig1_echotop_goes19.png",
     "campo_Z.png": "fig2a_reflectivity.png",
     "campo_CC.png": "fig2b_copolar_correlation.png",
     "campo_V.png": "fig3_radial_velocity.png",
-    "gancho_baixos_niveis.png": "fig4_low_level_reflectivity.png",
-    "granizo_fusao.png": "fig5_hydrometeor_classes.png",
-    "corte_aeroporto_fusao_detritos.png": "fig6_airport_cross_section.png",
-    "mapa_danos_trilha.png": "fig7_track_damage_map.png",
+    # Figuras 1, 4, 6 e 7: artigo/figuras_radar.py; Figura 5: artigo/figura5.py (PT e EN)
 }
 
 SCRIPTS = {
-    "echotop": RAIZ / "satelite" / "compor_echotop_satelite.py",
     "campos": RAIZ / "radar" / "figuras_video.py",
-    "gancho": RAIZ / "radar" / "analise_bwer_gancho_granizo.py",
-    "granizo": RAIZ / "radar" / "analise_granizo_fusao.py",
-    "mapa": RAIZ / "radar" / "mapa_danos_trilha.py",
-    "corte": RAIZ / "radar" / "corte_aeroporto_fusao_detritos.py",
 }
 
 # substituições aplicadas em ordem (frases longas antes das curtas)

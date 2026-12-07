@@ -8,7 +8,7 @@ Análise preliminar do evento de 4 de novembro de 2026, com volumes brutos do ra
 
 **Hipótese principal: microexplosão dentro de uma linha em arco. O caso não está fechado.** A Defesa Civil confirmou tornado. Estes dados pesam contra tornado supercelular, sobretudo pela ausência de BWER, mas não permitem descartar tornado de sistema linear. O teste que falta é o levantamento da direção de queda em campo.
 
-Vídeos e fotos publicados, com a contagem a favor e contra cada hipótese, estão em [`CHECKLIST_HIPOTESES.md`](CHECKLIST_HIPOTESES.md). Contando só dados observados e aplicando a literatura citada, 12 itens favorecem vento linear e nenhum favorece tornado supercelular, que tem 9 contra; a largura da faixa de dano vista no Sentinel-2 e no PlanetScope (~0,6 km, com dano leve) entra a favor de vento descendente. O CC anômalo e o cisalhamento são neutros. Nenhum é decisivo, e esses itens não distinguem microexplosão de outros mecanismos de vento linear. Ainda faltam a direção de queda e a série de vento durante a passagem.
+Vídeos e fotos publicados, com a contagem a favor e contra cada hipótese, estão em [`CHECKLIST_HIPOTESES.md`](CHECKLIST_HIPOTESES.md). Contando só dados observados e aplicando a literatura citada, 12 itens favorecem vento linear e nenhum favorece tornado supercelular, que tem 9 contra. A faixa de queda de NDVI vista no Sentinel-2 (~0,6 km por ≥ 6 km) não aparece nos mesmos meses de 2024 e 2025, então está ligada ao evento; entra com peso fraco a favor de vento descendente, porque pode ser granizo. O CC anômalo e o cisalhamento são neutros. Nenhum é decisivo, e esses itens não distinguem microexplosão de outros mecanismos de vento linear. Ainda faltam a direção de queda e a série de vento durante a passagem.
 
 | Contagem | A favor | Contra |
 |---|---|---|
@@ -70,6 +70,21 @@ Figura: [`assets/radar_v2/corte_vertical.png`](assets/radar_v2/corte_vertical.pn
 | [`satelite/teste_overshoot.py`](satelite/teste_overshoot.py), [`satelite/visivel_recorte_remoto.py`](satelite/visivel_recorte_remoto.py), [`satelite/visivel_textura.py`](satelite/visivel_textura.py), [`satelite/animar_overshoot.py`](satelite/animar_overshoot.py) | *Overshoot* nos canais 13 e 2 do GOES-19 e animação sincronizada ([`assets/radar_v2/overshoot_animacao.mp4`](assets/radar_v2/overshoot_animacao.mp4)) |
 | [`radar/teste_reconciliacao.py`](radar/teste_reconciliacao.py), [`radar/mapa_danos_trilha.py`](radar/mapa_danos_trilha.py) | Controle único do cisalhamento e mapa da trilha |
 | [`buscar_midia_jornais_youtube.py`](buscar_midia_jornais_youtube.py) | Catálogo de reportagens em [`assets/midia_externa.json`](assets/midia_externa.json); as imagens não estão no repositório |
+
+### Ambiente, satélite e artigo
+
+| Arquivo | Descrição |
+|---|---|
+| [`CHECKLIST_HIPOTESES.md`](CHECKLIST_HIPOTESES.md) | Os 28 aspectos, as cinco hipóteses e as fontes |
+| [`artigo/artigo_chapeco_pt.pdf`](artigo/artigo_chapeco_pt.pdf), [`artigo/artigo_chapeco_pt.md`](artigo/artigo_chapeco_pt.md) | Artigo em português, em PDF e em texto |
+| [`artigo/figuras_radar.py`](artigo/figuras_radar.py), [`artigo/figura5.py`](artigo/figura5.py) | Figuras 1, 4, 5, 6, 7 e 11 do artigo, em português e inglês |
+| [`radar/busca_mesociclone.py`](radar/busca_mesociclone.py) | Busca de mesociclone e teste com vórtices sintéticos ([saída](radar/figuras/busca_mesociclone.txt)) |
+| [`radar/granizo_faixa.py`](radar/granizo_faixa.py) | Refletividade e granizo na faixa de queda de NDVI |
+| [`satelite/baixar_tre.py`](satelite/baixar_tre.py), [`satelite/perfil_tre.py`](satelite/perfil_tre.py), [`satelite/resumo_tre.py`](satelite/resumo_tre.py) | Método de Rosenfeld et al. (2008) com o GOES-19 ([saída](satelite/figuras/resumo_tre.txt)); requer PythonicDISORT e miepython |
+| [`satelite/faixa_outros_anos.py`](satelite/faixa_outros_anos.py), [`satelite/planet/planet_colheita.py`](satelite/planet/planet_colheita.py) | Faixa do Sentinel-2 em outros anos e teste de colheita |
+| [`satelite/alvos_drone.py`](satelite/alvos_drone.py) | Alvos para sobrevoo de drone; as coordenadas não estão no repositório |
+| [`ambiente/`](ambiente/) | Sondagens, GFS, ERA5, estações e configuração do WRF; as saídas do WRF e os dados brutos da Epagri não estão no repositório |
+| [`didatico/`](didatico/) | Página didática sobre o eco em arco |
 
 ## Licença
 

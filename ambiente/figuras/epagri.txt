@@ -1,0 +1,11 @@
+Caibi (60 km, hora 10-11 local): 27.5/23.5 °C -> 18.9 °C, dT -8.6; rajada 27.98; θe 360 -> 334 a 335 K; no ERA5 a partir de 3.8 a 3.8 km
+Maravilha (66 km, hora 10-11 local): 26.4/23.1 °C -> 18.4 °C, dT -7.9; rajada -; θe 361 -> 333 a 337 K; no ERA5 a partir de 3.2 a nan km
+Chapecó (6 km, hora 10-11 local): 24.4/20.2 °C -> 16.7 °C, dT -7.7; rajada -; θe 352 -> 328 a 332 K; no ERA5 a partir de nan a nan km
+Concórdia (51 km, hora 10-11 local): 25.8/19.8 °C -> 19.1 °C, dT -6.7; rajada 19.06; θe 352 -> 329 a 337 K; no ERA5 a partir de 3.2 a nan km
+Água Doce (123 km, hora 11-12 local): 20.8/19.3 °C -> 14.9 °C, dT -5.9; rajada 22.77; θe 356 -> 333 a 336 K; no ERA5 a partir de 3.2 a nan km
+Videira (152 km, hora 11-12 local): 22.6/20.0 °C -> 19.1 °C, dT -3.5; rajada 20.58; θe 352 -> 339 a 341 K; no ERA5 a partir de 2.6 a 3.2 km
+Caçador (170 km, hora 12-13 local): 21.4/19.5 °C -> 17.4 °C, dT -4.1; rajada -; θe 351 -> 337 a 338 K; no ERA5 a partir de 3.2 a 3.2 km
+
+ERA5 em Chapecó 13 UTC 21.4/20.0 a 531 m; a 687 m: 20.3/19.7; medido 24.4/20.2
+ERA5 com a superfície medida: SBCAPE 1090; SBCIN -13; MLCAPE 436; MLCIN -65; MUCAPE 1090; DCAPE 587; dThetaE_K 17; LCL_m 626; shear_0-1km 17; shear_0-3km 28; shear_0-6km 29
+Foz com a superfície medida:  SBCAPE 1477; SBCIN -151; MLCAPE 1772; MLCIN -42; MUCAPE 1989; DCAPE 1215; dThetaE_K 25; LCL_m 560; shear_0-1km 17; shear_0-3km 16; shear_0-6km 23

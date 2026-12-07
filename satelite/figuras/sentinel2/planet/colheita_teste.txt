@@ -1,0 +1,48 @@
+trecho de 8 a 1 km a oeste do aeroporto; mata = NDVI Planet 27/10 >= 0,80; perda = ΔNDVI S2 < −0,15
+
+== FAIXA 0,5–1,25 km N: mata 31985 px, perda 13345 px (0.417)
+  NDVI depois (12/11) dos pixels de perda: mediana 0.61, p10 0.45, p90 0.71
+    < 0,45 solo/palha: 0.10
+    0,45–0,70 verde com dano: 0.75
+    >= 0,70 leve: 0.15
+  ΔNDVI mediano da perda: -0.27
+  textura Planet (dp 3x3): mata sem perda 0.007, mata com perda 0.006
+  perda em manchas que perderam > 70 % (talhão inteiro): 0.00; 30–70 %: 0.03; <= 30 %: 0.97
+  área mediana da mancha de mata onde há perda: 3051.7 ha (mata sem perda: 3051.7 ha)
+
+== FUNDO: mata 152753 px, perda 969 px (0.006)
+  NDVI depois (12/11) dos pixels de perda: mediana 0.63, p10 0.35, p90 0.72
+    < 0,45 solo/palha: 0.20
+    0,45–0,70 verde com dano: 0.62
+    >= 0,70 leve: 0.18
+  ΔNDVI mediano da perda: -0.24
+  textura Planet (dp 3x3): mata sem perda 0.008, mata com perda 0.010
+  perda em manchas que perderam > 70 % (talhão inteiro): 0.01; 30–70 %: 0.01; <= 30 %: 0.99
+  área mediana da mancha de mata onde há perda: 120.1 ha (mata sem perda: 3051.7 ha)
+
+== razão faixa/fundo da fração de mata com perda
+  toda a perda: faixa 0.417, fundo 0.006, razão 65.8
+  só a que parece colheita: faixa 0.045, fundo 0.001, razão 34.2
+  sem a que parece colheita: faixa 0.372, fundo 0.005, razão 74.0
+
+fração da perda na faixa que parece colheita: 0.11
+fração da perda no fundo que parece colheita: 0.21
+
+== ao longo da faixa (mata, 0,5–1,25 km N), blocos de 0,5 km
+km_leste  n_mata  perda_12/11  perda_09/11  perda_fundo_12/11
+-7.75    1442  0.15  0.08  0.000
+-7.25    1641  0.26  0.14  0.002
+-6.75    3070  0.10  0.01  0.007
+-6.25    3730  0.28  0.89  0.029
+-5.75    3540  0.64  0.71  0.000
+-5.25    3036  0.70  0.59  0.013
+-4.75    3017  0.27  0.15  0.003
+-4.25    3242  0.39  0.25  0.004
+-3.75    2942  0.55  0.33  0.001
+-3.25    3353  0.62  0.46  0.002
+-2.75    1387  0.57  0.45  0.004
+-2.25     737  0.36  0.24  0.006
+-1.75     478  0.10  0.04  0.002
+-1.25     370  0.23  0.15  0.010
+
+mata da faixa com as duas datas: perda 09/11 0.334, 12/11 0.451; perda nova entre 09/11 e 12/11 0.122

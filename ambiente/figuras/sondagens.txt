@@ -1,0 +1,41 @@
+
+## Foz do Iguaçu (83827), 04/11/2026 00 UTC, a 250 km de Chapecó: sem dados
+
+## Foz do Iguaçu (83827), 04/11/2026 12 UTC, a 250 km de Chapecó; 49 níveis, 979 a 18 hPa; superfície T 26.6 Td 23.3
+  SBCAPE 2521.4; SBCIN -139.6; MLCAPE 1995.0; MLCIN -112.5; MUCAPE 2521.4; MUCIN -139.8; DCAPE 1390.4; w_max_DCAPE 52.7; dThetaE_K 30.1; PW_mm 51.5; LCL_m 427.0; Z0C_m 4818.9; ZTw0_m 3895.7; LR75_Kkm 6.2; shear_0-1km 21.7; shear_0-3km 21.7; shear_0-6km 29.0; vento_3-6km 22.8; dir_3-6km 285.0; vmax_0-6km 25.7; z_vmax_m 6000.0
+  z_km: T Td vento dir | 0.0: 26.6 23.3 7 30 | 0.2: 24.5 22.1 14 345 | 0.5: 27.7 19.9 22 330 | 1.0: 24.2 17.9 22 314 | 1.5: 20.1 16.4 22 303 | 2.0: 16.1 14.0 22 297 | 3.0: 10.3 4.0 21 301 | 4.0: 2.8 -5.6 23 287 | 5.0: -1.4 -11.0 23 282 | 6.0: -8.7 -23.0 26 279 | 8.0: -25.6 -28.0 37 267
+  Emanuel: CAPE reversível superfície 900, máx 2179 (origem 995 hPa); pseudoadiabática superfície 2153, máx 3623 (origem 995 hPa)
+
+## Curitiba (83840), 04/11/2026 00 UTC, a 391 km de Chapecó; 176 níveis, 911 a 18 hPa; superfície T 19.3 Td 18.5
+  SBCAPE 506.2; SBCIN -141.3; MLCAPE 776.5; MLCIN -81.5; MUCAPE 1196.2; MUCIN -47.4; DCAPE 1054.0; w_max_DCAPE 45.9; dThetaE_K 19.7; PW_mm 34.1; LCL_m 103.7; Z0C_m 4227.0; ZTw0_m 3272.4; LR75_Kkm 5.9; shear_0-1km 7.6; shear_0-3km 15.4; shear_0-6km 24.1; vento_3-6km 18.5; dir_3-6km 268.5; vmax_0-6km 21.7; z_vmax_m 5600.0
+  z_km: T Td vento dir | 0.0: 19.3 18.5 3 90 | 0.2: 19.6 17.5 8 59 | 0.5: 18.9 17.2 8 22 | 1.0: 17.8 13.1 6 340 | 1.5: 13.9 10.4 7 315 | 2.0: 11.1 7.6 3 286 | 3.0: 5.1 0.7 13 250 | 4.0: 1.9 -29.8 19 278 | 5.0: -6.8 -37.5 19 271 | 6.0: -13.9 -27.3 22 264 | 8.0: -28.3 -34.9 41 232
+
+## Curitiba (83840), 04/11/2026 12 UTC, a 391 km de Chapecó; 57 níveis, 910 a 12 hPa; superfície T 19.1 Td 17.1
+  SBCAPE 161.4; SBCIN -179.9; MLCAPE 98.0; MLCIN -227.3; MUCAPE 509.0; MUCIN -5.0; DCAPE 1114.0; w_max_DCAPE 47.2; dThetaE_K 16.0; PW_mm 36.0; LCL_m 257.6; Z0C_m 3601.1; ZTw0_m 3333.7; LR75_Kkm 6.2; shear_0-1km 12.1; shear_0-3km 18.6; shear_0-6km 22.7; vento_3-6km 20.0; dir_3-6km 268.2; vmax_0-6km 23.8; z_vmax_m 5300.0
+  z_km: T Td vento dir | 0.0: 19.1 17.1 4 8 | 0.2: 17.0 16.5 6 39 | 0.5: 15.8 15.7 9 9 | 1.0: 17.2 9.0 15 331 | 1.5: 14.1 9.4 14 315 | 2.0: 11.0 9.6 14 297 | 3.0: 4.9 -0.5 18 275 | 4.0: -3.0 -6.0 19 273 | 5.0: -7.3 -41.0 21 268 | 6.0: -13.9 -28.0 21 254 | 8.0: -25.1 -37.7 32 238
+
+## Florianópolis (83899), 04/11/2026 00 UTC, a 410 km de Chapecó: sem dados
+
+## Florianópolis (83899), 04/11/2026 12 UTC, a 410 km de Chapecó: sem dados
+
+## Porto Alegre (83971), 04/11/2026 00 UTC, a 349 km de Chapecó: sem dados
+
+## Porto Alegre (83971), 04/11/2026 12 UTC, a 349 km de Chapecó: sem dados
+
+## Santa Maria (83937), 04/11/2026 00 UTC, a 305 km de Chapecó; 58 níveis, 998 a 25 hPa; superfície T 21.7 Td 20.5
+  SBCAPE 318.1; SBCIN -267.4; MLCAPE 337.4; MLCIN -275.1; MUCAPE 844.5; MUCIN -56.3; DCAPE 1311.8; w_max_DCAPE 51.2; dThetaE_K 15.6; PW_mm 49.6; LCL_m 156.3; Z0C_m 4366.2; ZTw0_m 4192.1; LR75_Kkm 6.3; shear_0-1km 8.6; shear_0-3km 16.3; shear_0-6km 32.3; vento_3-6km 21.3; dir_3-6km 284.8; vmax_0-6km 28.5; z_vmax_m 6000.0
+  z_km: T Td vento dir | 0.0: 21.7 20.5 4 120 | 0.2: 20.7 18.7 17 97 | 0.5: 20.6 18.1 14 88 | 1.0: 19.5 16.7 11 69 | 1.5: 18.6 13.7 8 20 | 2.0: 14.9 12.2 8 357 | 3.0: 8.9 7.7 12 296 | 4.0: 2.6 1.2 21 287 | 5.0: -2.6 -22.1 21 291 | 6.0: -9.6 -26.4 28 279 | 8.0: -24.7 -26.0 41 261
+
+## Santa Maria (83937), 04/11/2026 12 UTC, a 305 km de Chapecó; 85 níveis, 996 a 562 hPa; superfície T 19.4 Td 19.4
+  índices falharam: ValueError Specified bound is outside pressure range.
+  z_km: T Td vento dir | 0.0: 19.4 19.4 1 50 | 0.2: 19.6 19.0 7 10 | 0.5: 21.4 16.8 6 17 | 1.0: 19.3 14.7 4 6 | 1.5: 17.2 10.4 1 219 | 2.0: 13.8 7.5 4 190 | 3.0: 6.6 3.7 7 227 | 4.0: 1.2 0.2 25 262
+
+## Uruguaiana (83928), 04/11/2026 00 UTC, a 519 km de Chapecó: sem dados
+
+## Uruguaiana (83928), 04/11/2026 12 UTC, a 519 km de Chapecó; 193 níveis, 996 a 13 hPa; superfície T 20.0 Td 19.7
+  SBCAPE -14.7; SBCIN -286.4; MLCAPE 137.9; MLCIN -162.2; MUCAPE 333.5; MUCIN -35.4; DCAPE 551.6; w_max_DCAPE 33.2; dThetaE_K 5.1; PW_mm 47.9; LCL_m 39.0; Z0C_m 4246.0; ZTw0_m 3891.3; LR75_Kkm 6.1; shear_0-1km 8.5; shear_0-3km 12.9; shear_0-6km 37.5; vento_3-6km 21.2; dir_3-6km 269.8; vmax_0-6km 32.5; z_vmax_m 6000.0
+  z_km: T Td vento dir | 0.0: 20.0 19.7 5 80 | 0.2: 18.7 18.5 11 80 | 0.5: 20.1 18.8 9 86 | 1.0: 19.2 16.9 10 141 | 1.5: 17.3 13.7 9 137 | 2.0: 13.9 8.8 12 151 | 3.0: 7.9 4.0 9 200 | 4.0: 2.0 -4.1 16 258 | 5.0: -3.5 -4.4 29 282 | 6.0: -10.7 -12.0 32 280 | 8.0: -18.4 -41.0 43 271
+
+## Resistencia (87155), 04/11/2026 00 UTC, a 633 km de Chapecó: sem dados
+
+## Resistencia (87155), 04/11/2026 12 UTC, a 633 km de Chapecó: sem dados

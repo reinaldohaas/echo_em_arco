@@ -1,0 +1,4 @@
+superfície 934 hPa 25/24 °C: SBCAPE 4686; SBCIN -35; MLCAPE 2291; MLCIN -33; MUCAPE 4686; DCAPE 1238; w_max_DCAPE 50; dThetaE_K 39; LCL_m 132; shear_0-1km 19; shear_0-3km 19; shear_0-6km 26; vento_3-6km 24; Z0C_m 4402; ZTw0_m 3479
+superfície 934 hPa 25/23 °C: SBCAPE 3664; SBCIN -62; MLCAPE 2134; MLCIN -36; MUCAPE 3664; DCAPE 1237; w_max_DCAPE 50; dThetaE_K 35; LCL_m 263; shear_0-1km 19; shear_0-3km 19; shear_0-6km 26; vento_3-6km 24; Z0C_m 4402; ZTw0_m 3479
+superfície 934 hPa 26/23 °C: SBCAPE 3970; SBCIN -49; MLCAPE 2170; MLCIN -33; MUCAPE 3970; DCAPE 1243; w_max_DCAPE 50; dThetaE_K 36; LCL_m 392; shear_0-1km 19; shear_0-3km 19; shear_0-6km 26; vento_3-6km 24; Z0C_m 4402; ZTw0_m 3479
+superfície 934 hPa 25/21 °C: SBCAPE 1998; SBCIN -122; MLCAPE 1861; MLCIN -43; MUCAPE 1989; DCAPE 1235; w_max_DCAPE 50; dThetaE_K 28; LCL_m 524; shear_0-1km 19; shear_0-3km 19; shear_0-6km 26; vento_3-6km 24; Z0C_m 4402; ZTw0_m 3479

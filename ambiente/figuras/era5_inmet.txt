@@ -1,0 +1,113 @@
+# 1. INMET, hora da maior rajada entre 10 e 17 UTC, e a mudança em relação à hora anterior
+  est   nome                    km  lat     lon     hora  T_antes Td_antes Tmin   dT   p_antes pmax  dpico  dp_1h  rajada dir chuva
+  A810 SANTA ROSA              195  -27.85  -54.45 11-12   22.5    21.3   19.6   -2.9   966.4  971.8   5.4    3.7   16.6  245  23.0
+  B844 SANTO ANGELO            204  -28.28  -54.27 10-11   24.1    22.4   20.8   -3.3   971.0  974.8   3.8    3.3   12.5  183  26.3
+  B835 JOIA                    222  -28.65  -54.11 13-14   19.6    19.6   19.5   -0.1   966.1  968.5   2.4    2.4   17.6   57   1.4
+  A886 TUPANCIRETA             246  -29.09  -53.83 13-14   19.0    19.0   18.8   -0.2   956.2  956.3   0.1   -3.1   12.4   81   2.8
+  A805 SANTO AUGUSTO           138  -27.85  -53.79 11-12   22.7    21.2   19.5   -3.2   947.6  950.4   2.8    2.4   20.4  188  32.1
+  A855 PLANALTO                190  -25.72  -53.75 16-17   29.3    23.7   29.3    0.0   961.1  961.1   0.0   -0.9    7.5  304   0.0
+  A853 CRUZ ALTA               192  -28.60  -53.67 13-14   19.3    19.2   19.2   -0.1   960.3  960.9   0.6   -3.6   13.0   89   nan
+  B833 CRUZ ALTA ( CENTRO)     191  -28.63  -53.61 11-12   19.3    19.3   18.9   -0.4   954.4  956.1   1.7   -0.2    9.9  104  17.2
+  A854 FREDERICO WESTPHALEN     82  -27.40  -53.43 12-13   23.8    22.0   19.1   -4.7   948.8  955.8   7.0    4.8   16.1  310  18.8
+  A856 PALMEIRA DAS MISSOES    109  -27.92  -53.32 11-12   21.8    20.4   18.9   -2.9   935.2  937.1   1.9   -0.2   15.1  192  22.6
+  B838 SALTO DO JACUI          225  -29.10  -53.21 13-14   19.5    19.4   19.3   -0.2   973.5  974.3   0.8   -6.9   13.4   81  10.5
+  A883 IBIRUBA                 175  -28.65  -53.11 14-15   18.7    18.7   18.6   -0.1   955.7  957.4   1.7    1.7   11.8   14   0.8
+  A843 DOIS VIZINHOS           165  -25.70  -53.10 13-14   26.2    22.6   25.9   -0.3   946.8  946.8   0.0   -0.6    6.8  312   0.0
+  B840 SOBRADINHO              254  -29.40  -53.01 16-17   21.6    19.5   21.5   -0.1   960.6  960.7   0.1   -0.5    2.3  303   0.0
+  B842 CARAZINHO               133  -28.32  -52.81 10-11   19.8    19.2   18.8   -1.0   940.5  941.8   1.3    1.0   16.8  101   7.8
+  B846 NONOAI                   28  -27.36  -52.78 13-14   23.9    21.2   18.4   -5.5   943.3  947.9   4.6    2.8   15.4  283  16.7
+  A895 CHAPECO                   6  -27.09  -52.64 13-14    nan     nan    nan    nan   929.3  935.8   6.5    3.1   35.1  311  12.0
+  A837 SOLEDADE                192  -28.86  -52.54 14-15   18.0    18.0   17.9   -0.1   936.3  937.9   1.6   -3.2   11.5   41   nan
+  A839 PASSO FUNDO             124  -28.23  -52.40 10-11   17.7    17.3   17.4   -0.3   926.3  929.6   3.3    1.9   17.2  123  40.0
+  B804 LARANJEIRAS DO SUL      198  -25.37  -52.40 10-11   23.0    18.6   23.0    0.0   908.1  908.7   0.6    0.6   17.7    2   0.0
+  A876 CLEVELANDIA              85  -26.42  -52.35 14-15   21.9    20.0   14.9   -7.0   902.7  905.0   2.3    1.4   22.0   51  13.2
+  A828 ERECHIM                  68  -27.66  -52.31 13-14   18.2    17.8   17.5   -0.7   918.1  921.0   2.9    2.1   18.8  164  38.0
+  B860 RELVADO                 227  -29.10  -52.05 15-16    nan     nan    nan    nan   970.3  972.3   2.0    1.4    6.8  273   0.2
+  A894 SERAFINA CORREA         191  -28.70  -51.87 15-16   18.7    18.7   18.6   -0.1   954.2  954.2   0.0   -3.5    6.9   12   2.0
+  B859 MUCUM                   238  -29.15  -51.87 15-16   19.7    19.7   19.7    0.0   985.6  986.2   0.6    0.4    9.5  290   0.6
+  B861 SAO JOSE DO OURO        128  -27.77  -51.59 11-12   16.3    16.0   16.3    0.0   916.7  919.4   2.7    1.5   18.7  141  38.8
+  A841 JOACABA                 109  -27.17  -51.56 14-15    nan     nan    nan    nan   919.9  922.1   2.2    2.2   29.1  269   7.4
+  A840 BENTO GONCALVES         252  -29.16  -51.53 15-16   18.0    17.8   17.9   -0.1   938.6  938.7   0.1   -3.6   10.5   87   2.0
+  A844 LAGOA VERMELHA          166  -28.22  -51.51 11-12   15.9    15.9   15.8   -0.1   915.0  915.5   0.5    0.5   12.6   98  10.2
+  A875 GENERAL CARNEIRO        153  -26.40  -51.35 15-16   21.5    19.9   15.9   -5.6   901.5  901.8   0.3   -2.7   14.8   81   8.4
+  A898 CAMPOS NOVOS            146  -27.39  -51.22 14-15   15.9    15.7   15.9    0.0   893.0  895.5   2.5    1.4   21.1  205  26.8
+  A859 CACADOR                 170  -26.82  -50.99 15-16   21.1    17.8   16.7   -4.4   902.9  905.5   2.6    2.5   36.4  262   8.4
+  B817 CAXIAS DO SUL - CRIUVA  255  -28.87  -50.98 16-17   17.0    17.0   16.9   -0.1   910.9  912.8   1.9    1.9    7.6  343   0.2
+  A880 VACARIA                 233  -28.51  -50.88 12-13   16.1    16.1   15.9   -0.2   902.9  903.1   0.2   -0.2   11.1   35   7.9
+  A860 CURITIBANOS             204  -27.29  -50.60 13-14   15.7    14.6   15.6   -0.1   899.8  900.7   0.9    0.9   15.1   43   0.0
+  A864 MAJOR VIEIRA            242  -26.39  -50.36 15-16   18.5    17.8   16.3   -2.2   919.6  922.5   2.9    0.7   25.3  328  11.6
+  A865 LAGES                   242  -27.80  -50.34 13-14   15.8    15.4   15.7   -0.1   904.2  904.3   0.1    0.0   18.4  308  16.2
+  A861 RIO DO CAMPO            250  -26.94  -50.15 16-17   16.0    15.4   16.0    0.0   941.1  941.4   0.3    0.0    8.8  174   5.4
+
+  C = raiz(2 dp / 1,08): 3 hPa -> 24 m/s; 4 hPa -> 27 m/s; 5 hPa -> 30 m/s; 6.5 hPa -> 35 m/s
+
+# 2. ERA5 menos INMET (T e Td levados à altitude da estação), estações a até 170 km
+  A895 CHAPECO                 6 km | 9: - | 11: - | 12: - | 13: -
+  B846 NONOAI                 28 km | 9: obs 21.8/19.4 dif -1.6/-0.8 | 11: obs 23.8/19.6 dif -3.1/-0.1 | 12: obs 22.7/20.4 dif -1.8/-0.7 | 13: obs 23.9/21.2 dif -2.6/-1.2
+  A858 XANXERE                34 km | 9: - | 11: - | 12: - | 13: -
+  A828 ERECHIM                68 km | 9: obs 19.4/18.6 dif -1.6/-1.1 | 11: obs 22.2/18.7 dif -4.1/-1.0 | 12: obs 19.3/18.7 dif -1.5/-1.0 | 13: obs 18.2/17.8 dif -0.8/+0.1
+  A854 FREDERICO WESTPHALEN   82 km | 9: obs 22.6/20.6 dif -1.8/-0.8 | 11: obs 23.8/21.3 dif -3.1/-1.6 | 12: obs 23.8/22.0 dif -3.8/-2.6 | 13: obs 19.1/18.9 dif +0.9/+0.6
+  A816 NOVO HORIZONTE         83 km | 9: - | 11: - | 12: - | 13: -
+  A876 CLEVELANDIA            85 km | 9: obs 19.5/17.1 dif -0.2/+0.3 | 11: obs 22.0/18.6 dif -1.6/-0.3 | 12: obs 22.5/19.0 dif -3.0/-0.6 | 13: obs 22.2/19.4 dif -3.6/-1.2
+  A857 SAO MIGUEL DO OESTE    93 km | 9: - | 11: - | 12: - | 13: -
+  A856 PALMEIRA DAS MISSOES  109 km | 9: obs 22.4/19.4 dif -2.5/-0.5 | 11: obs 21.8/20.4 dif -2.6/-1.5 | 12: obs 18.9/18.7 dif -0.4/-0.1 | 13: obs 19.3/19.3 dif -1.3/-1.0
+  A841 JOACABA               109 km | 9: - | 11: - | 12: - | 13: -
+  A839 PASSO FUNDO           124 km | 9: obs 18.4/17.9 dif +0.8/+0.0 | 11: obs 17.6/17.4 dif +1.1/+0.9 | 12: obs 17.5/17.3 dif +0.5/+0.4 | 13: obs 17.6/17.5 dif -0.1/-0.1
+  B861 SAO JOSE DO OURO      128 km | 9: obs 16.4/15.8 dif +1.4/+1.2 | 11: obs 16.3/16.0 dif +1.9/+1.2 | 12: obs 16.7/16.6 dif +1.2/+0.7 | 13: obs 16.7/16.6 dif +0.8/+0.5
+  B845 ESPERANCA DO SUL      132 km | 9: - | 11: - | 12: - | 13: -
+  B842 CARAZINHO             133 km | 9: obs 20.8/19.9 dif -0.9/-1.4 | 11: obs 18.8/18.7 dif +0.4/+0.3 | 12: obs 18.4/18.4 dif +0.3/+0.2 | 13: obs 18.1/18.1 dif +0.1/-0.1
+  A848 DIONISIO CERQUEIRA    135 km | 9: obs 21.0/19.3 dif +0.3/+0.7 | 11: obs 21.6/20.0 dif +0.5/+1.0 | 12: obs 21.9/20.5 dif -0.1/+0.3 | 13: obs 22.3/20.9 dif -1.4/-0.5
+  A805 SANTO AUGUSTO         138 km | 9: obs 23.8/20.1 dif -2.6/-0.3 | 11: obs 22.7/21.2 dif -2.1/-1.4 | 12: obs 19.5/19.3 dif +0.2/-0.1 | 13: obs 19.8/19.7 dif -0.5/-0.8
+  A898 CAMPOS NOVOS          146 km | 9: obs 16.4/15.8 dif +0.4/+0.4 | 11: obs 15.4/14.8 dif +2.2/+2.3 | 12: obs 16.0/15.5 dif +1.4/+1.4 | 13: obs 16.8/15.9 dif +0.5/+1.0
+  A875 GENERAL CARNEIRO      153 km | 9: obs 17.8/17.4 dif -1.3/-2.0 | 11: obs 19.8/18.3 dif -1.8/-1.1 | 12: obs 21.0/18.7 dif -2.4/-0.9 | 13: obs 21.8/19.3 dif -3.0/-1.2
+  B843 AJURICABA             157 km | 9: obs 24.5/20.6 dif -3.7/-1.2 | 11: - | 12: obs 20.0/20.0 dif -0.2/-0.8 | 13: obs 19.6/19.6 dif -0.5/-1.0
+  A843 DOIS VIZINHOS         165 km | 9: obs 21.4/19.2 dif +0.7/+0.3 | 11: obs 24.3/20.9 dif -0.2/-0.4 | 12: obs 25.9/22.1 dif -1.1/-1.1 | 13: obs 26.2/22.6 dif -1.5/-1.4
+  A844 LAGOA VERMELHA        166 km | 9: obs 15.4/15.1 dif +2.2/+2.0 | 11: obs 15.9/15.9 dif +1.8/+0.7 | 12: obs 16.3/16.3 dif +0.8/+0.3 | 13: obs 16.9/16.9 dif -0.3/-0.6
+  A859 CACADOR               170 km | 9: obs 17.5/15.6 dif -0.8/+0.2 | 11: obs 18.2/16.1 dif +0.1/+1.5 | 12: obs 19.9/17.0 dif -1.2/+1.1 | 13: obs 20.8/17.1 dif -2.2/+1.0
+
+# 3. ERA5 no ponto de Foz, 12 UTC, índices (comparar com sondagens.txt)
+  SBCAPE 1640; SBCIN -129; MLCAPE 924; MLCIN -237; MUCAPE 1640; DCAPE 1191; dThetaE_K 23; PW_mm 51; LCL_m 415; ZTw0_m 4044; shear_0-1km 19; shear_0-3km 20; shear_0-6km 26; vento_3-6km 23; dir_3-6km 284; vmax_0-6km 26; z_vmax_m 6000; V850 22; V700 20; V500 26
+  z_km T Td vento dir | 0.0: 26.1 22.9 5 8 | 0.5: 23.5 19.4 16 338 | 1.0: 24.0 17.1 21 313 | 1.5: 20.6 15.7 22 302 | 2.0: 16.7 14.4 21 298 | 3.0: 11.0 4.4 20 295 | 4.0: 4.5 -4.0 22 285 | 5.0: -0.8 -15.0 24 280 | 6.0: -8.5 -18.6 26 277 | 8.0: -23.1 -25.6 33 261
+
+# 4. ERA5 em Chapecó, hora a hora
+  06 UTC (solo 531 m, 21.3/18.4 °C, 3 m/s): SBCAPE 176; SBCIN -361; MLCAPE 799; MLCIN -151; MUCAPE 2031; DCAPE 793; dThetaE_K 11; PW_mm 43; LCL_m 375; ZTw0_m 3348; shear_0-1km 16; shear_0-3km 24; shear_0-6km 26; vento_3-6km 22; dir_3-6km 279; vmax_0-6km 23; z_vmax_m 3800; V850 17; V700 21; V500 22
+  07 UTC (solo 531 m, 21.3/18.3 °C, 3 m/s): SBCAPE 214; SBCIN -366; MLCAPE 917; MLCIN -154; MUCAPE 2788; DCAPE 1045; dThetaE_K 12; PW_mm 47; LCL_m 387; ZTw0_m 3507; shear_0-1km 17; shear_0-3km 21; shear_0-6km 24; vento_3-6km 19; dir_3-6km 275; vmax_0-6km 22; z_vmax_m 6000; V850 18; V700 20; V500 18
+  08 UTC (solo 531 m, 20.6/18.6 °C, 3 m/s): SBCAPE 177; SBCIN -334; MLCAPE 680; MLCIN -176; MUCAPE 2286; DCAPE 685; dThetaE_K 9; PW_mm 49; LCL_m 252; ZTw0_m 3590; shear_0-1km 16; shear_0-3km 23; shear_0-6km 18; vento_3-6km 21; dir_3-6km 294; vmax_0-6km 25; z_vmax_m 2600; V850 19; V700 25; V500 19
+  09 UTC (solo 531 m, 20.3/18.6 °C, 4 m/s): SBCAPE 118; SBCIN -449; MLCAPE 788; MLCIN -219; MUCAPE 2030; DCAPE 677; dThetaE_K 8; PW_mm 47; LCL_m 214; ZTw0_m 3641; shear_0-1km 18; shear_0-3km 27; shear_0-6km 23; vento_3-6km 27; dir_3-6km 289; vmax_0-6km 30; z_vmax_m 3900; V850 20; V700 25; V500 25
+  10 UTC (solo 530 m, 20.5/19.2 °C, 5 m/s): SBCAPE 88; SBCIN -418; MLCAPE 260; MLCIN -326; MUCAPE 1376; DCAPE 684; dThetaE_K 6; PW_mm 47; LCL_m 169; ZTw0_m 3831; shear_0-1km 23; shear_0-3km 29; shear_0-6km 25; vento_3-6km 23; dir_3-6km 268; vmax_0-6km 27; z_vmax_m 2600; V850 23; V700 27; V500 23
+  11 UTC (solo 531 m, 20.8/19.5 °C, 5 m/s): SBCAPE 142; SBCIN -371; MLCAPE 244; MLCIN -295; MUCAPE 1305; DCAPE 747; dThetaE_K 8; PW_mm 48; LCL_m 166; ZTw0_m 3739; shear_0-1km 22; shear_0-3km 31; shear_0-6km 20; vento_3-6km 26; dir_3-6km 284; vmax_0-6km 31; z_vmax_m 2600; V850 24; V700 31; V500 22
+  12 UTC (solo 531 m, 21.0/19.8 °C, 4 m/s): SBCAPE 236; SBCIN -274; MLCAPE 307; MLCIN -212; MUCAPE 1182; DCAPE 679; dThetaE_K 10; PW_mm 49; LCL_m 155; ZTw0_m 3706; shear_0-1km 20; shear_0-3km 29; shear_0-6km 25; vento_3-6km 33; dir_3-6km 282; vmax_0-6km 35; z_vmax_m 4500; V850 23; V700 31; V500 33
+  13 UTC (solo 531 m, 21.4/20.0 °C, 3 m/s): SBCAPE 289; SBCIN -110; MLCAPE 220; MLCIN -145; MUCAPE 793; DCAPE 518; dThetaE_K 11; PW_mm 51; LCL_m 177; ZTw0_m 3705; shear_0-1km 17; shear_0-3km 28; shear_0-6km 29; vento_3-6km 34; dir_3-6km 281; vmax_0-6km 36; z_vmax_m 4600; V850 20; V700 30; V500 35
+  14 UTC (solo 531 m, 20.9/19.6 °C, 3 m/s): SBCAPE 209; SBCIN -80; MLCAPE 215; MLCIN -101; MUCAPE 548; DCAPE 329; dThetaE_K 7; PW_mm 53; LCL_m 170; ZTw0_m 3876; shear_0-1km 15; shear_0-3km 27; shear_0-6km 24; vento_3-6km 31; dir_3-6km 277; vmax_0-6km 33; z_vmax_m 4500; V850 16; V700 29; V500 31
+  15 UTC (solo 531 m, 20.2/19.1 °C, 2 m/s): SBCAPE 60; SBCIN -114; MLCAPE 138; MLCIN -92; MUCAPE 443; DCAPE 252; dThetaE_K 3; PW_mm 52; LCL_m 137; ZTw0_m 3962; shear_0-1km 13; shear_0-3km 25; shear_0-6km 28; vento_3-6km 30; dir_3-6km 273; vmax_0-6km 33; z_vmax_m 4500; V850 14; V700 25; V500 32
+  16 UTC (solo 531 m, 19.7/18.7 °C, 2 m/s): SBCAPE 12; SBCIN -165; MLCAPE 94; MLCIN -113; MUCAPE 417; DCAPE 315; dThetaE_K 4; PW_mm 50; LCL_m 127; ZTw0_m 3857; shear_0-1km 15; shear_0-3km 27; shear_0-6km 27; vento_3-6km 31; dir_3-6km 273; vmax_0-6km 33; z_vmax_m 4500; V850 16; V700 27; V500 31
+
+  às 13 UTC, com a superfície corrigida:
+  23/20.5: SBCAPE 575; SBCIN -47; MLCAPE 327; MLCIN -103; MUCAPE 793; DCAPE 547; dThetaE_K 14; PW_mm 51; LCL_m 322; ZTw0_m 3705; shear_0-1km 17; shear_0-3km 28; shear_0-6km 29; vento_3-6km 34; dir_3-6km 281; vmax_0-6km 36; z_vmax_m 4600; V850 20; V700 30; V500 35
+  24/21: SBCAPE 1080; SBCIN -13; MLCAPE 428; MLCIN -74; MUCAPE 1080; DCAPE 565; dThetaE_K 17; PW_mm 52; LCL_m 385; ZTw0_m 3705; shear_0-1km 17; shear_0-3km 28; shear_0-6km 29; vento_3-6km 34; dir_3-6km 281; vmax_0-6km 36; z_vmax_m 4600; V850 20; V700 30; V500 35
+  25/21: SBCAPE 1343; SBCIN -17; MLCAPE 480; MLCIN -59; MUCAPE 1343; DCAPE 582; dThetaE_K 18; PW_mm 52; LCL_m 512; ZTw0_m 3705; shear_0-1km 17; shear_0-3km 28; shear_0-6km 29; vento_3-6km 34; dir_3-6km 281; vmax_0-6km 36; z_vmax_m 4600; V850 20; V700 30; V500 35
+  25/22: SBCAPE 2131; SBCIN -10; MLCAPE 676; MLCIN -40; MUCAPE 2131; DCAPE 585; dThetaE_K 21; PW_mm 52; LCL_m 384; ZTw0_m 3705; shear_0-1km 17; shear_0-3km 28; shear_0-6km 29; vento_3-6km 34; dir_3-6km 281; vmax_0-6km 36; z_vmax_m 4600; V850 20; V700 30; V500 35
+  25/24: SBCAPE 4019; SBCIN 0; MLCAPE 1354; MLCIN -16; MUCAPE 4019; DCAPE 591; dThetaE_K 29; PW_mm 53; LCL_m 129; ZTw0_m 3705; shear_0-1km 17; shear_0-3km 28; shear_0-6km 29; vento_3-6km 34; dir_3-6km 281; vmax_0-6km 36; z_vmax_m 4600; V850 20; V700 30; V500 35
+
+  transecto oeste-leste na latitude do aeroporto, 13 UTC (lon: T/Td MLCAPE MUCAPE DCAPE V3-6km V700)
+   -56.0: 21.7/20.8    76   395   595   25   23
+   -55.5: 21.3/21.0   100   334   574   28   25
+   -55.0: 21.3/21.3   418   627   559   29   24
+   -54.5: 20.4/20.4   649   864   530   29   24
+   -54.0: 20.2/20.0   457   864   460   31   28
+   -53.5: 21.3/20.5   364   737   460   33   31
+   -53.0: 22.0/20.5   293   786   547   33   30
+   -52.5: 20.5/19.3   146   814   498   34   31
+   -52.0: 19.7/18.3   100   822   469   33   32
+   -51.5: 19.4/17.9    60   690   441   30   32
+   -51.0: 18.4/17.5    88   502   401   26   31
+   -50.5: 17.7/17.2    14   415   357   22   27
+   -50.0: 16.3/16.0     0   285   257   22   24
+
+# 5. θe na superfície antes e depois da linha, e altura (km acima do solo) em que os perfis têm o θe de depois
+  ERA5 Foz 12: θe por km: 0.0:355 0.5:349 1.0:352 1.5:352 2.0:352 2.5:347 3.0:340 3.5:336 4.0:335 4.5:333 5.0:332 5.5:333 6.0:334 6.5:335 7.0:334 7.5:335 8.0:338
+  ERA5 Chapecó 13: θe por km: 0.0:345 0.5:343 1.0:346 1.5:350 2.0:347 2.5:340 3.0:337 3.5:335 4.0:335 4.5:336 5.0:338 5.5:340 6.0:342 6.5:344 7.0:345 7.5:346 8.0:348
+  B846 NONOAI: antes 353 K, depois 337 K, queda 16 K; ERA5 Foz 12: 3.5 km; ERA5 Chapecó 13: 3.2 km
+  A854 FREDERICO WESTPHALEN: antes 354 K, depois 338 K, queda 16 K; ERA5 Foz 12: 3.5 km; ERA5 Chapecó 13: 3.2 km
+  A876 CLEVELANDIA: antes 353 K, depois 333 K, queda 20 K; ERA5 Foz 12: 4.9 km; ERA5 Chapecó 13: nenhum nível
+  A859 CACADOR: antes 346 K, depois 335 K, queda 11 K; ERA5 Foz 12: 4.2 km; ERA5 Chapecó 13: 3.8 km
