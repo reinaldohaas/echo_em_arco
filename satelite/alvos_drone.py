@@ -12,6 +12,7 @@ import json
 import math
 import pathlib
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 import numpy as np
 from pyproj import Transformer
@@ -21,6 +22,7 @@ from scipy.ndimage import binary_opening, gaussian_gradient_magnitude, gaussian_
 import sentinel2_rastro as s2
 
 DEST = pathlib.Path(__file__).resolve().parent / "drone"
+s2.BBOX = (-52.75, -27.19, -52.645, -27.08)  # só a área dos alvos e o fundo até 5 km da reta
 
 
 def datas_limpas():
@@ -48,27 +50,31 @@ def main():
     D = (Y - np.polyval(b, X)) / math.hypot(1, b[0]) / 1000
     O = (ax - X) / 1000
 
-    def ndvi(d):
-        arq = DEST / f"ndvi_{d}.npy"  # cópia local, para retomar se a rede falhar
-        if arq.exists():
-            return np.load(arq)
-        for tent in range(6):
-            try:
-                f = s2.itens(d)
-                v = {k: s2.ler(f, k, transf, w, h, lim, nearest=k == "scl") for k in ("red", "nir", "scl")}
+    def banda(dk):
+        """Uma banda de uma data, com cópia local para retomar se a rede falhar."""
+        d, k = dk
+        arq = DEST / f"{d}_{k}.npy"
+        for tent in range(8):
+            if arq.exists():
                 break
+            try:
+                np.save(arq, s2.ler(s2.itens(d), k, transf, w, h, lim, nearest=k == "scl"))
+                print(d, k, flush=True)
             except (OSError, s2.rasterio.errors.RasterioIOError):
-                if tent == 5:
+                if tent == 7:
                     raise
-        r = np.where(np.isin(v["scl"], (4, 5, 6, 7)), (v["nir"] - v["red"]) / (v["nir"] + v["red"]), np.nan)
-        np.save(arq, r)
-        print(d, "lida", flush=True)
-        return r
+        return np.load(arq)
 
+    def ndvi(d):
+        v = {k: banda((d, k)) for k in ("red", "nir", "scl")}
+        return np.where(np.isin(v["scl"], (4, 5, 6, 7)), (v["nir"] - v["red"]) / (v["nir"] + v["red"]), np.nan)
+
+    ds = datas_limpas()
+    print("datas para árvore perene:", ds, flush=True)
+    with ThreadPoolExecutor(16) as ex:
+        list(ex.map(banda, [(d, k) for d in ["2026-10-20", "2026-11-12"] + ds for k in ("red", "nir", "scl")]))
     antes, depois = ndvi("2026-10-20"), ndvi("2026-11-12")
     dn = depois - antes
-    ds = datas_limpas()
-    print("datas para mata:", ds, flush=True)
     pilha = np.stack([ndvi(d) for d in ds] + [antes])
     n = np.isfinite(pilha).sum(0)
     arv = (np.nanmin(np.where(np.isfinite(pilha), pilha, 9), 0) >= .70) & (n >= 4)
