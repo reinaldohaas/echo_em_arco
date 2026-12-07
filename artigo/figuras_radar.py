@@ -20,6 +20,7 @@ RAIZ = pathlib.Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(RAIZ / "radar"), str(RAIZ / "satelite")]
 import analise_bwer_gancho_granizo as bw  # noqa: E402
 import mapa_danos_trilha as mp  # noqa: E402
+import faixa  # noqa: E402
 from leitor_vol_chapeco import ler_volume_rainbow  # noqa: E402
 
 VOL = RAIZ / "radar" / "dados_chp_vol"
@@ -28,6 +29,14 @@ AX, AY = -4.54, -9.45  # aeroporto, km a partir do radar
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7.5, "axes.titlesize": 8, "xtick.labelsize": 7, "ytick.labelsize": 7, "axes.linewidth": .6,
                      "xtick.major.width": .6, "ytick.major.width": .6, "xtick.major.size": 2.5, "ytick.major.size": 2.5})
 BR = dict(boxstyle="round,pad=.12", fc="white", ec="none", alpha=.85)
+GRAU = lambda x, y: (mp.RAD[0] + np.asarray(x) / mp.KX, mp.RAD[1] + np.asarray(y) / mp.KY)  # km do radar em graus
+
+
+def seta(ax, pt, dx, dy):
+    """Escala regional: a faixa (8 km por 1 km) fica menor que o símbolo do aeroporto e é só apontada."""
+    x = faixa.XA + faixa.OESTE / 2
+    ax.annotate(faixa.rotulo(pt), GRAU(x, faixa.reta(x) + .75), xytext=(dx, dy), textcoords="offset points", ha="center", va="center", fontsize=6.5, zorder=30,
+                bbox=dict(boxstyle="round,pad=.2", fc=faixa.COR, ec="black", lw=.5), arrowprops=dict(arrowstyle="-|>", lw=.8, color="black", shrinkA=0, shrinkB=1, mutation_scale=7))
 
 
 def salvar(fig, pt, en, lang):
@@ -67,6 +76,7 @@ def fig1():
                     ln.set_markeredgewidth(.6)
                 else:
                     ln.set_linewidth(.6)
+            seta(ax, lang == "pt", -22, 36)
             ax.tick_params(labelsize=7)
             ax.set_xticks([-55, -54, -53, -52, -51], ["55°W" if lang == "en" else "55°O", "54°", "53°", "52°", "51°"])
             ax.set_yticks([-29, -28, -27, -26], ["29°S", "28°", "27°", "26°"])
@@ -88,6 +98,7 @@ def painel(ax, x, y, dado, Z, C, cor, pt, **k):
     pc = ax.pcolormesh(x, y, np.ma.masked_invalid(dado)[:-1, :-1], shading="flat", rasterized=True, **k)
     ax.contour(x, y, np.where((Z >= 45) & (C < .85), 1.0, 0.0), levels=[.5], colors=cor, linewidths=.8)
     ax.plot(AX, AY, "*", color="yellow", mec="black", mew=.6, ms=10, zorder=5)
+    faixa.desenhar(ax, z=4)
     ax.set(xlim=(AX - 13, AX + 13), ylim=(AY - 7, AY + 7), aspect="equal", facecolor="#e5e7eb", ylabel="km ao norte do radar" if pt else "km north of the radar")
     for e in (ax.xaxis, ax.yaxis):
         e.set_major_formatter(lambda v, _: f"{v:g}".replace("-", "−"))
@@ -103,6 +114,7 @@ def fig2():
         b = painel(ex[1], x, y, C, Z, C, "black", pt, cmap="viridis", vmin=.5, vmax=1)
         fig.colorbar(a, ax=ex[0], shrink=.9, pad=.01, label="Refletividade (dBZ)" if pt else "Reflectivity (dBZ)")
         fig.colorbar(b, ax=ex[1], shrink=.9, pad=.01, label="Correlação copolar" if pt else "Copolar correlation", format=lambda v, _: f"{v:.1f}".replace(".", "," if pt else "."))
+        ex[0].legend([faixa.marca()], [faixa.rotulo(pt)], loc="lower left", fontsize=7, framealpha=.9)
         ex[0].set_title("(a)", loc="left", fontweight="bold")
         ex[1].set_title("(b)", loc="left", fontweight="bold")
         ex[1].set_xlabel("km a leste do radar" if pt else "km east of the radar")
@@ -116,6 +128,7 @@ def fig3():
         fig, ax = plt.subplots(figsize=(LARG * .9, 3.3), constrained_layout=True)
         a = painel(ax, x, y, V, Z, C, "black", pt, cmap="RdBu_r", vmin=-50, vmax=50)
         fig.colorbar(a, ax=ax, shrink=.9, pad=.01, label="Velocidade radial (m s$^{-1}$)" if pt else "Radial velocity (m s$^{-1}$)", format=lambda v, _: f"{v:.0f}".replace("-", "−"))
+        ax.legend([faixa.marca()], [faixa.rotulo(pt)], loc="lower left", fontsize=7, framealpha=.9)
         ax.set_xlabel("km a leste do radar" if pt else "km east of the radar")
         salvar(fig, "fig3_velocidade_radial.png", "fig3_radial_velocity.png", lang)
 
@@ -134,6 +147,7 @@ def fig4():
                 d = (dt.datetime.fromisoformat(f"{s['date']}T{s['time']}") - bw.T0).total_seconds()
                 px, py = bw.X0 + bw.UX * d, bw.Y0 + bw.UY * d
                 pc = ax.pcolormesh(r * np.sin(az) - px, r * np.cos(az) - py, np.ma.masked_invalid(s["data"][:, :nb])[:-1, :-1], cmap="turbo", vmin=10, vmax=70, shading="flat", rasterized=True)
+                faixa.desenhar(ax, lambda x, y, px=px, py=py: (x - px, y - py), lw=.8, z=3)
                 ax.plot(0, 0, "+", color="black", ms=9, mew=2.6)
                 ax.plot(0, 0, "+", color="white", ms=8, mew=1.3)
                 if abs(AX - px) < 18 and abs(AY - py) < 18:
@@ -145,6 +159,7 @@ def fig4():
                     ax.set_ylabel(f"{s['ele_deg']}°".replace(".", "," if lang == "pt" else "."), fontweight="bold", fontsize=8)
         fig.supxlabel("Distância ao núcleo (km)" if lang == "pt" else "Distance from the core (km)", fontsize=7.5)
         fig.colorbar(pc, ax=ex, shrink=.85, aspect=30, pad=.01, label="Z (dBZ)")
+        fig.legend([faixa.marca()], [faixa.rotulo(lang == "pt")], loc="outside lower right", frameon=False, fontsize=7)
         salvar(fig, "fig4_refletividade_baixos_niveis.png", "fig4_low_level_reflectivity.png", lang)
 
 
@@ -155,6 +170,10 @@ def fig6():
     azA, rA = math.degrees(math.atan2(AX, AY)) % 360, math.hypot(AX, AY)
     alt = lambda r, e: r * np.sin(np.radians(e)) + r ** 2 / (2 * 8495)
     perto = lambda s, az: int(np.abs(((np.asarray(s["azimuths"]) - az + 180) % 360) - 180).argmin())
+    # distâncias em que o corte cruza a faixa de danos
+    ux, uy = AX / rA, AY / rA
+    fx = sorted((faixa.A + d) / (uy - faixa.B * ux) for d in (faixa.SUL, faixa.NORTE))
+    print("corte cruza a faixa de", np.round(fx, 2), "km do radar")
     vs = {h: {v: vol(h, v) for v in VARS} for h in H}
     for lang in ("pt", "en"):
         fig, ex = plt.subplots(3, 4, figsize=(LARG, 5.0), sharex=True, sharey=True, constrained_layout=True)
@@ -185,6 +204,7 @@ def fig6():
                 for y in (3.0, 4.1):
                     ax.axhline(y, color="black", ls="--", lw=.7, zorder=4)
                 ax.axvline(rA, color="black", ls=":", lw=.9, zorder=4)
+                ax.fill_between(fx, 0, .22, fc=faixa.COR, ec="black", lw=.6, zorder=7)
                 ax.set(xlim=(0, ALC), ylim=(0, 6), xticks=[0, 5, 10, 15, 20], yticks=[0, 2, 4, 6])
             ex[li, 0].text(.04, .93, f"{int(h[:2]) - 3}:{h[2:]}", transform=ex[li, 0].transAxes, va="top", fontweight="bold", fontsize=8.5, zorder=8)
         ex[0, 0].text(.4, 3.55, "fusão" if lang == "pt" else "melting", va="center", fontsize=7, zorder=8)
@@ -243,6 +263,7 @@ def fig7():
                     ax.plot(q[:, 0], q[:, 1], color=DANO, lw=1.8 if zoom else 1, zorder=4)
                     if len(pol[n]) == 1:
                         ax.fill(q[:, 0], q[:, 1], color=DANO, alpha=.25, lw=0, zorder=1.5)
+            faixa.desenhar(ax, mp.ll, leste=faixa.LESTE, lw=1.6 if zoom else 1, z=5.5)
             x = np.array([-30, 22])
             ax.plot(*mp.ll(x, a + b * x), "--", color=TR, lw=1.3, zorder=6)
             for h, px, py, _ in mp.TRILHA:
@@ -263,7 +284,7 @@ def fig7():
         ex[0].plot(*mp.RAD, "^", color="black", ms=6, zorder=8)
         ex[0].annotate("Radar", mp.RAD, xytext=(7, 0), textcoords="offset points", va="center", fontweight="bold", zorder=9, bbox=BR)
         ex[0].annotate("CHAPECÓ", (-52.6155, -27.092), ha="center", va="center", fontsize=9, fontweight="bold", zorder=9, bbox=BR)
-        ex[0].annotate("Aeroporto" if pt else "Airport", (-52.667, -27.1335), xytext=(-3, 7), textcoords="offset points", ha="right", zorder=9, bbox=BR)
+        ex[0].annotate("Aeroporto" if pt else "Airport", (-52.667, -27.1335), xytext=(-3, 15), textcoords="offset points", ha="right", zorder=9, bbox=BR)
         ex[0].annotate("Rio Uruguai" if pt else "Uruguay River", (-52.735, -27.236), color=AGUA, fontweight="bold", zorder=9, bbox=BR)
         ex[0].add_patch(plt.Rectangle((ZX[0], ZY[0]), ZX[1] - ZX[0], ZY[1] - ZY[0], fill=False, ec="black", lw=.9, zorder=7))
         ex[0].annotate("(b)", (ZX[1], ZY[1]), xytext=(-2, 3), textcoords="offset points", ha="right", fontweight="bold", zorder=9)
@@ -273,12 +294,12 @@ def fig7():
         for n, (lo, la) in pts.items():
             ex[1].plot(lo, la, "o", color="#7c2d12", ms=3.2, zorder=6)
             ex[1].annotate(n, (lo, la), xytext=OFF[n], textcoords="offset points", ha="center", va="center", zorder=7, fontsize=7, bbox=BR)
-        ex[1].annotate("Pista do aeroporto" if pt else "Airport runway", (-52.6665, -27.1335), xytext=(0, -8), textcoords="offset points", ha="center", va="center", zorder=8, bbox=BR)
+        ex[1].annotate("Pista do\naeroporto" if pt else "Airport\nrunway", (-52.6765, -27.1315), xytext=(0, 0), textcoords="offset points", ha="center", va="center", zorder=8, bbox=BR)
         ex[1].annotate("Lajeado Ferreira", (-52.654, -27.141), xytext=(-48, -13), textcoords="offset points", ha="center", color=AGUA, zorder=8, arrowprops=dict(arrowstyle="-", lw=.6, color=AGUA), bbox=BR)
         L = [("--", TR, 1.4, "Reta ajustada à trilha", "Line fitted to the track"), ("-", AGUA, 1.5, "Rios e lajeados", "Rivers and streams"), ("-", VIA, 1.4, "Rodovias e avenidas", "Highways and main avenues"),
              ("-", RUA, 1, "Outras ruas", "Other streets"), ((0, (4, 2)), LIM, 1, "Divisão de bairros", "Neighbourhood limits"), ("-", DANO, 2, "Bairros com danos mais severos", "Most severely damaged areas")]
         M = [plt.Line2D([], [], ls="", marker="D", ms=5.5, color=c, mec=e, mew=w) for c, e, w in (("white", TR, 1.3), (TR, "white", .6))]
-        fig.legend([plt.Line2D([], [], ls=q[0], color=q[1], lw=q[2]) for q in L] + M, [q[3] if pt else q[4] for q in L] + (["Máximo de cisalhamento (10:24)", "Núcleo de CC baixo"] if pt else ["Shear maximum (10:24)", "Low-CC core"]), ncol=3, loc="outside lower center", frameon=False, fontsize=7)
+        fig.legend([plt.Line2D([], [], ls=q[0], color=q[1], lw=q[2]) for q in L] + M + [faixa.marca(), faixa.marca(True)], [q[3] if pt else q[4] for q in L] + (["Máximo de cisalhamento (10:24)", "Núcleo de CC baixo"] if pt else ["Shear maximum (10:24)", "Low-CC core"]) + [faixa.rotulo(pt), faixa.rotulo_leste(pt)], ncol=3, loc="outside lower center", frameon=False, fontsize=7)
         salvar(fig, "fig7_trilha_danos.png", "fig7_track_damage_map.png", lang)
 
 
@@ -309,12 +330,17 @@ def fig11():
                 P = np.array(s.points)
                 for i, j in zip(s.parts, list(s.parts[1:]) + [len(P)]):
                     ax.plot(P[i:j, 0], P[i:j, 1], color="#ffd400" if ax is a else "black", lw=.6)
+            if ax is a:
+                faixa.desenhar(ax, GRAU, lw=.8, z=8)
+            else:
+                seta(ax, pt, -32, -34)
             ax.plot(*g.AERO, "^", color="white", mec="black", ms=6, zorder=9)
             ax.set(xlim=(g.AERO[0] - r * 1.08, g.AERO[0] + r * 1.08), ylim=(g.AERO[1] - r, g.AERO[1] + r), aspect=q)
             f = (lambda v, _: f"{abs(v):.1f}°".replace(".", ",")) if pt else (lambda v, _: f"{abs(v):.1f}°")
             ax.xaxis.set_major_formatter(lambda v, _, f=f, o="O" if pt else "W": f(v, 0) + o)
             ax.yaxis.set_major_formatter(lambda v, _, f=f: f(v, 0) + "S")
             ax.locator_params(nbins=4)
+        a.legend([faixa.marca()], [faixa.rotulo(pt)], loc="lower left", fontsize=6.5, framealpha=.9)
         ok = (d["cod"] >= 15) & (D <= 200)
         e.axhspan(-38, 0, color="#f5d9a8", lw=0, zorder=0)
         e.plot(d["re"][ok], d["tc"][ok], ".", color="#9aa4b2", ms=1, alpha=.35, rasterized=True, zorder=1)

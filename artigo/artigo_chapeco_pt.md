@@ -141,7 +141,7 @@ As câmeras do aeroporto não mostram funil até 10:29:39, quando a chuva encobr
 
 ![Corte vertical sobre o aeroporto às 10:24, 10:30 e 10:36](../artigo/figuras_pt/fig6_corte_aeroporto.png)
 
-Figura 4. Corte vertical no azimute do aeroporto (206°), com todas as elevações e a largura de 1° do feixe, às 10:24, 10:30 e 10:36 locais: Z, ZDR corrigido, CC e KDP. As linhas tracejadas limitam a fusão (3,0–4,1 km acima do radar); os pontos brancos são gates com Z ≥ 45 dBZ e CC < 0,85; o cinza-escuro é a região acima do feixe mais alto, e o cinza-claro, áreas sem dado; a linha pontilhada marca o aeroporto.
+Figura 4. Corte vertical no azimute do aeroporto (206°), com todas as elevações e a largura de 1° do feixe, às 10:24, 10:30 e 10:36 locais: Z, ZDR corrigido, CC e KDP. As linhas tracejadas limitam a fusão (3,0–4,1 km acima do radar); os pontos brancos são gates com Z ≥ 45 dBZ e CC < 0,85; o cinza-escuro é a região acima do feixe mais alto, e o cinza-claro, áreas sem dado; a linha pontilhada marca o aeroporto, e a barra amarela, a faixa de danos.
 
 Entre 10:30 e 10:36, o núcleo avançou cerca de 13 km, quase em linha reta, para leste. Os cinco bairros citados pela Defesa Civil ficam ao longo dessa trilha (Figura 5), de 0,6 a 2,0 km ao norte dela. Uma reportagem que cita o mapeamento da Defesa Civil descreve o sentido nordeste-sudoeste, mas o mapa original não foi publicado.
 
@@ -149,7 +149,7 @@ Nas imagens Sentinel-2, observou-se uma faixa contínua de perda de vegetação,
 
 ![Trilha do radar, bairros citados e hidrografia](../artigo/figuras_pt/fig7_trilha_danos.png)
 
-Figura 5. (a) Trilha medida pelo radar (horários locais) e (b) bairros com danos citados pela Defesa Civil (pontos e contornos laranja), com rios em azul, ruas em cinza e divisão de bairros em castanho tracejado. Os losangos cheios marcam o núcleo de CC baixo; o losango vazado marca o máximo de cisalhamento das 10:24, quando esse núcleo ainda não existia, e sua posição depende da correção de aliasing. Os bairros indicam área aproximada, não a faixa real de dano. Geometria: © colaboradores do OpenStreetMap.
+Figura 5. (a) Trilha medida pelo radar (horários locais) e (b) bairros com danos citados pela Defesa Civil (pontos e contornos laranja). Os losangos cheios marcam o núcleo de CC baixo; o losango vazado marca o máximo de cisalhamento das 10:24, quando esse núcleo ainda não existia, e sua posição depende da correção de aliasing. Os bairros indicam área aproximada. Em amarelo, como nas demais figuras, a faixa de danos, de 0,25 a 1,25 km ao norte da reta, medida até o aeroporto; o tracejado a leste é só o seu prolongamento. Geometria: © colaboradores do OpenStreetMap.
 
 A faixa passa logo ao norte da pista, onde houve danos no aeroporto, e os bairros citados pela Defesa Civil ocupam a mesma posição em relação à trilha. A distância de cerca de 0,9 km entre o núcleo do radar e a faixa é compatível com a altura do feixe e com o deslocamento entre o núcleo de precipitação e o vento na superfície.
 
@@ -189,7 +189,7 @@ Tabela 3. Contagem dos 28 aspectos para cada hipótese, com os pesos entre parê
 | TL: supercélula e vento em linha reta | 2 (fracos) | 5 (1 forte, 4 fracos) | 13 | 5 | 3 |
 | T: tornado supercelular | 0 | 9 (1 forte, 1 médio, 7 fracos) | 11 | 5 | 3 |
 
-Os três aspectos que faltam são os mesmos para todas as hipóteses, porque se referem a dados ainda não disponíveis: a direção de queda de árvores e estruturas, o vento no aeroporto durante a passagem da linha e o perfil de θe sobre Chapecó. A busca de supercélula da seção 3.7 não foi acrescentada à contagem, pois não é independente dos aspectos já considerados.
+Os três aspectos que faltam são os mesmos para todas as hipóteses, porque se referem a dados ainda não disponíveis: a direção de queda de árvores e estruturas, o vento no aeroporto durante a passagem da linha e o perfil de θe sobre Chapecó. Novas imagens de drone podem mostrar a direção de queda e ajudar a separar L de S e SL, mas não mudariam a avaliação de T e TL, que dependem de uma supercélula não encontrada. A busca de supercélula da seção 3.7 não foi acrescentada à contagem, pois não é independente dos aspectos já considerados.
 
 As hipóteses T e TL dependem de uma supercélula. O radar de Chapecó tem condições de detectar supercélulas, mas nenhuma foi encontrada, pois não foram observados célula isolada, gancho ou BWER evidentes. Esses traços caracterizam as supercélulas (Lemon; Doswell, 1979; NWS, s.d.b), e por isso a falta de BWER recebeu peso forte contra T e TL. Sua ausência, entretanto, tem pouco valor contra um tornado de sistema linear.
 
@@ -414,7 +414,7 @@ A cena PlanetScope de 27 de outubro, com pixel de 3 m, mostra como estavam antes
 
 ![Falsa-cor do Sentinel-2 de 20/10, do PlanetScope de 27/10 e do Sentinel-2 de 12/11, no setor rural e no aeroporto](../artigo/figuras_pt/fig10_falsa_cor.png)
 
-Figura S3. Falsa-cor (infravermelho próximo, vermelho, verde) no setor rural, de 8 a 1 km a oeste do aeroporto (à esquerda), e no aeroporto (à direita). (a) Sentinel-2 de 20/10/2026, pixel de 10 m; (b) PlanetScope de 27/10/2026, pixel de 3 m, antes do evento; (c) Sentinel-2 de 12/11/2026, depois. Tracejado amarelo: faixa de queda de NDVI, de 0,4 a 1,2 km ao norte da reta da trilha do radar (pontilhado branco); estrela: aeroporto. A vegetação aparece em vermelho; onde ela some, por vento, granizo, colheita ou preparo do solo, a área fica clara. Dados: Copernicus Sentinel-2 (ESA); imagem PlanetScope © Planet Labs PBC.
+Figura S3. Falsa-cor (infravermelho próximo, vermelho, verde) no setor rural, de 8 a 1 km a oeste do aeroporto (à esquerda), e no aeroporto (à direita). (a) Sentinel-2 de 20/10/2026, pixel de 10 m; (b) PlanetScope de 27/10/2026, pixel de 3 m, antes do evento; (c) Sentinel-2 de 12/11/2026, depois. Em amarelo, a faixa de danos, de 0,25 a 1,25 km ao norte da reta da trilha do radar (pontilhado branco); estrela: aeroporto. A vegetação aparece em vermelho; onde ela some, por vento, granizo, colheita ou preparo do solo, a área fica clara. Dados: Copernicus Sentinel-2 (ESA); imagem PlanetScope © Planet Labs PBC.
 
 ### Texto S5. Busca de supercélula
 

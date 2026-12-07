@@ -27,6 +27,7 @@ from rasterio.warp import Resampling, reproject  # noqa: E402
 
 RAIZ = pathlib.Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(RAIZ / "satelite")]
+import faixa  # noqa: E402
 import sentinel2_rastro as s2  # noqa: E402
 
 S2F = RAIZ / "satelite" / "figuras" / "sentinel2"
@@ -91,7 +92,10 @@ def mapa(ax, g, img, pt, ultimo, linha=RETA, **k):
     im = ax.imshow(img, extent=(l[0], l[2], l[1], l[3]), origin="upper", **k)
     xr = np.array([l[0], l[2]])
     ax.plot(xr, np.polyval(g["b"], xr), "--", color=linha, lw=1, label="Reta da trilha do radar" if pt else "Radar track line")
-    ax.plot(g["ax"], g["ay"], "*", color="yellow", mec="black", mew=.6, ms=9, label="Aeroporto" if pt else "Airport")
+    faixa.desenhar(ax, lambda x, y: (g["ax"] + (x - faixa.XA) * 1000, np.polyval(g["b"], g["ax"] + (x - faixa.XA) * 1000) + (y - faixa.reta(x)) * 1000), leste=3, lw=1.1, z=3)
+    ax.plot([], [], color=faixa.COR, lw=1.1, path_effects=faixa.CASCA, label=faixa.rotulo(pt))
+    ax.plot([], [], color=faixa.COR, lw=1.1, ls=(0, (3.5, 2.2)), path_effects=faixa.CASCA, label=faixa.rotulo_leste(pt))
+    ax.plot(g["ax"], g["ay"], "*", color="yellow", mec="black", mew=.6, ms=9, zorder=5, label="Aeroporto" if pt else "Airport")
     ax.set(xlim=(g["ax"] - 8000, g["ax"] + 1500), ylim=(y0 - 1000, y0 + 2300))
     ax.set_xticks(g["ax"] + np.arange(-8, 2) * 1000, [f"{v}".replace("-", "−") for v in range(-8, 2)] if ultimo else [])
     ax.set_yticks(y0 + np.arange(-1, 3) * 1000, ["−1", "0", "1", "2"])
@@ -102,6 +106,7 @@ def mapa(ax, g, img, pt, ultimo, linha=RETA, **k):
 
 def perfil_eixo(ax, pt, tit):
     ax.axvline(0, color=RETA, ls="--", lw=.9)
+    faixa.perfil(ax)
     ax.set(xlim=(-3, 4), ylim=(0, None))
     ax.xaxis.set_major_formatter(num(pt, 0))
     ax.set_xlabel("Distância à reta da trilha do radar (km, positiva ao norte)" if pt else "Distance from the radar track line (km, positive to the north)")
@@ -130,14 +135,14 @@ def fig8():
     for pt in (True, False):
         fig, ex = plt.subplots(4, 1, figsize=(LARG * .95, 8.6), constrained_layout=True, gridspec_kw=dict(height_ratios=[1, 1, 1, .72]))
         fc = "Falsa-cor" if pt else "False colour"
-        mapa(ex[0], g, falsa(ANTES), pt, False, "yellow")
-        mapa(ex[1], g, falsa(DEPOIS), pt, False, "yellow")
+        mapa(ex[0], g, falsa(ANTES), pt, False, "white")
+        mapa(ex[1], g, falsa(DEPOIS), pt, False, "white")
         im = mapa(ex[2], g, dn, pt, True, cmap="RdBu", vmin=-.3, vmax=.3)
         fig.colorbar(im, ax=ex[:3], shrink=.3, anchor=(0, 0), pad=.01, label="ΔNDVI", format=num(pt), ticks=[-.3, -.15, 0, .15, .3] if 0 else [-.3, -.2, -.1, 0, .1, .2, .3])
         for a, t in zip(ex, (f"(a) {fc}, {data(ANTES, pt)}", f"(b) {fc}, {data(DEPOIS, pt)}", f"(c) ΔNDVI, {data(DEPOIS, pt)} − {data(ANTES, pt)}")):
             a.set_title(t, loc="left", fontweight="bold")
         ex[1].set_ylabel("km ao norte da reta da trilha do radar" if pt else "km north of the radar track line")
-        ex[0].legend(loc="lower left", fontsize=7, framealpha=.85)
+        ex[2].legend(loc="lower left", ncol=2, fontsize=6.5, framealpha=.85)
         for d, c in ((NOVE, "#1f77b4"), (DEPOIS, "#d95f02")):
             ex[3].plot(*P[d], lw=1.3, color=c, label=data(d, pt))
         perfil_eixo(ex[3], pt, "(d) Perfil transversal à trilha, todo o recorte" if pt else "(d) Profile across the track, whole scene subset")
@@ -201,7 +206,7 @@ def fig9():
         ex[1].set_title(f"(b) ΔNDVI na vegetação densa (NDVI ≥ 0,80), {dt}" if pt else f"(b) ΔNDVI in dense vegetation (NDVI ≥ 0.80), {dt}", loc="left", fontweight="bold")
         for a in ex[:2]:
             a.set_ylabel("km ao norte da reta" if pt else "km north of the line")
-        ex[0].legend(loc="lower right", fontsize=7, framealpha=.85)
+        ex[0].legend(loc="lower right", ncol=2, fontsize=6.5, framealpha=.85)
         ex[2].plot(x, [100 * float(q["frac_perda_mata"]) for q in R], "-o", ms=2.5, lw=1.3, color="#166534", label="Vegetação densa (NDVI ≥ 0,80)" if pt else "Dense vegetation (NDVI ≥ 0.80)")
         ex[2].plot(*per, "-s", ms=2.5, lw=1.3, color="#6a3d9a", label="Árvores perenes" if pt else "Perennial trees")
         ex[2].plot(x, [100 * float(q["frac_perda_nao_mata"]) for q in R], "-^", ms=2.5, lw=1.3, color="#b45309", label="Demais pixels (NDVI < 0,80)" if pt else "Other pixels (NDVI < 0.80)")
@@ -219,9 +224,9 @@ def fig10():
             for j, (x0, x1, y0, y1) in enumerate(z.TRECHOS):
                 ax = ex[i, j]
                 ax.imshow(img, extent=z.EXT, interpolation="antialiased" if i == 1 else "nearest")
-                for k, cor, ls in (("faixa", "#facc15", (0, (6, 4))), ("trilha", "white", (0, (1.5, 1.5)))):
-                    for q in z.LINHAS[k]:
-                        ax.plot(*z.km_linha(*q), color=cor, lw=1.2, ls=ls)
+                xt, yt = z.km_linha(*z.LINHAS["trilha"][0])
+                ax.plot(xt, yt, color="white", lw=1.2, ls=(0, (1.5, 1.5)))
+                faixa.desenhar(ax, lambda x, y: (x - faixa.XA, np.interp(x - faixa.XA, xt, yt) + y - faixa.reta(x)), leste=5, lw=1.1, z=3)
                 ax.plot(0, .5, "*", ms=9, color="#facc15", mec="black", mew=.6)
                 ax.set(xlim=(x0, x1), ylim=(y0, y1), aspect="equal", yticks=[0, 1, 2])
                 ax.xaxis.set_major_formatter(num(pt, 0))
@@ -231,8 +236,8 @@ def fig10():
         ex[1, 0].set_ylabel("km ao norte da reta da trilha do radar" if pt else "km north of the radar track line")
         for a in ex[2]:
             a.set_xlabel("km a leste do aeroporto" if pt else "km east of the airport")
-        H = [plt.Line2D([], [], color="#d9a800", ls=(0, (6, 4)), lw=1.2), plt.Line2D([], [], color="white", ls=(0, (1.5, 1.5)), lw=1.2, path_effects=[pe.withStroke(linewidth=2.6, foreground="#777777")]), plt.Line2D([], [], ls="", marker="*", ms=9, color="#facc15", mec="black", mew=.6)]
-        fig.legend(H, ["Faixa de queda de NDVI", "Reta da trilha do radar", "Aeroporto"] if pt else ["NDVI-loss swath", "Radar track line", "Airport"], ncol=3, loc="outside lower center", frameon=False, fontsize=7.5)
+        H = [faixa.marca(), faixa.marca(True), plt.Line2D([], [], color="white", ls=(0, (1.5, 1.5)), lw=1.2, path_effects=[pe.withStroke(linewidth=2.6, foreground="#777777")]), plt.Line2D([], [], ls="", marker="*", ms=9, color="#facc15", mec="black", mew=.6)]
+        fig.legend(H, [faixa.rotulo(pt), faixa.rotulo_leste(pt)] + (["Reta da trilha do radar", "Aeroporto"] if pt else ["Radar track line", "Airport"]), ncol=4, loc="outside lower center", frameon=False, fontsize=7.5)
         salvar(fig, pt, "fig10_falsa_cor.png" if pt else "fig10_false_colour.png")
 
 
