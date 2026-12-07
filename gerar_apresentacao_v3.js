@@ -136,7 +136,7 @@ s.addImage(encaixar("assets/sentinel2/falsa_antes.jpg", 2150, 600, 0.5, 1.2, 8.6
 s.addImage(encaixar("assets/sentinel2/falsa_depois.jpg", 2150, 600, 0.5, 3.65, 8.6, 2.4));
 texto(s, "20/10 (antes)", { x: 0.6, y: 1.25, w: 2.2, h: 0.35, fontSize: 14, bold: true, color: COR.texto, fill: { color: COR.fundo } });
 texto(s, "12/11 (depois)", { x: 0.6, y: 3.7, w: 2.2, h: 0.35, fontSize: 14, bold: true, color: COR.texto, fill: { color: COR.fundo } });
-numero(s, 9.35, 1.2, 3.48, "~0,6 km", "Largura da faixa, por pelo menos 6 km; ausente em 2024 e 2025", COR.ciano, 30);
+numero(s, 9.35, 1.2, 3.48, "0,75–1 km", "Largura da faixa, por pelo menos 6 km; ausente em 2024 e 2025", COR.ciano, 30);
 numero(s, 9.35, 2.9, 3.48, "6,5×", "Perda de NDVI na faixa × fora dela; vento ou granizo", COR.ambar, 26);
 texto(s, "Falsa-cor: vegetação em vermelho. Copernicus Sentinel-2 (ESA). NDVI ≥ 0,80 no PlanetScope de 27/10 inclui lavoura densa.", { x: 9.35, y: 4.6, w: 3.48, h: 1.4, fontSize: 12, color: COR.suave, valign: "top" });
 
