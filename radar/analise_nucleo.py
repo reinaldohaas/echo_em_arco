@@ -86,6 +86,7 @@ def main():
             x, y, r = xy(c["V"], V.shape[1])
             azs = c["V"]["azimuths"]
             Z, CC, ZDR, KDP, W = [cortar(c[k]) for k in ("dBZ", "RhoHV", "ZDR", "KDP", "W")]
+            ZDR = ZDR - .6  # viés medido em chuva fraca
             mas = (Z >= 45) & (CC < .85) & (r > 5)
             rot, n = label(mas, structure=np.ones((3, 3)))
             if h == "133004":

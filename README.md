@@ -8,7 +8,7 @@ Análise preliminar do evento de 4 de novembro de 2026, com volumes brutos do ra
 
 **Hipótese principal: microexplosão dentro de uma linha em arco. O caso não está fechado.** A Defesa Civil confirmou tornado. Estes dados pesam contra tornado supercelular, sobretudo pela ausência de BWER, mas não permitem descartar tornado de sistema linear. O teste que falta é o levantamento da direção de queda em campo.
 
-Vídeos e fotos publicados, com a contagem a favor e contra cada hipótese, estão em [`CHECKLIST_HIPOTESES.md`](CHECKLIST_HIPOTESES.md). Contando só dados observados e aplicando a literatura citada, 12 itens favorecem vento linear e nenhum favorece tornado supercelular, que tem 9 contra. A faixa de queda de NDVI vista no Sentinel-2 (~0,6 km por ≥ 6 km) não aparece nos mesmos meses de 2024 e 2025, então está ligada ao evento; entra com peso fraco a favor de vento descendente, porque pode ser granizo. O CC anômalo e o cisalhamento são neutros. Nenhum é decisivo, e esses itens não distinguem microexplosão de outros mecanismos de vento linear. Ainda faltam a direção de queda e a série de vento durante a passagem.
+Vídeos e fotos publicados, com a contagem a favor e contra cada hipótese, estão em [`CHECKLIST_HIPOTESES.md`](CHECKLIST_HIPOTESES.md). Contando só dados observados e aplicando a literatura citada, 11 itens favorecem vento linear e nenhum favorece tornado supercelular, que tem 9 contra. A faixa de queda de NDVI vista no Sentinel-2 (~0,6 km por ≥ 6 km) não aparece nos mesmos meses de 2024 e 2025, então está ligada ao evento; entra com peso fraco a favor de vento descendente, porque pode ser granizo. O CC anômalo e o cisalhamento são neutros. Nenhum é decisivo, e esses itens não distinguem microexplosão de outros mecanismos de vento linear. Ainda faltam a direção de queda e a série de vento durante a passagem.
 
 | Contagem | A favor | Contra |
 |---|---|---|
@@ -22,7 +22,7 @@ Os pesos são julgamento e vários itens não são independentes. Tornado de sis
 | Forma no radar | Linha em arco, sem supercélula isolada | Favorece vento em linha reta; não exclui tornado |
 | Corrente ascendente | ZDR de ~2 dB até 4,6–5,3 km às 10:12–10:18; topos esfriam de −79 °C para −85 °C até as 10:20 e depois aquecem | Compatível com microexplosão logo depois |
 | Chuva perto do solo | Com CC ≥ 0,90, a camada mais baixa fica em 58, 59,5 e 58 dBZ (10:24, 10:30, 10:36); em 2–3 km, Z cai de 63,5 para 57 dBZ | Apoio fraco; não há descida nítida de um máximo |
-| Vento atrás da linha, 10:30 | Componente radial de 27 m/s a 130 m e 18 m/s a 810 m | Compatível com saída de ar; só uma varredura |
+| Vento atrás da linha, 10:30 | Aumenta com a altura: 27 m/s a 0,17 km, 40 m/s a 1,2 km e 42–45 m/s de 1,6 a 2,5 km, de oeste-sudoeste (vento uniforme ajustado) | Jato traseiro elevado; neutro entre as hipóteses. O resultado anterior (mais forte embaixo) era artefato de projeção |
 | Cisalhamento | Às 10:30, em 2 km e sem *gates* dobrados, fica entre os maiores da varredura até ~0,7 km acima do radar; não se mantém às 10:24 nem às 10:36 | Sinal localizado, mas ambíguo: radar único não separa rotação de cisalhamento |
 | *Overshoot* | Topos borbulhantes no visível, 212 km² a ~6 km do núcleo às 10:30; canal 13 no limiar (contraste de 6,6 K para um limiar de 6,5 K) | Apoio moderado; há outros aglomerados no recorte |
 | CC anômalo | CC ≈ 0,74, ZDR ≈ 0 e KDP ≈ 1,1 °/km nos *gates* mais fortes | **Principal pendência:** granizo em fusão ou detritos. Detritos não são argumento contra microexplosão, pois vento linear forte também pode erguê-los. |
@@ -77,7 +77,9 @@ Figura: [`assets/radar_v2/corte_vertical.png`](assets/radar_v2/corte_vertical.pn
 |---|---|
 | [`CHECKLIST_HIPOTESES.md`](CHECKLIST_HIPOTESES.md) | Os 28 aspectos, as cinco hipóteses e as fontes |
 | [`artigo/artigo_chapeco_pt.pdf`](artigo/artigo_chapeco_pt.pdf), [`artigo/artigo_chapeco_pt.md`](artigo/artigo_chapeco_pt.md) | Artigo em português, em PDF e em texto |
-| [`artigo/figuras_radar.py`](artigo/figuras_radar.py), [`artigo/figura5.py`](artigo/figura5.py) | Figuras 1, 4, 5, 6, 7 e 11 do artigo, em português e inglês |
+| [`artigo/figuras_radar.py`](artigo/figuras_radar.py), [`artigo/figura5.py`](artigo/figura5.py) | Figuras 1 a 7 e 11 do artigo, em português e inglês |
+| [`artigo/figuras_satelite.py`](artigo/figuras_satelite.py) | Figuras 8, 9 e 10 e perda de NDVI nas árvores perenes ([saída](satelite/figuras/sentinel2/arvores_perenes.txt)) |
+| [`radar/perfil_vento_fixo.py`](radar/perfil_vento_fixo.py) | Vento atrás da linha por altura, em caixas fixas ([saída](radar/figuras/perfil_vento_fixo.txt)) |
 | [`radar/busca_mesociclone.py`](radar/busca_mesociclone.py) | Busca de mesociclone e teste com vórtices sintéticos ([saída](radar/figuras/busca_mesociclone.txt)) |
 | [`radar/granizo_faixa.py`](radar/granizo_faixa.py) | Refletividade e granizo na faixa de queda de NDVI |
 | [`satelite/baixar_tre.py`](satelite/baixar_tre.py), [`satelite/perfil_tre.py`](satelite/perfil_tre.py), [`satelite/resumo_tre.py`](satelite/resumo_tre.py) | Método de Rosenfeld et al. (2008) com o GOES-19 ([saída](satelite/figuras/resumo_tre.txt)); requer PythonicDISORT e miepython |

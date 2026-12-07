@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
-r"""Figuras 1, 4, 6, 7 e 11 do artigo, desenhadas no tamanho final (17,2 cm, 400 dpi, letras de 7 a 8 pt), em português e inglês.
+r"""Figuras 1, 2, 3, 4, 6, 7 e 11 do artigo, desenhadas no tamanho final (17,2 cm, 400 dpi, letras de 7 a 8 pt), em português e inglês.
 
 Os dados e critérios são os dos scripts originais (compor_echotop_satelite.py, analise_bwer_gancho_granizo.py,
 corte_aeroporto_fusao_detritos.py e mapa_danos_trilha.py); aqui só muda o desenho. Horários locais (UTC-3).
-Uso: python artigo/figuras_radar.py [1 4 6 7 11]
+Uso: python artigo/figuras_radar.py [1 2 3 4 6 7 11]
 """
 import datetime as dt
 import json
@@ -73,6 +73,51 @@ def fig1():
             ax.set_title(f"({'abcdef'[n]}) {t:%H:%M}", loc="left", fontweight="bold")
         fig.colorbar(im, ax=ex, orientation="horizontal", shrink=.6, aspect=40, pad=.02, label=rot)
         salvar(fig, "fig1_echotop_goes19.png", "fig1_echotop_goes19.png", lang)
+
+
+def campos():
+    """Campos de 13:30 UTC a 0,5°; contorno: Z >= 45 dBZ e CC < 0,85."""
+    import analise_rotacao as ar
+    s, V, Vq, *_ = ar.v_qc("133004", 0)
+    Z, C = [ar.campo(ar.volume("133004", v)[0]) for v in ("dBZ", "RhoHV")]
+    x, y, _ = ar.geom(s, V.shape[1])
+    return x, y, Z, C, Vq
+
+
+def painel(ax, x, y, dado, Z, C, cor, pt, **k):
+    pc = ax.pcolormesh(x, y, np.ma.masked_invalid(dado)[:-1, :-1], shading="flat", rasterized=True, **k)
+    ax.contour(x, y, np.where((Z >= 45) & (C < .85), 1.0, 0.0), levels=[.5], colors=cor, linewidths=.8)
+    ax.plot(AX, AY, "*", color="yellow", mec="black", mew=.6, ms=10, zorder=5)
+    ax.set(xlim=(AX - 13, AX + 13), ylim=(AY - 7, AY + 7), aspect="equal", facecolor="#e5e7eb", ylabel="km ao norte do radar" if pt else "km north of the radar")
+    for e in (ax.xaxis, ax.yaxis):
+        e.set_major_formatter(lambda v, _: f"{v:g}".replace("-", "−"))
+    return pc
+
+
+def fig2():
+    x, y, Z, C, _ = campos()
+    for lang in ("pt", "en"):
+        pt = lang == "pt"
+        fig, ex = plt.subplots(2, 1, figsize=(LARG * .9, 6.3), sharex=True, constrained_layout=True)
+        a = painel(ex[0], x, y, Z, Z, C, "white", pt, cmap="turbo", vmin=20, vmax=70)
+        b = painel(ex[1], x, y, C, Z, C, "black", pt, cmap="viridis", vmin=.5, vmax=1)
+        fig.colorbar(a, ax=ex[0], shrink=.9, pad=.01, label="Refletividade (dBZ)" if pt else "Reflectivity (dBZ)")
+        fig.colorbar(b, ax=ex[1], shrink=.9, pad=.01, label="Correlação copolar" if pt else "Copolar correlation", format=lambda v, _: f"{v:.1f}".replace(".", "," if pt else "."))
+        ex[0].set_title("(a)", loc="left", fontweight="bold")
+        ex[1].set_title("(b)", loc="left", fontweight="bold")
+        ex[1].set_xlabel("km a leste do radar" if pt else "km east of the radar")
+        salvar(fig, "fig2_refletividade_cc.png", "fig2_reflectivity_copolar_correlation.png", lang)
+
+
+def fig3():
+    x, y, Z, C, V = campos()
+    for lang in ("pt", "en"):
+        pt = lang == "pt"
+        fig, ax = plt.subplots(figsize=(LARG * .9, 3.3), constrained_layout=True)
+        a = painel(ax, x, y, V, Z, C, "black", pt, cmap="RdBu_r", vmin=-50, vmax=50)
+        fig.colorbar(a, ax=ax, shrink=.9, pad=.01, label="Velocidade radial (m s$^{-1}$)" if pt else "Radial velocity (m s$^{-1}$)", format=lambda v, _: f"{v:.0f}".replace("-", "−"))
+        ax.set_xlabel("km a leste do radar" if pt else "km east of the radar")
+        salvar(fig, "fig3_velocidade_radial.png", "fig3_radial_velocity.png", lang)
 
 
 def fig4():
@@ -160,7 +205,7 @@ def fig7():
     for e in E:
         t = e.get("tags", {})
         n = t.get("name")
-        if n in mp.SEVEROS + mp.OUTROS and (t.get("place") or t.get("admin_level") == "10"):
+        if n in mp.SEVEROS and (t.get("place") or t.get("admin_level") == "10"):
             if mp.centro(e):
                 pts.setdefault(n, mp.centro(e))
             if e["type"] == "relation" and mp.aneis(e):
@@ -203,12 +248,12 @@ def fig7():
             for h, px, py, _ in mp.TRILHA:
                 lo, la = mp.ll(px, py)
                 if xl[0] < lo < xl[1]:
-                    ax.plot(lo, la, "D", color=TR, ms=5.5, mec="white", mew=.6, zorder=8)
+                    ax.plot(lo, la, "D", color="white" if h == "13:24" else TR, ms=5.5, mec=TR if h == "13:24" else "white", mew=1.3 if h == "13:24" else .6, zorder=8)
                     ax.annotate(f"{int(h[:2]) - 3}:{h[3:]}", (lo, la), xytext=(0, -13), textcoords="offset points", ha="center", color="#881337", fontweight="bold", zorder=9, bbox=BR)
             ax.set(xlim=xl, ylim=yl, aspect=1 / math.cos(math.radians(27.13)))
             f = (lambda v, _: f"{abs(v):.2f}°".replace(".", ",")) if pt else (lambda v, _: f"{abs(v):.2f}°")
-            ax.xaxis.set_major_formatter(f)
-            ax.yaxis.set_major_formatter(f)
+            ax.xaxis.set_major_formatter(lambda v, _, f=f, o="O" if pt else "W": f(v, 0) + o)
+            ax.yaxis.set_major_formatter(lambda v, _, f=f: f(v, 0) + "S")
             ax.set_xticks([-52.68, -52.66, -52.64, -52.62, -52.60, -52.58] if zoom else [-52.8, -52.7, -52.6, -52.5])
             ax.set_yticks([-27.14, -27.12, -27.10] if zoom else [-27.25, -27.2, -27.15, -27.1, -27.05])
             km = 5 if not zoom else 1
@@ -232,7 +277,8 @@ def fig7():
         ex[1].annotate("Lajeado Ferreira", (-52.654, -27.141), xytext=(-48, -13), textcoords="offset points", ha="center", color=AGUA, zorder=8, arrowprops=dict(arrowstyle="-", lw=.6, color=AGUA), bbox=BR)
         L = [("--", TR, 1.4, "Reta ajustada à trilha", "Line fitted to the track"), ("-", AGUA, 1.5, "Rios e lajeados", "Rivers and streams"), ("-", VIA, 1.4, "Rodovias e avenidas", "Highways and main avenues"),
              ("-", RUA, 1, "Outras ruas", "Other streets"), ((0, (4, 2)), LIM, 1, "Divisão de bairros", "Neighbourhood limits"), ("-", DANO, 2, "Bairros com danos mais severos", "Most severely damaged areas")]
-        fig.legend([plt.Line2D([], [], ls=q[0], color=q[1], lw=q[2]) for q in L], [q[3] if pt else q[4] for q in L], ncol=3, loc="outside lower center", frameon=False, fontsize=7)
+        M = [plt.Line2D([], [], ls="", marker="D", ms=5.5, color=c, mec=e, mew=w) for c, e, w in (("white", TR, 1.3), (TR, "white", .6))]
+        fig.legend([plt.Line2D([], [], ls=q[0], color=q[1], lw=q[2]) for q in L] + M, [q[3] if pt else q[4] for q in L] + (["Máximo de cisalhamento (10:24)", "Núcleo de CC baixo"] if pt else ["Shear maximum (10:24)", "Low-CC core"]), ncol=3, loc="outside lower center", frameon=False, fontsize=7)
         salvar(fig, "fig7_trilha_danos.png", "fig7_track_damage_map.png", lang)
 
 
@@ -266,8 +312,8 @@ def fig11():
             ax.plot(*g.AERO, "^", color="white", mec="black", ms=6, zorder=9)
             ax.set(xlim=(g.AERO[0] - r * 1.08, g.AERO[0] + r * 1.08), ylim=(g.AERO[1] - r, g.AERO[1] + r), aspect=q)
             f = (lambda v, _: f"{abs(v):.1f}°".replace(".", ",")) if pt else (lambda v, _: f"{abs(v):.1f}°")
-            ax.xaxis.set_major_formatter(f)
-            ax.yaxis.set_major_formatter(f)
+            ax.xaxis.set_major_formatter(lambda v, _, f=f, o="O" if pt else "W": f(v, 0) + o)
+            ax.yaxis.set_major_formatter(lambda v, _, f=f: f(v, 0) + "S")
             ax.locator_params(nbins=4)
         ok = (d["cod"] >= 15) & (D <= 200)
         e.axhspan(-38, 0, color="#f5d9a8", lw=0, zorder=0)
@@ -287,5 +333,5 @@ def fig11():
 
 
 if __name__ == "__main__":
-    for n in sys.argv[1:] or ["1", "4", "6", "7", "11"]:
+    for n in sys.argv[1:] or ["1", "2", "3", "4", "6", "7", "11"]:
         globals()["fig" + n]()

@@ -4,6 +4,8 @@ r"""Complementos de teste_microexplosao.py.
  A. O salto de 0,5° e 0,9° às 13:30: posição, V bruta e V corrigida do maior par em 1 km; quantas dobras cada lado recebeu.
  B. Perfil do vento atrás da linha: V na caixa 2 a 8 km a oeste do núcleo, por elevação. Um máximo raso indica saída de ar
     junto ao solo. A caixa é grande para reduzir o peso de gates isolados.
+    ATENÇÃO: o resultado de B (27 m/s embaixo, 18 m/s a 810 m) é artefato de projeção, porque a caixa acompanha o núcleo e
+    muda de azimute com a elevação. Use perfil_vento_fixo.py.
 Saída: radar/figuras/teste_microexplosao_2_saida.txt
 """
 import pathlib

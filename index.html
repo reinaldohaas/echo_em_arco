@@ -671,7 +671,7 @@
           <tr><td><strong>Forma no radar</strong></td><td>Linha em arco; sem supercélula isolada</td><td>Favorece vento em linha reta; não exclui tornado</td></tr>
           <tr><td><strong>Ciclo da corrente ascendente</strong></td><td>Coluna de ZDR às 10:12–10:18; topos esfriam de −79 °C para −85 °C até as 10:20</td><td>Compatível com microexplosão logo depois</td></tr>
           <tr><td><strong>Chuva perto do solo</strong></td><td>Z com CC ≥ 0,90: 58, 59,5 e 58 dBZ na camada mais baixa; em 2–3 km cai de 63,5 para 57 dBZ</td><td>Apoio fraco; não há descida nítida de um máximo</td></tr>
-          <tr><td><strong>Vento atrás da linha</strong></td><td>27 m/s a 130 m; 18 m/s a 810 m, às 10:30</td><td>Compatível com saída de ar; só uma varredura e só a componente radial</td></tr>
+          <tr><td><strong>Vento atrás da linha</strong></td><td>Aumenta com a altura: 27 m/s a 0,17 km, 40 m/s a 1,2 km e 42–45 m/s de 1,6 a 2,5 km, às 10:30</td><td>Jato traseiro elevado; neutro entre as hipóteses. O resultado anterior, com vento mais forte embaixo, era artefato de projeção</td></tr>
           <tr><td><strong>Cisalhamento</strong></td><td>Às 10:30, em 2 km e sem <em>gates</em> dobrados, fica entre os maiores da varredura até ~0,7 km acima do radar; não se mantém às 10:24 nem às 10:36</td><td>Sinal localizado, mas ambíguo: radar único não separa rotação de cisalhamento</td></tr>
           <tr><td><strong>CC anômalo</strong></td><td>CC ≈ 0,74, ZDR ≈ 0 e KDP baixo; só neste núcleo, entre 45 com Z ≥ 55 dBZ</td><td><strong>Principal pendência:</strong> granizo em fusão ou detritos. Detritos não são argumento contra microexplosão, pois vento linear forte também pode erguê-los. A assinatura acompanha a área construída, não a faixa do satélite, e às 10:30 ocupa a borda dianteira da linha, de 7 km a oeste a 3 km a leste do aeroporto, por um único volume: um campo largo, não uma bolha presa a um vórtice. O anel de CC baixo em volta do radar às 10:36–10:42 é contaminação, não detrito.</td></tr>
           <tr><td><strong>Faixa de dano</strong></td><td>Sentinel-2: queda de NDVI contínua de ~0,6 km por ≥ 6 km, 0,4–1,2 km ao norte da trilha do radar; perda 6,5 vezes maior que fora dela, e nenhuma faixa nos mesmos meses de 2024 e 2025</td><td>Ligada ao evento, por vento ou granizo. Se for vento, um tornado com essa largura seria, em média, forte (Brooks, 2004) e exigiria a supercélula que o radar não mostra. Apoio fraco ao vento descendente</td></tr>
@@ -722,7 +722,7 @@
         </div>
         <div class="gallery-item">
           <img src="assets/radar_v2/vento.png" alt="Vento atrás da linha por altura às 10:30" loading="lazy" />
-          <div class="gallery-caption"><strong>Vento atrás da linha, 10:30.</strong> A componente em direção ao radar cai de 27 m/s a 130 m para 18 m/s a 810 m. Vale para uma única varredura, e as alturas são acima do radar.</div>
+          <div class="gallery-caption"><strong>Vento atrás da linha, 10:30.</strong> A queda de 27 m/s a 130 m para 18 m/s a 810 m nesta figura é artefato de projeção: a caixa de medida mudava de azimute com a elevação. Em caixas fixas, o vento aumenta com a altura.</div>
         </div>
         <div class="gallery-item">
           <img src="assets/radar_v2/cisalhamento.png" alt="Velocidade radial e cisalhamento em 2 km, sem gates dobrados" loading="lazy" />
@@ -1126,7 +1126,7 @@
         ctx.font = '15px Inter, sans-serif';
         ctx.fillText('Corrente ascendente forte, depois enfraquece', 840, 455);
         ctx.fillText('Chuva intensa até a camada mais baixa', 840, 485);
-        ctx.fillText('Vento maior embaixo, atrás da linha', 840, 515);
+        ctx.fillText('Vento forte em altura, atrás da linha', 840, 515);
         ctx.fillText('Falta explicar o CC anômalo', 840, 545);
 
       } else if (currentScene === 2) {

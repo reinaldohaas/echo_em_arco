@@ -90,10 +90,10 @@ texto(s, [{ text: "Único núcleo assim entre 45 com Z ≥ 55 dBZ", options: { b
 fonte(s, "Elevação de 0,5°, feixe a cerca de 280 m do solo. A estrela marca o aeroporto.");
 
 // 5
-s = novo("O vento favorece saída de ar; o salto é ambíguo",
-  "Atrás da linha, o vento em direção ao radar é mais forte perto do solo e diminui com a altura. Às dez e meia, há um salto de vento localizado até cerca de setecentos metros acima do radar. Ele não se mantém seis minutos antes nem depois. Um único radar não separa rotação de cisalhamento, então esse sinal continua ambíguo.");
+s = novo("O vento aumenta com a altura; o salto é ambíguo",
+  "Atrás da linha, o vento aumenta com a altura, o que é compatível com um jato traseiro elevado. Esse jato pode alimentar rajadas em linha reta e também mesovórtices. Às dez e meia, há um salto de vento localizado até cerca de setecentos metros acima do radar. Ele não se mantém seis minutos antes nem depois. Um único radar não separa rotação de cisalhamento, então esse sinal continua ambíguo.");
 s.addImage(encaixar(F.v, 1650, 870, 0.5, 1.2, 7.4, 4.75));
-numero(s, 8.2, 1.25, 4.63, "27 → 18 m/s", "Vento radial atrás da linha, de 130 m para 810 m", COR.ciano);
+numero(s, 8.2, 1.25, 4.63, "27 → 40 m/s", "Vento ajustado atrás da linha, de 0,2 para 1,2 km", COR.ciano);
 numero(s, 8.2, 3.0, 4.63, "≈ 0,7 km", "Altura do salto localizado, às 10:30", COR.ambar);
 texto(s, "Radar único não separa rotação de cisalhamento.", { x: 8.2, y: 4.8, w: 4.63, h: 0.95, fontSize: 18, bold: true });
 fonte(s, "Velocidade corrigida do aliasing. Só a componente radial é observada.");
@@ -115,7 +115,7 @@ s = novo("Granizo pequeno derretia entre 3 e 4 km",
   "Havia granizo? O radar mostra gelo denso, provavelmente granizo pequeno ou graupel, entre quatro e oito quilômetros de altura antes da passagem. Ele derretia entre três e quatro quilômetros, onde a refletividade diferencial aumenta. Perto do solo, a partir das dez e meia, aparece chuva misturada com gelo parcialmente derretido. O índice MESH, de oito a quinze milímetros, indica granizo pequeno: granizo grande continua sem apoio. A fusão desse gelo resfria o ar e pode reforçar a corrente descendente.");
 s.addImage(encaixar("radar/figuras/granizo_fusao.png", 2070, 713, 0.5, 1.2, 9.0, 3.1));
 numero(s, 9.75, 1.2, 3.08, "3,0–4,1 km", "Fusão, pela banda brilhante", COR.ciano, 26);
-numero(s, 9.75, 2.95, 3.08, "8,5–15,5 mm", "MESH perto da trilha", COR.ambar, 26);
+numero(s, 9.75, 2.95, 3.08, "6,5–14,1 mm", "MESH perto da trilha", COR.ambar, 26);
 cartao(s, 0.5, 4.6, 12.33, 1.3);
 texto(s, [{ text: "Acima da fusão: gelo denso a 4–8 km, ZDR ≈ 0, de 10:06 a 10:24", options: { bullet: true, breakLine: true } }, { text: "Perto do solo: chuva com gelo parcialmente derretido a partir das 10:30", options: { bullet: true, breakLine: true } }, { text: "Granizo grande sem apoio; a fusão pode reforçar a descida (inferência)", options: { bullet: true, bold: true } }], { x: 0.75, y: 4.67, w: 11.9, h: 1.18, fontSize: 15, paraSpaceAfter: 2, valign: "middle" });
 fonte(s, "Alturas acima do radar; horários locais na figura. Limiares simples, não um classificador validado; MESH com isotermas assumidas.");

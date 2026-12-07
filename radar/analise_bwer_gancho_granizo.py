@@ -2,14 +2,16 @@
 r"""BWER, eco em gancho e granizo, 04/11/2026, 13:00–14:00 UTC.
 
 Grade de 1 km em até 80 km do radar. Cada fatia é deslocada pelo movimento do núcleo (40,4 m/s para leste), para reduzir a
-inclinação falsa de um volume que leva 6 min. Níveis de 1 a 10 km acima do radar, por interpolação entre elevações.
+inclinação falsa de um volume que leva 6 min. Níveis de 1 a 16,5 km acima do radar, por interpolação entre elevações.
 
 BWER (candidato): região com Z < 30 dBZ ou sem eco num nível de 2 a 6 km, de 1 a 100 km², com ao menos 90% do entorno
 com Z >= 40 dBZ e mediana de Z máximo acima dela >= 45 dBZ. É um critério simples, não um algoritmo validado.
 Gancho: não há critério automático; a figura mostra Z em baixos níveis para exame visual.
 Granizo:
+  ZDR corrigido do viés de 0,6 dB (medido em chuva fraca, analise_granizo_fusao.py).
   HDR (Aydin et al. 1986): Z - f(ZDR), com f = 27 se ZDR <= 0; 19*ZDR + 27 se 0 < ZDR <= 1,74; 60 se ZDR > 1,74.
-  MESH (Witt et al. 1998): usa níveis de 0 °C e -20 °C ASSUMIDOS, pois não há sondagem do dia.
+  MESH (Witt et al. 1998): 0 °C em 4,9 km e -20 °C em 7,4 km de altitude: sondagem de Foz do Iguaçu (12 UTC, 250 km)
+  e topo da banda brilhante observada em Chapecó (4,1 km acima do radar). Sensibilidade de -0,4 e +0,3 km.
 Limites: a menos de ~25 km do radar a coluna é truncada, e o MESH é subestimado (por isso só vale onde a elevação máxima
 alcança o nível de -20 °C). Saídas em figuras: bwer_candidatos.csv, granizo_indicadores.csv, gancho_baixos_niveis.png.
 """
@@ -40,8 +42,9 @@ ALT_RADAR = .822
 ALC = 80
 XS = np.arange(-ALC, ALC + 1, 1.0)
 GX, GY = np.meshgrid(XS, XS)
-NIVEIS = np.arange(1, 11, .5)
-ISO = [(4.0, 7.1), (3.6, 6.7), (4.4, 7.5)]  # 0 °C e -20 °C (km MSL), central e sensibilidade
+NIVEIS = np.arange(1, 17, .5)
+ZDR_VIES = .6
+ISO = [(4.9, 7.4), (4.5, 7.0), (5.2, 7.7)]  # 0 °C e -20 °C (km MSL), central e sensibilidade
 
 
 def amostrar(s, dado, gx, gy):
@@ -145,7 +148,7 @@ def hdr_baixo(arq, tv):
     out = []
     for idx in (0, 1, 2):
         nb = int(ALC / sz[idx]["rstep_km"])
-        Z, D, C = sz[idx]["data"][:, :nb], sd[idx]["data"][:, :nb], sc[idx]["data"][:, :nb]
+        Z, D, C = sz[idx]["data"][:, :nb], sd[idx]["data"][:, :nb] - ZDR_VIES, sc[idx]["data"][:, :nb]
         az = np.radians(sz[idx]["azimuths"])[:, None]
         r = sz[idx]["ranges_km"][:nb][None, :]
         x, y = r * np.sin(az), r * np.cos(az)
@@ -202,7 +205,7 @@ def main():
         print("   ", *q.values(), sep="\t")
     with open(FIG / "granizo_mesh.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["hora_utc", "r_trilha_km", "MESHmm_dominio_iso4.0", "MESHmm_10km_trilha_iso4.0", "dominio_iso3.6", "trilha_iso3.6", "dominio_iso4.4", "trilha_iso4.4"])
+        w.writerow(["hora_utc", "r_trilha_km", "MESHmm_dominio_iso4.9", "MESHmm_10km_trilha_iso4.9", "dominio_iso4.5", "trilha_iso4.5", "dominio_iso5.2", "trilha_iso5.2"])
         w.writerows(ms)
 
     fig, eixos = plt.subplots(2, 5, figsize=(21, 9), constrained_layout=True)
