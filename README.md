@@ -77,8 +77,8 @@ Figura: [`assets/radar_v2/corte_vertical.png`](assets/radar_v2/corte_vertical.pn
 |---|---|
 | [`CHECKLIST_HIPOTESES.md`](CHECKLIST_HIPOTESES.md) | Os 28 aspectos, as cinco hipóteses e as fontes |
 | [`artigo/artigo_chapeco_pt.pdf`](artigo/artigo_chapeco_pt.pdf), [`artigo/artigo_chapeco_pt.md`](artigo/artigo_chapeco_pt.md) | Artigo em português, em PDF e em texto |
-| [`artigo/figuras_radar.py`](artigo/figuras_radar.py), [`artigo/figura5.py`](artigo/figura5.py) | Figuras 1 a 7 e 11 do artigo, em português e inglês |
-| [`artigo/figuras_satelite.py`](artigo/figuras_satelite.py) | Figuras 8, 9 e 10 e perda de NDVI nas árvores perenes ([saída](satelite/figuras/sentinel2/arvores_perenes.txt)) |
+| [`artigo/figuras_radar.py`](artigo/figuras_radar.py), [`artigo/figura5.py`](artigo/figura5.py) | Arquivos fig1 a fig7 e fig11 do artigo, em português e inglês. No artigo, fig6 a fig9 são as Figuras 4 a 7, e fig4, fig5, fig10 e fig11 são as Figuras S1 a S4 do material suplementar |
+| [`artigo/figuras_satelite.py`](artigo/figuras_satelite.py) | Arquivos fig8, fig9 e fig10 do artigo e perda de NDVI nas árvores perenes ([saída](satelite/figuras/sentinel2/arvores_perenes.txt)) |
 | [`radar/perfil_vento_fixo.py`](radar/perfil_vento_fixo.py) | Vento atrás da linha por altura, em caixas fixas ([saída](radar/figuras/perfil_vento_fixo.txt)) |
 | [`radar/busca_mesociclone.py`](radar/busca_mesociclone.py) | Busca de mesociclone e teste com vórtices sintéticos ([saída](radar/figuras/busca_mesociclone.txt)) |
 | [`radar/granizo_faixa.py`](radar/granizo_faixa.py) | Refletividade e granizo na faixa de queda de NDVI |
