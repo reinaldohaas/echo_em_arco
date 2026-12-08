@@ -15,6 +15,7 @@ satelite/dados_goes19/
 satelite/dados_goes19_vis/
 ambiente/dados_gfs/
 ambiente/wrf/era5/
+ambiente/wrf/c2/dados/
 ambiente/dados_epagri/
 assets/jornais/
 assets/radar_4paineis_chapeco_1030.jpg

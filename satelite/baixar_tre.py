@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 r"""Recorta do arquivo público da NOAA os campos do GOES-19 usados nos perfis T-re (satelite/perfil_tre.py).
 
-04/11/2026, 11:00–14:00 UTC, a cada 10 min: radiância do canal 7 (3,9 µm), temperatura de brilho do canal 13 (10,3 µm) e
+04/11/2026, 09:30–14:00 UTC, a cada 10 min: radiância do canal 7 (3,9 µm), temperatura de brilho do canal 13 (10,3 µm) e
 os produtos da NOAA de fase (ACTP), espessura óptica (COD) e raio efetivo (CPS), todos na grade fixa de 2 km. Baixa cada
 disco completo numa pasta temporária, recorta a janela e apaga. Grava satelite/dados_goes19_tre/HHMM.npz.
 """
@@ -27,7 +27,7 @@ JAN = (-58.5, -48.5, -31.0, -24.0)
 PROD = {"L7": ("ABI-L1b-RadF", "ABI-L1b-RadF-M6C07", "Rad"), "T13": ("ABI-L2-CMIPF", "ABI-L2-CMIPF-M6C13", "CMI"),
         "fase": ("ABI-L2-ACTPF", "ABI-L2-ACTPF-M6", "Phase"), "cod": ("ABI-L2-CODF", "ABI-L2-CODF-M6", "COD"),
         "cps": ("ABI-L2-CPSF", "ABI-L2-CPSF-M6", "PSD")}
-HORAS = [f"{h:02d}{m:02d}" for h in (11, 12, 13) for m in range(0, 60, 10)] + ["1400"]
+HORAS = ["0930", "0940", "0950"] + [f"{h:02d}{m:02d}" for h in (10, 11, 12, 13) for m in range(0, 60, 10)] + ["1400"]
 if len(sys.argv) > 1:  # permite dividir o download em processos
     HORAS = [h for h in HORAS if h[:3] in sys.argv[1:]]
 

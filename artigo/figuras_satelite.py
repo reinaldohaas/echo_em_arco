@@ -92,9 +92,8 @@ def mapa(ax, g, img, pt, ultimo, linha=RETA, **k):
     im = ax.imshow(img, extent=(l[0], l[2], l[1], l[3]), origin="upper", **k)
     xr = np.array([l[0], l[2]])
     ax.plot(xr, np.polyval(g["b"], xr), "--", color=linha, lw=1, label="Reta da trilha do radar" if pt else "Radar track line")
-    faixa.desenhar(ax, lambda x, y: (g["ax"] + (x - faixa.XA) * 1000, np.polyval(g["b"], g["ax"] + (x - faixa.XA) * 1000) + (y - faixa.reta(x)) * 1000), leste=3, lw=1.1, z=3)
-    ax.plot([], [], color=faixa.COR, lw=1.1, path_effects=faixa.CASCA, label=faixa.rotulo(pt))
-    ax.plot([], [], color=faixa.COR, lw=1.1, ls=(0, (3.5, 2.2)), path_effects=faixa.CASCA, label=faixa.rotulo_leste(pt))
+    faixa.desenhar(ax, faixa.utm, z=3)
+    ax.plot([], [], color=faixa.COR, lw=1, path_effects=faixa.marca().get_path_effects(), label=faixa.rotulo(pt))
     ax.plot(g["ax"], g["ay"], "*", color="yellow", mec="black", mew=.6, ms=9, zorder=5, label="Aeroporto" if pt else "Airport")
     ax.set(xlim=(g["ax"] - 8000, g["ax"] + 1500), ylim=(y0 - 1000, y0 + 2300))
     ax.set_xticks(g["ax"] + np.arange(-8, 2) * 1000, [f"{v}".replace("-", "−") for v in range(-8, 2)] if ultimo else [])
@@ -106,7 +105,6 @@ def mapa(ax, g, img, pt, ultimo, linha=RETA, **k):
 
 def perfil_eixo(ax, pt, tit):
     ax.axvline(0, color=RETA, ls="--", lw=.9)
-    faixa.perfil(ax)
     ax.set(xlim=(-3, 4), ylim=(0, None))
     ax.xaxis.set_major_formatter(num(pt, 0))
     ax.set_xlabel("Distância à reta da trilha do radar (km, positiva ao norte)" if pt else "Distance from the radar track line (km, positive to the north)")
@@ -217,6 +215,7 @@ def fig9():
 def fig10():
     sys.path.insert(0, str(RAIZ / "satelite" / "planet"))
     import planet_figura_zoom as z
+    g = geo()
     imgs = [np.asarray(Image.open(RAIZ / "assets" / p)) for p in ("sentinel2/falsa_antes.jpg", "planet/falsa_antes.jpg", "sentinel2/falsa_depois.jpg")]
     for pt in (True, False):
         fig, ex = plt.subplots(3, 2, figsize=(LARG, 5.0), constrained_layout=True, sharex="col", sharey=True, gridspec_kw=dict(width_ratios=[7, 5]))
@@ -226,7 +225,7 @@ def fig10():
                 ax.imshow(img, extent=z.EXT, interpolation="antialiased" if i == 1 else "nearest")
                 xt, yt = z.km_linha(*z.LINHAS["trilha"][0])
                 ax.plot(xt, yt, color="white", lw=1.2, ls=(0, (1.5, 1.5)))
-                faixa.desenhar(ax, lambda x, y: (x - faixa.XA, np.interp(x - faixa.XA, xt, yt) + y - faixa.reta(x)), leste=5, lw=1.1, z=3)
+                faixa.desenhar(ax, lambda lo, la: (lambda X, Y: ((X - g["ax"]) / 1000, np.interp((X - g["ax"]) / 1000, xt, yt) + (Y - np.polyval(g["b"], X)) / 1000))(*faixa.utm(lo, la)), z=3)
                 ax.plot(0, .5, "*", ms=9, color="#facc15", mec="black", mew=.6)
                 ax.set(xlim=(x0, x1), ylim=(y0, y1), aspect="equal", yticks=[0, 1, 2])
                 ax.xaxis.set_major_formatter(num(pt, 0))
@@ -236,8 +235,8 @@ def fig10():
         ex[1, 0].set_ylabel("km ao norte da reta da trilha do radar" if pt else "km north of the radar track line")
         for a in ex[2]:
             a.set_xlabel("km a leste do aeroporto" if pt else "km east of the airport")
-        H = [faixa.marca(), faixa.marca(True), plt.Line2D([], [], color="white", ls=(0, (1.5, 1.5)), lw=1.2, path_effects=[pe.withStroke(linewidth=2.6, foreground="#777777")]), plt.Line2D([], [], ls="", marker="*", ms=9, color="#facc15", mec="black", mew=.6)]
-        fig.legend(H, [faixa.rotulo(pt), faixa.rotulo_leste(pt)] + (["Reta da trilha do radar", "Aeroporto"] if pt else ["Radar track line", "Airport"]), ncol=4, loc="outside lower center", frameon=False, fontsize=7.5)
+        H = [faixa.marca(), plt.Line2D([], [], color="white", ls=(0, (1.5, 1.5)), lw=1.2, path_effects=[pe.withStroke(linewidth=2.6, foreground="#777777")]), plt.Line2D([], [], ls="", marker="*", ms=9, color="#facc15", mec="black", mew=.6)]
+        fig.legend(H, [faixa.rotulo(pt)] + (["Reta da trilha do radar", "Aeroporto"] if pt else ["Radar track line", "Airport"]), ncol=3, loc="outside lower center", frameon=False, fontsize=7.5)
         salvar(fig, pt, "fig10_falsa_cor.png" if pt else "fig10_false_colour.png")
 
 
