@@ -1,0 +1,241 @@
+hora;id;lugar;lat;lon;mesh_mm;area_mesh15_km2;topo50_km;crescimento;vel_ms;rumo;chegada
+09:00;1;64 km a SSE de Frederico Westphalen;-27.922;-53.242;10.2;0;6.8;True;40.4;93;
+09:00;2;63 km a SSE de Frederico Westphalen;-27.906;-53.213;11.3;0;6.8;True;40.4;93;
+09:00;3;56 km a S de Frederico Westphalen;-27.858;-53.297;19.3;12;9.8;True;40.4;93;
+09:00;4;60 km a SSE de Frederico Westphalen;-27.881;-53.224;11.6;0;7.3;True;40.4;93;
+09:00;5;56 km a S de Frederico Westphalen;-27.865;-53.371;9.6;0;6.8;True;40.4;93;
+09:00;6;33 km a SE de Erechim;-27.829;-52.019;10.8;0;6.8;True;40.4;93;
+09:00;7;50 km a SSO de Frederico Westphalen;-27.799;-53.505;16.5;1;7.8;True;40.4;93;
+09:00;8;47 km a S de Frederico Westphalen;-27.78;-53.331;17.1;1;7.8;True;40.4;93;
+09:00;9;18 km a SSO de Erechim;-27.785;-52.309;7.8;0;6.3;True;40.4;93;
+09:00;10;56 km a S de Joaçaba;-27.674;-51.488;46.3;121;11.3;True;40.4;93;
+09:00;11;53 km a SSO de Joaçaba;-27.632;-51.639;11.3;0;6.8;True;40.4;93;
+09:00;12;21 km a O de Nonoai;-27.354;-52.98;11.4;0;7.3;True;40.4;93;Nonoai 09:08 (9 min)
+09:06;5;68 km a SSE de Frederico Westphalen;-27.951;-53.222;11.5;0;6.8;True;43.0;109;
+09:06;1;70 km a SSE de Frederico Westphalen;-27.955;-53.147;11.6;0;7.3;True;33.7;100;
+09:06;3;63 km a SSE de Frederico Westphalen;-27.894;-53.18;14.2;0;7.8;True;36.8;100;
+09:06;13;90 km a SO de Frederico Westphalen;-27.869;-54.101;7.6;0;6.3;True;40.4;93;
+09:06;6;43 km a SE de Erechim;-27.847;-51.911;17.1;2;7.8;True;35.2;96;
+09:06;14;53 km a SSO de Frederico Westphalen;-27.794;-53.617;16.6;7;7.8;True;40.4;93;
+09:06;8;48 km a SSE de Frederico Westphalen;-27.777;-53.253;15.9;2;8.3;True;31.0;91;
+09:06;11;56 km a S de Joaçaba;-27.666;-51.423;49.1;164;11.8;True;50.2;97;
+09:06;15;78 km a OSO de Frederico Westphalen;-27.664;-54.104;15.7;1;7.8;True;40.4;93;
+09:06;16;74 km a OSO de Frederico Westphalen;-27.544;-54.113;9.5;0;6.8;True;40.4;93;
+09:06;17;62 km a O de Frederico Westphalen;-27.367;-54.022;13.2;0;7.8;True;40.4;93;"Frederico Westphalen 09:31 (26 min); Nonoai 09:57 (51 min)"
+09:12;3;72 km a SSO de Nonoai;-27.953;-53.075;13.6;0;7.8;True;34.9;111;
+09:12;8;58 km a SSE de Frederico Westphalen;-27.861;-53.209;16.5;1;7.8;True;25.3;121;
+09:12;3;64 km a SSO de Nonoai;-27.867;-53.068;9.4;0;6.8;True;33.6;88;
+09:12;8;59 km a SSE de Frederico Westphalen;-27.844;-53.137;11.2;0;7.3;True;33.2;109;
+09:12;13;80 km a SO de Frederico Westphalen;-27.838;-53.997;7.6;0;6.3;True;34.6;84;
+09:12;14;54 km a SSO de Frederico Westphalen;-27.827;-53.533;12.3;0;7.3;True;32.4;101;
+09:12;6;44 km a ESE de Erechim;-27.802;-51.869;8.6;0;6.3;True;23.9;78;
+09:12;13;79 km a SO de Frederico Westphalen;-27.793;-54.018;9.9;0;6.8;True;33.4;71;
+09:12;18;38 km a ESE de Erechim;-27.776;-51.918;13.0;0;7.3;True;40.4;93;
+09:12;11;56 km a SSE de Joaçaba;-27.659;-51.35;53.1;178;13.3;True;35.1;93;
+09:12;15;70 km a OSO de Frederico Westphalen;-27.702;-53.984;12.5;0;7.3;True;37.4;101;
+09:12;16;69 km a OSO de Frederico Westphalen;-27.554;-54.055;14.9;0;8.3;True;28.3;95;
+09:12;19;65 km a O de Frederico Westphalen;-27.371;-54.046;11.9;0;7.3;True;40.4;93;"Frederico Westphalen 09:38 (27 min); Nonoai 10:04 (52 min)"
+09:18;8;67 km a SSO de Nonoai;-27.921;-53.013;10.4;0;7.3;True;37.0;118;
+09:18;8;60 km a SSE de Frederico Westphalen;-27.857;-53.145;12.8;0;7.3;True;20.4;107;
+09:18;3;55 km a SSO de Nonoai;-27.818;-52.976;11.8;0;7.3;True;30.5;75;Erechim 09:57 (40 min)
+09:18;6;49 km a ESE de Erechim;-27.797;-51.814;15.5;1;7.8;True;19.4;80;
+09:18;11;58 km a SSE de Joaçaba;-27.65;-51.282;53.4;166;10.8;True;26.8;89;
+09:18;6;46 km a ESE de Erechim;-27.779;-51.837;17.2;2;7.8;True;17.1;69;
+09:18;13;67 km a SO de Frederico Westphalen;-27.743;-53.913;15.7;2;7.8;True;32.9;67;
+09:18;20;40 km a SSE de Frederico Westphalen;-27.695;-53.23;13.4;0;7.3;True;40.4;93;
+09:18;21;37 km a SSO de Nonoai;-27.642;-52.962;9.4;0;6.3;True;40.4;93;Erechim 09:46 (28 min)
+09:18;16;57 km a OSO de Frederico Westphalen;-27.581;-53.911;18.7;6;9.8;True;34.3;99;
+09:18;22;33 km a SE de Frederico Westphalen;-27.6;-53.188;12.9;0;7.3;True;40.4;93;Erechim 09:55 (38 min)
+09:18;23;43 km a SSO de Joaçaba;-27.544;-51.602;10.2;0;6.8;True;40.4;93;
+09:18;19;55 km a O de Frederico Westphalen;-27.446;-53.942;12.4;0;7.3;True;36.7;110;
+09:18;24;21 km a SSO de Concórdia;-27.397;-52.127;18.1;2;7.3;True;40.4;93;
+09:18;25;70 km a O de Frederico Westphalen;-27.37;-54.102;12.1;0;7.3;True;40.4;93;"Frederico Westphalen 09:47 (29 min); Nonoai 10:12 (54 min)"
+09:18;19;62 km a O de Frederico Westphalen;-27.368;-54.018;10.1;0;6.8;True;24.1;92;Frederico Westphalen 10:01 (43 min)
+09:18;26;13 km a SE de Concórdia;-27.318;-51.951;10.2;0;6.3;True;40.4;93;
+09:18;27;9 km a SE de Concórdia;-27.281;-51.962;10.8;0;6.8;True;40.4;93;
+09:18;28;67 km a OSO de São Miguel do Oeste;-27.022;-54.114;13.5;0;7.3;True;40.4;93;"Palmitos 09:57 (39 min); São Carlos 10:03 (46 min); Guatambu 10:12 (54 min)"
+09:24;8;62 km a SSO de Nonoai;-27.906;-52.894;8.8;0;6.8;True;33.3;101;
+09:24;3;51 km a S de Nonoai;-27.813;-52.858;11.5;0;7.3;True;31.2;81;
+09:24;13;59 km a SO de Frederico Westphalen;-27.737;-53.813;14.1;0;7.8;True;29.7;76;
+09:24;20;52 km a SSE de Frederico Westphalen;-27.756;-53.107;13.4;0;7.3;True;38.6;106;
+09:24;11;57 km a SSE de Joaçaba;-27.629;-51.238;47.8;128;11.3;True;19.7;80;
+09:24;19;47 km a OSO de Frederico Westphalen;-27.513;-53.832;12.9;0;7.3;True;36.4;117;
+09:24;25;58 km a O de Frederico Westphalen;-27.419;-53.977;10.0;0;6.8;True;38.3;103;
+09:24;19;48 km a O de Frederico Westphalen;-27.423;-53.874;8.8;0;6.3;True;33.0;105;
+09:24;29;70 km a O de Frederico Westphalen;-27.291;-54.098;12.7;0;7.3;True;40.4;93;"Frederico Westphalen 09:53 (29 min); Nonoai 10:18 (54 min)"
+09:24;30;34 km a ONO de Frederico Westphalen;-27.298;-53.726;14.4;0;7.3;True;40.4;93;"Frederico Westphalen 09:37 (14 min); Nonoai 10:03 (39 min); Itá 10:21 (57 min)"
+09:24;31;29 km a ONO de Frederico Westphalen;-27.263;-53.668;9.5;0;6.8;True;40.4;93;"Nonoai 10:00 (37 min); Itá 10:19 (55 min)"
+09:24;28;60 km a SO de São Miguel do Oeste;-27.057;-53.997;11.6;0;7.3;True;36.9;100;
+09:30;8;59 km a OSO de Erechim;-27.894;-52.786;8.8;0;6.8;True;31.3;92;
+09:30;20;56 km a SSO de Nonoai;-27.82;-52.99;10.1;0;6.8;True;37.8;114;
+09:30;3;51 km a S de Nonoai;-27.82;-52.818;8.8;0;6.3;True;21.1;86;
+09:30;13;55 km a SSO de Frederico Westphalen;-27.777;-53.687;8.6;0;6.3;True;31.9;94;
+09:30;32;60 km a ESE de Erechim;-27.746;-51.68;13.2;0;7.3;True;40.4;93;
+09:30;20;43 km a SSO de Nonoai;-27.709;-52.965;9.9;0;6.8;True;38.2;87;Erechim 10:00 (30 min)
+09:30;11;57 km a SSE de Joaçaba;-27.606;-51.204;32.2;75;10.3;True;15.3;70;
+09:30;33;55 km a L de Erechim;-27.668;-51.718;13.7;0;6.8;True;40.4;93;
+09:30;13;47 km a SO de Frederico Westphalen;-27.658;-53.727;8.1;0;6.3;True;30.7;59;Guatambu 10:29 (60 min)
+09:30;19;36 km a SO de Frederico Westphalen;-27.566;-53.668;14.1;0;7.8;True;42.1;113;
+09:30;19;35 km a OSO de Frederico Westphalen;-27.46;-53.729;12.9;0;7.3;True;37.3;106;
+09:30;34;19 km a SSE de Concórdia;-27.393;-51.979;15.4;1;7.3;True;40.4;93;
+09:30;25;47 km a O de Frederico Westphalen;-27.377;-53.861;10.3;0;6.8;True;34.7;86;"Frederico Westphalen 09:52 (22 min); Nonoai 10:21 (52 min)"
+09:30;35;17 km a L de Nonoai;-27.356;-52.599;13.1;0;7.8;True;40.4;93;
+09:30;36;26 km a ESE de Concórdia;-27.348;-51.798;7.6;0;6.3;True;40.4;93;
+09:30;29;56 km a O de Frederico Westphalen;-27.303;-53.956;20.7;9;8.8;True;39.8;94;"Frederico Westphalen 09:53 (24 min); Nonoai 10:19 (49 min)"
+09:30;37;69 km a ONO de Frederico Westphalen;-27.182;-54.057;16.5;3;8.8;True;40.4;93;
+09:30;38;72 km a SO de São Miguel do Oeste;-27.105;-54.113;18.3;7;8.3;True;40.4;93;"Guatambu 10:24 (54 min); Aeroporto de Chapecó 10:29 (60 min)"
+09:30;39;65 km a OSO de São Miguel do Oeste;-26.975;-54.116;12.0;0;6.8;True;40.4;93;"Palmitos 10:09 (39 min); São Carlos 10:15 (46 min)"
+09:36;3;51 km a S de Nonoai;-27.818;-52.75;8.4;0;6.3;True;19.8;87;
+09:36;20;45 km a SSO de Nonoai;-27.756;-52.869;11.3;0;7.3;True;32.9;101;
+09:36;20;41 km a S de Nonoai;-27.727;-52.829;12.1;0;7.3;True;37.8;93;
+09:36;33;59 km a SSO de Joaçaba;-27.688;-51.633;15.9;2;7.8;True;32.2;97;
+09:36;11;57 km a SE de Joaçaba;-27.587;-51.162;28.3;61;11.3;True;14.2;67;
+09:36;33;48 km a SSO de Joaçaba;-27.592;-51.595;12.4;0;6.8;True;38.7;74;
+09:36;19;27 km a SO de Frederico Westphalen;-27.52;-53.595;16.7;8;8.8;True;39.0;112;
+09:36;35;25 km a SO de Itá;-27.468;-52.471;19.6;1;7.3;True;42.0;116;Erechim 09:46 (10 min)
+09:36;25;30 km a OSO de Frederico Westphalen;-27.429;-53.682;11.7;0;7.3;True;42.5;99;Erechim 10:31 (55 min)
+09:36;25;33 km a OSO de Frederico Westphalen;-27.447;-53.704;9.4;0;6.3;True;40.1;104;
+09:36;34;27 km a ESE de Concórdia;-27.353;-51.8;8.2;0;7.8;True;45.2;83;
+09:36;29;38 km a O de Frederico Westphalen;-27.301;-53.774;18.8;9;8.8;True;45.0;91;"Frederico Westphalen 09:50 (14 min); Nonoai 10:12 (37 min); Itá 10:29 (53 min)"
+09:36;40;15 km a ESE de Concórdia;-27.298;-51.904;9.4;0;6.8;True;40.4;93;
+09:36;29;41 km a ONO de Frederico Westphalen;-27.245;-53.787;7.4;0;6.3;True;43.7;80;"São Carlos 10:06 (30 min); Guatambu 10:13 (38 min); Aeroporto de Chapecó 10:19 (43 min); Chapecó 10:20 (44 min)"
+09:36;37;59 km a ONO de Frederico Westphalen;-27.2;-53.964;12.8;0;7.8;True;33.2;96;Nonoai 10:35 (60 min)
+09:36;37;48 km a ONO de Frederico Westphalen;-27.193;-53.842;18.1;1;8.8;True;49.8;93;Itá 10:26 (51 min)
+09:36;37;54 km a ONO de Frederico Westphalen;-27.206;-53.912;11.3;0;7.3;True;40.4;97;Nonoai 10:23 (47 min)
+09:36;38;60 km a SO de São Miguel do Oeste;-27.053;-54.008;21.7;38;10.8;True;35.4;78;Pinhalzinho 10:24 (49 min)
+09:36;39;51 km a OSO de São Miguel do Oeste;-26.963;-53.967;11.6;0;7.3;True;40.8;89;"Coronel Freitas 10:27 (51 min); Cordilheira Alta 10:30 (55 min); Xaxim 10:33 (58 min)"
+09:36;41;63 km a OSO de São Miguel do Oeste;-26.926;-54.115;12.1;0;6.8;True;40.4;93;
+09:36;42;51 km a ONO de São Lourenço do Oeste;-26.214;-53.338;12.5;0;6.8;True;40.4;93;
+09:42;43;45 km a SO de Erechim;-27.925;-52.588;9.1;0;6.8;True;40.4;93;
+09:42;3;46 km a OSO de Erechim;-27.79;-52.695;13.8;0;7.3;True;18.2;75;Erechim 10:23 (42 min)
+09:42;20;45 km a S de Nonoai;-27.766;-52.761;11.7;0;6.8;True;31.3;99;
+09:42;20;40 km a OSO de Erechim;-27.728;-52.659;7.5;0;6.3;True;42.2;91;
+09:42;19;24 km a SSO de Frederico Westphalen;-27.569;-53.465;19.2;14;8.8;True;39.0;112;
+09:42;11;57 km a SE de Joaçaba;-27.563;-51.131;20.7;9;8.8;True;12.6;59;
+09:42;25;20 km a O de Frederico Westphalen;-27.394;-53.589;15.7;1;7.8;True;33.8;87;"Frederico Westphalen 09:51 (10 min); Nonoai 10:22 (40 min)"
+09:42;44;13 km a SSO de Itá;-27.402;-52.372;9.1;0;6.8;True;40.4;93;
+09:42;40;32 km a SO de Joaçaba;-27.374;-51.728;16.7;1;7.3;True;46.1;106;
+09:42;37;34 km a ONO de Frederico Westphalen;-27.248;-53.712;17.5;7;9.3;True;48.3;100;"Frederico Westphalen 09:53 (12 min); Nonoai 10:14 (32 min)"
+09:42;38;51 km a SO de São Miguel do Oeste;-27.06;-53.871;17.5;12;9.8;True;36.2;86;"Palmitos 10:14 (32 min); Cordilheira Alta 10:39 (58 min)"
+09:42;39;43 km a SO de São Miguel do Oeste;-26.979;-53.858;10.9;0;6.8;True;35.4;93;"Palmitos 10:14 (33 min); São Carlos 10:22 (40 min); Chapecó 10:40 (58 min); Cordilheira Alta 10:40 (58 min)"
+09:42;39;42 km a OSO de São Miguel do Oeste;-26.938;-53.873;10.1;0;6.8;True;33.5;83;Pinhalzinho 10:25 (44 min)
+09:42;41;50 km a OSO de São Miguel do Oeste;-26.919;-53.98;26.1;20;9.8;True;38.8;90;"Pinhalzinho 10:24 (42 min); Coronel Freitas 10:36 (54 min); Cordilheira Alta 10:40 (58 min)"
+09:42;45;60 km a OSO de São Miguel do Oeste;-26.905;-54.089;20.5;6;9.8;True;40.4;93;Coronel Freitas 10:38 (57 min)
+09:42;46;50 km a O de São Miguel do Oeste;-26.793;-54.017;9.3;0;6.8;True;40.4;93;"Pinhalzinho 10:24 (42 min); Coronel Freitas 10:36 (54 min)"
+09:42;42;44 km a ONO de São Lourenço do Oeste;-26.241;-53.266;12.1;0;6.8;True;30.5;100;São Lourenço do Oeste 10:05 (23 min)
+09:48;43;39 km a SO de Erechim;-27.88;-52.548;8.9;0;6.3;True;26.4;77;
+09:48;3;38 km a SO de Erechim;-27.842;-52.571;10.6;0;7.3;True;26.4;102;
+09:48;3;40 km a OSO de Erechim;-27.821;-52.614;15.0;1;7.3;True;20.1;97;
+09:48;20;43 km a OSO de Erechim;-27.767;-52.68;9.7;0;6.8;True;26.7;95;
+09:48;3;40 km a OSO de Erechim;-27.726;-52.662;8.0;0;6.3;True;18.1;47;
+09:48;44;19 km a SSE de Itá;-27.441;-52.239;11.5;0;6.8;True;39.0;100;
+09:48;25;9 km a SO de Frederico Westphalen;-27.41;-53.463;14.6;0;7.8;True;34.2;92;Frederico Westphalen 09:51 (3 min)
+09:48;40;28 km a SSO de Joaçaba;-27.385;-51.65;19.8;8;8.8;True;34.0;104;
+09:48;47;30 km a SO de Joaçaba;-27.374;-51.704;11.5;0;6.8;True;40.4;93;
+09:48;48;26 km a SO de Joaçaba;-27.339;-51.68;12.6;0;6.8;True;40.4;93;
+09:48;37;16 km a ONO de Frederico Westphalen;-27.299;-53.537;16.3;3;7.8;True;49.5;104;"Frederico Westphalen 09:53 (5 min); Erechim 10:32 (44 min)"
+09:48;37;26 km a NO de Frederico Westphalen;-27.229;-53.605;10.7;0;6.8;True;38.6;92;Itá 10:43 (55 min)
+09:48;37;22 km a NO de Frederico Westphalen;-27.233;-53.567;11.7;0;6.8;True;43.8;93;"Itá 10:35 (47 min); Concórdia 10:45 (58 min)"
+09:48;49;30 km a ONO de Frederico Westphalen;-27.215;-53.644;11.1;0;6.8;True;40.4;93;Itá 10:42 (54 min)
+09:48;38;40 km a NO de Frederico Westphalen;-27.114;-53.68;22.0;54;9.3;True;45.1;99;Itá 10:38 (50 min)
+09:48;41;39 km a SO de São Miguel do Oeste;-26.928;-53.841;20.7;34;9.3;True;38.6;92;"Coronel Freitas 10:36 (49 min); Cordilheira Alta 10:40 (53 min); Xaxim 10:43 (56 min)"
+09:48;45;51 km a OSO de São Miguel do Oeste;-26.845;-54.018;20.9;6;8.3;True;31.1;75;São Miguel do Oeste 10:15 (27 min)
+09:48;45;56 km a OSO de São Miguel do Oeste;-26.892;-54.053;12.4;0;7.8;True;25.3;88;
+09:48;50;55 km a O de São Miguel do Oeste;-26.775;-54.071;12.8;0;7.3;True;40.4;93;"São Miguel do Oeste 10:10 (22 min); Pinhalzinho 10:32 (44 min)"
+09:48;51;52 km a O de São Miguel do Oeste;-26.719;-54.043;8.4;0;6.3;True;40.4;93;"São Miguel do Oeste 10:09 (21 min); Quilombo 10:42 (54 min)"
+09:54;3;32 km a SO de Erechim;-27.828;-52.506;12.3;0;7.3;True;24.8;95;
+09:54;52;27 km a SSE de Frederico Westphalen;-27.563;-53.247;9.8;0;6.8;True;40.4;93;Erechim 10:34 (40 min)
+09:54;53;22 km a SE de Frederico Westphalen;-27.518;-53.252;9.3;0;6.8;True;40.4;93;Erechim 10:34 (40 min)
+09:54;44;24 km a SE de Itá;-27.435;-52.142;12.8;0;6.8;True;32.6;95;
+09:54;25;8 km a ESE de Frederico Westphalen;-27.388;-53.311;11.1;0;6.8;True;38.2;86;"Nonoai 10:17 (23 min); Itá 10:37 (43 min)"
+09:54;47;23 km a SSO de Joaçaba;-27.359;-51.596;24.0;22;8.3;True;35.0;88;
+09:54;37;junto de Frederico Westphalen;-27.345;-53.399;10.2;0;7.3;True;44.9;107;"Frederico Westphalen 09:54 (1 min); Erechim 10:37 (43 min)"
+09:54;37;18 km a NNO de Frederico Westphalen;-27.211;-53.455;15.5;3;8.3;True;40.0;87;"Guatambu 10:21 (28 min); Aeroporto de Chapecó 10:27 (33 min); Seara 10:41 (47 min)"
+09:54;38;28 km a NNO de Frederico Westphalen;-27.132;-53.516;11.7;0;7.3;True;45.1;98;Itá 10:38 (44 min)
+09:54;54;37 km a SSO de São Miguel do Oeste;-27.053;-53.607;22.8;29;8.8;True;40.4;93;"Palmitos 10:12 (18 min); São Carlos 10:18 (25 min); Guatambu 10:27 (34 min); Aeroporto de Chapecó 10:33 (39 min); Chapecó 10:34 (40 min); Seara 10:47 (53 min)"
+09:54;41;31 km a SO de São Miguel do Oeste;-26.936;-53.734;19.9;18;9.3;True;34.1;93;"Cordilheira Alta 10:48 (54 min); Xaxim 10:51 (58 min)"
+09:54;45;40 km a OSO de São Miguel do Oeste;-26.824;-53.913;26.4;33;9.3;True;30.3;76;São Miguel do Oeste 10:16 (22 min)
+09:54;41;23 km a SO de São Miguel do Oeste;-26.86;-53.706;15.2;1;7.3;True;39.1;76;
+09:54;55;30 km a OSO de São Miguel do Oeste;-26.849;-53.79;13.7;0;7.8;True;40.4;93;"Pinhalzinho 10:26 (33 min); Coronel Freitas 10:38 (45 min); Xaxim 10:45 (51 min); Xanxerê 10:50 (57 min)"
+09:54;56;52 km a O de São Miguel do Oeste;-26.76;-54.046;24.8;16;8.8;True;40.4;93;"São Miguel do Oeste 10:15 (21 min); Pinhalzinho 10:37 (43 min)"
+09:54;51;42 km a O de São Miguel do Oeste;-26.733;-53.944;12.3;0;7.3;True;33.9;95;"São Miguel do Oeste 10:14 (21 min); Pinhalzinho 10:40 (47 min)"
+10:00;3;28 km a SSO de Erechim;-27.839;-52.421;11.0;0;6.8;True;24.3;96;
+10:00;52;35 km a SE de Frederico Westphalen;-27.593;-53.154;9.7;0;6.3;True;33.5;100;
+10:00;44;28 km a NE de Erechim;-27.486;-52.034;10.8;0;6.8;True;32.5;106;
+10:00;47;20 km a S de Joaçaba;-27.348;-51.525;30.0;27;9.8;True;27.4;85;
+10:00;37;13 km a NNE de Frederico Westphalen;-27.248;-53.342;9.0;0;6.8;True;35.8;97;Nonoai 10:26 (27 min)
+10:00;37;17 km a NNE de Frederico Westphalen;-27.225;-53.308;10.1;0;6.8;True;40.2;92;"Itá 10:40 (41 min); Concórdia 10:52 (52 min)"
+10:00;38;21 km a OSO de Palmitos;-27.122;-53.361;16.6;2;8.3;True;43.6;92;"Palmitos 10:07 (8 min); São Carlos 10:13 (14 min); Guatambu 10:21 (22 min); Aeroporto de Chapecó 10:26 (27 min); Chapecó 10:28 (28 min); Seara 10:39 (40 min); Concórdia 10:50 (51 min)"
+10:00;54;30 km a O de Palmitos;-27.047;-53.457;13.9;0;7.8;True;40.8;90;"Palmitos 10:12 (12 min); São Carlos 10:18 (18 min); Chapecó 10:33 (34 min); Cordilheira Alta 10:34 (34 min)"
+10:00;41;26 km a S de São Miguel do Oeste;-26.967;-53.537;19.0;5;8.3;True;44.4;97;"Palmitos 10:14 (14 min); São Carlos 10:20 (20 min); Aeroporto de Chapecó 10:33 (34 min); Chapecó 10:34 (34 min); Seara 10:46 (46 min)"
+10:00;55;21 km a SSO de São Miguel do Oeste;-26.891;-53.626;15.2;1;8.3;True;43.4;100;"Cordilheira Alta 10:38 (39 min); Chapecó 10:39 (39 min); Seara 10:51 (51 min)"
+10:00;45;25 km a OSO de São Miguel do Oeste;-26.822;-53.753;23.1;13;11.3;True;36.9;84;"São Miguel do Oeste 10:10 (11 min); Quilombo 10:46 (46 min)"
+10:00;45;33 km a O de São Miguel do Oeste;-26.784;-53.851;15.6;3;10.3;True;25.3;67;São Miguel do Oeste 10:21 (21 min)
+10:00;55;16 km a OSO de São Miguel do Oeste;-26.809;-53.655;12.9;0;8.3;True;39.1;82;"São Miguel do Oeste 10:06 (6 min); Quilombo 10:39 (40 min)"
+10:00;56;44 km a O de São Miguel do Oeste;-26.77;-53.96;16.8;2;7.8;True;32.1;95;"São Miguel do Oeste 10:22 (22 min); Pinhalzinho 10:50 (50 min)"
+10:00;56;48 km a O de São Miguel do Oeste;-26.732;-54.006;16.0;2;8.8;True;25.9;83;São Miguel do Oeste 10:30 (31 min)
+10:06;57;16 km a OSO de Erechim;-27.709;-52.41;9.3;0;6.3;True;40.4;93;
+10:06;47;18 km a SSE de Joaçaba;-27.331;-51.457;31.8;35;9.3;True;23.3;81;
+10:06;37;25 km a ENE de Frederico Westphalen;-27.3;-53.146;11.4;0;7.3;True;45.9;103;Nonoai 10:19 (14 min)
+10:06;38;7 km a OSO de Palmitos;-27.098;-53.227;11.0;0;7.3;True;40.4;86;"Palmitos 10:08 (3 min); São Carlos 10:15 (9 min); Guatambu 10:23 (18 min); Chapecó 10:30 (25 min)"
+10:06;54;17 km a ONO de Palmitos;-27.008;-53.318;13.2;0;7.3;True;39.9;81;"Coronel Freitas 10:32 (26 min); Cordilheira Alta 10:35 (29 min); Xaxim 10:38 (32 min); Xanxerê 10:44 (38 min); Faxinal dos Guedes 10:50 (44 min)"
+10:06;55;17 km a S de São Miguel do Oeste;-26.884;-53.49;26.3;38;10.8;True;40.1;94;"Pinhalzinho 10:26 (20 min); Coronel Freitas 10:38 (33 min); Cordilheira Alta 10:42 (36 min); Xaxim 10:45 (39 min); Xanxerê 10:50 (45 min)"
+10:06;45;20 km a OSO de São Miguel do Oeste;-26.769;-53.718;17.0;2;9.3;True;30.8;76;São Miguel do Oeste 10:16 (11 min)
+10:06;56;31 km a O de São Miguel do Oeste;-26.767;-53.826;13.7;0;7.8;True;34.5;91;"São Miguel do Oeste 10:20 (15 min); Pinhalzinho 10:46 (40 min); Quilombo 10:58 (53 min)"
+10:06;56;42 km a O de São Miguel do Oeste;-26.731;-53.941;15.7;3;8.8;True;21.8;85;São Miguel do Oeste 10:37 (32 min)
+10:06;56;33 km a O de São Miguel do Oeste;-26.723;-53.851;12.6;0;7.3;True;34.3;85;São Miguel do Oeste 10:21 (16 min)
+10:06;58;51 km a O de São Miguel do Oeste;-26.712;-54.036;13.2;0;7.8;True;40.4;93;"São Miguel do Oeste 10:27 (21 min); Quilombo 10:59 (54 min)"
+10:06;59;57 km a O de São Miguel do Oeste;-26.696;-54.09;12.8;0;7.3;True;40.4;93;"São Miguel do Oeste 10:29 (23 min); Quilombo 11:02 (56 min)"
+10:12;60;20 km a S de Concórdia;-27.411;-52.057;10.0;0;7.3;True;40.4;93;
+10:12;47;21 km a SSE de Joaçaba;-27.328;-51.386;36.8;44;9.3;True;21.4;84;
+10:12;61;21 km a S de Joaçaba;-27.361;-51.507;11.4;0;6.8;True;40.4;93;
+10:12;47;16 km a ESE de Joaçaba;-27.238;-51.361;14.9;0;7.8;True;29.6;57;
+10:12;38;5 km a L de Palmitos;-27.075;-53.109;14.1;0;7.8;True;36.8;82;"São Carlos 10:16 (5 min); Cordilheira Alta 10:34 (23 min); Xaxim 10:38 (26 min)"
+10:12;54;5 km a N de Palmitos;-27.029;-53.154;16.4;1;8.8;True;42.4;90;"São Carlos 10:18 (6 min); Chapecó 10:32 (21 min); Cordilheira Alta 10:33 (21 min); Xaxim 10:35 (24 min)"
+10:12;55;25 km a ONO de Palmitos;-26.95;-53.375;9.9;0;6.3;True;37.7;108;"Palmitos 10:22 (11 min); São Carlos 10:29 (18 min); Guatambu 10:39 (27 min); Aeroporto de Chapecó 10:45 (33 min); Chapecó 10:45 (34 min); Itá 11:01 (49 min)"
+10:12;55;21 km a NO de Palmitos;-26.92;-53.297;14.7;0;7.3;True;47.2;98;"Cordilheira Alta 10:36 (24 min); Xaxim 10:38 (26 min)"
+10:12;55;24 km a SE de São Miguel do Oeste;-26.885;-53.351;21.1;8;9.3;True;39.2;92;"Pinhalzinho 10:27 (15 min); Coronel Freitas 10:39 (27 min); Cordilheira Alta 10:43 (31 min); Xaxim 10:46 (34 min); Xanxerê 10:52 (40 min); Faxinal dos Guedes 10:57 (46 min)"
+10:12;62;10 km a SE de São Miguel do Oeste;-26.806;-53.46;21.1;19;10.3;True;40.4;93;"Pinhalzinho 10:31 (19 min); Coronel Freitas 10:43 (31 min); Xanxerê 10:55 (43 min); Faxinal dos Guedes 11:01 (49 min)"
+10:12;56;19 km a O de São Miguel do Oeste;-26.737;-53.713;8.8;0;6.3;True;36.1;91;"São Miguel do Oeste 10:20 (9 min); Quilombo 10:57 (45 min)"
+10:12;45;6 km a O de São Miguel do Oeste;-26.73;-53.585;16.1;2;8.3;True;34.6;74;São Miguel do Oeste 10:15 (3 min)
+10:12;45;14 km a O de São Miguel do Oeste;-26.707;-53.658;10.3;0;6.8;True;26.7;60;São Lourenço do Oeste 11:07 (55 min)
+10:12;56;26 km a O de São Miguel do Oeste;-26.693;-53.774;18.1;1;8.3;True;28.4;77;
+10:12;56;21 km a O de São Miguel do Oeste;-26.698;-53.73;13.3;0;7.8;True;34.1;81;São Miguel do Oeste 10:21 (10 min)
+10:12;59;44 km a O de São Miguel do Oeste;-26.657;-53.957;16.0;1;7.8;True;38.9;83;
+10:18;60;26 km a SSE de Concórdia;-27.445;-51.922;10.9;0;7.3;True;39.3;99;
+10:18;61;26 km a SSE de Joaçaba;-27.386;-51.407;16.9;2;7.3;True;34.3;98;
+10:18;47;22 km a SE de Joaçaba;-27.305;-51.338;40.7;57;9.3;True;17.8;75;
+10:18;61;18 km a SSE de Joaçaba;-27.317;-51.426;10.8;0;6.8;True;31.8;79;
+10:18;63;11 km a SE de Joaçaba;-27.228;-51.407;9.7;0;6.8;True;40.4;93;
+10:18;64;12 km a SSE de São Carlos;-27.178;-52.943;10.4;0;8.3;True;40.4;93;"Guatambu 10:24 (6 min); Aeroporto de Chapecó 10:29 (12 min); Seara 10:43 (26 min); Concórdia 10:55 (37 min)"
+10:18;38;7 km a ESE de São Carlos;-27.114;-52.942;8.3;0;6.3;True;41.4;95;"Guatambu 10:24 (6 min); Aeroporto de Chapecó 10:29 (12 min); Chapecó 10:30 (13 min); Seara 10:43 (25 min); Concórdia 10:54 (37 min); Joaçaba 11:15 (57 min)"
+10:18;54;12 km a NO de São Carlos;-26.993;-53.067;10.6;0;7.3;True;33.6;81;"Coronel Freitas 10:36 (19 min); Cordilheira Alta 10:40 (22 min); Xaxim 10:43 (26 min); Xanxerê 10:51 (33 min); Faxinal dos Guedes 10:58 (40 min)"
+10:18;55;22 km a NNO de Palmitos;-26.878;-53.214;11.8;0;7.3;True;38.4;89;"Pinhalzinho 10:27 (10 min); Coronel Freitas 10:40 (22 min); Xanxerê 10:53 (35 min); Faxinal dos Guedes 10:59 (41 min)"
+10:18;55;26 km a O de Pinhalzinho;-26.841;-53.247;11.9;0;7.3;True;34.4;80;"Pinhalzinho 10:30 (12 min); Quilombo 10:44 (26 min)"
+10:18;62;23 km a ESE de São Miguel do Oeste;-26.809;-53.309;15.7;1;8.3;True;40.9;92;"Pinhalzinho 10:31 (13 min); Xanxerê 10:54 (37 min); Faxinal dos Guedes 11:00 (42 min)"
+10:18;45;13 km a L de São Miguel do Oeste;-26.733;-53.389;18.3;8;8.8;True;43.9;84;Quilombo 10:43 (25 min)
+10:18;45;2 km a ENE de São Miguel do Oeste;-26.719;-53.499;14.3;0;7.8;True;29.2;77;
+10:18;59;34 km a ONO de São Miguel do Oeste;-26.644;-53.847;14.8;0;8.3;True;34.7;82;
+10:18;59;38 km a ONO de São Miguel do Oeste;-26.564;-53.854;17.1;1;8.3;True;37.5;63;
+10:24;65;21 km a S de Nonoai;-27.55;-52.747;10.0;0;7.3;True;40.4;93;Erechim 10:43 (20 min)
+10:24;61;25 km a SSE de Joaçaba;-27.371;-51.376;8.9;0;6.3;True;21.2;90;
+10:24;47;26 km a ESE de Joaçaba;-27.295;-51.275;33.6;56;10.3;True;17.7;77;
+10:24;61;17 km a SE de Joaçaba;-27.281;-51.375;10.6;0;6.3;True;24.2;69;
+10:24;55;6 km a SO de Pinhalzinho;-26.889;-53.036;8.6;0;6.3;True;43.8;92;"Pinhalzinho 10:25 (2 min); Coronel Freitas 10:36 (13 min); Xaxim 10:42 (19 min); Xanxerê 10:47 (24 min); Faxinal dos Guedes 10:53 (29 min)"
+10:24;62;17 km a ONO de Pinhalzinho;-26.807;-53.156;14.3;0;8.3;True;41.5;91;"Pinhalzinho 10:30 (7 min); Xanxerê 10:54 (30 min); Faxinal dos Guedes 10:59 (36 min)"
+10:24;45;19 km a ENE de São Miguel do Oeste;-26.697;-53.333;17.8;4;9.3;True;37.7;80;
+10:24;66;9 km a N de São Miguel do Oeste;-26.65;-53.515;11.3;0;7.3;True;40.4;93;Quilombo 10:56 (33 min)
+10:24;45;16 km a NE de São Miguel do Oeste;-26.644;-53.396;10.5;0;7.3;True;32.1;62;São Lourenço do Oeste 10:56 (33 min)
+10:24;59;27 km a ONO de São Miguel do Oeste;-26.624;-53.767;13.3;0;7.3;True;28.7;79;
+10:24;59;19 km a NO de São Miguel do Oeste;-26.62;-53.666;8.7;0;6.8;True;42.5;82;
+10:30;67;47 km a ESE de Joaçaba;-27.38;-51.093;13.3;0;7.3;True;40.4;93;
+10:30;68;23 km a SE de Concórdia;-27.371;-51.863;11.6;0;7.3;True;40.4;93;
+10:30;47;30 km a ESE de Joaçaba;-27.28;-51.225;46.6;71;10.8;True;16.1;75;
+10:30;45;28 km a ENE de São Miguel do Oeste;-26.65;-53.255;15.5;2;7.8;True;31.2;70;
+10:30;45;26 km a ENE de São Miguel do Oeste;-26.609;-53.296;10.1;0;7.3;True;30.8;65;São Lourenço do Oeste 10:57 (28 min)
+10:36;47;34 km a ESE de Joaçaba;-27.266;-51.171;45.0;83;10.8;True;15.7;74;
+10:36;69;24 km a SE de Joaçaba;-27.294;-51.305;16.3;1;7.3;True;40.4;93;
+10:36;70;14 km a ENE de Pinhalzinho;-26.793;-52.86;12.0;0;7.3;True;40.4;93;"Quilombo 10:41 (6 min); Xanxerê 10:55 (19 min); Faxinal dos Guedes 11:00 (25 min)"
+10:36;45;32 km a ENE de São Miguel do Oeste;-26.614;-53.231;15.7;2;8.8;True;23.6;76;
+10:36;71;22 km a NO de São Miguel do Oeste;-26.582;-53.661;9.7;0;6.8;True;40.4;93;
+10:36;72;62 km a ONO de São Miguel do Oeste;-26.458;-54.061;13.4;0;8.3;True;40.4;93;
