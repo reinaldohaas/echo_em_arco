@@ -8,7 +8,8 @@ Convecção: coluna com a temperatura da parcela mais instável do ERA5 e ar sat
 Céu limpo: T e umidade do ERA5 de 800 a 300 hPa, a cada 27 km, onde o topo de 10,3 µm está acima de -10 °C num raio de 40 km
   e não houve raio a menos de 60 km em 30 min. Serve para impedir convecção que não existiu.
 Não entram a velocidade radial, as estações nem a refletividade depois das 12:30: ficam para verificar a rodada.
-Uso: python ambiente\wrf\c2\pseudo_obs.py. Saída: dados/OBS_DOMAIN201 e dados/pseudo_obs.png
+C3: só os núcleos (8 raios ou mais em 10 min; radar >= 45 dBZ), porque a C2 ficou com o dobro da área de 45 dBZ do radar.
+Uso: python ambiente\wrf\c2\pseudo_obs.py [C3]. Saída: dados/OBS_DOMAIN201 (C3: dados/C3/OBS_DOMAIN201) e pseudo_obs.png
 """
 import math
 import pathlib
@@ -24,7 +25,8 @@ sys.path[:0] = [str(AQUI), str(RAIZ / "radar"), str(RAIZ / "satelite")]
 import montar  # noqa: E402
 
 DADOS = AQUI / "dados"
-NMIN = 2
+C3 = "C3" in sys.argv[1:]
+NMIN, ZMIN, SAIDA = (8, 45, "C3/OBS_DOMAIN201") if C3 else (2, 40, "OBS_DOMAIN201")
 PC = [900, 850, 800, 750, 700, 650, 600, 550, 500, 450, 400, 350, 300]
 PL = [800, 700, 600, 500, 400, 300]
 RAD = (-52.60374, -27.04879)
@@ -90,7 +92,7 @@ def radar(hm, X, Y):
         e, r = math.radians(s["ele_deg"]), np.asarray(s["ranges_km"])
         a = np.radians(s["azimuths"])[:, None]
         z = r * math.sin(e) + r ** 2 / 16990
-        ok = (np.nan_to_num(s["data"], nan=-99) >= 40) & (z >= 5) & (z <= 9) & (r >= 15) & (r <= 180)
+        ok = (np.nan_to_num(s["data"], nan=-99) >= ZMIN) & (z >= 5) & (z <= 9) & (r >= 15) & (r <= 180)
         x, y = cx + 1000 * (r * math.cos(e) * np.sin(a))[ok], cy + 1000 * (r * math.cos(e) * np.cos(a))[ok]
         np.add.at(m, (((y - Y[0, 0]) / 9000 + .5).astype(int), ((x - X[0, 0]) / 9000 + .5).astype(int)), 1)
     return m >= 5, np.hypot(X - cx, Y - cy) <= 180e3
@@ -159,7 +161,8 @@ def main():
                 n += len(memo[c])
         quadros[m] = (conv, limpo, tb)
         print(f"{m // 60:02d}:{m % 60:02d} | {conv.sum()} ({conv.sum() - nr}, {nr}) | {limpo.sum()} | {n}", flush=True)
-    (DADOS / "OBS_DOMAIN201").write_text("\n".join(L) + "\n", newline="\n")
+    (DADOS / SAIDA).parent.mkdir(exist_ok=True)
+    (DADOS / SAIDA).write_text("\n".join(L) + "\n", newline="\n")
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -171,7 +174,7 @@ def main():
         ax.plot(LO[c], LA[c], "s", color="red", ms=1.6)
         ax.plot(*montar.CHAPECO, "y^", mec="k")
         ax.set_title(f"{m // 60:02d}:{m % 60:02d} UTC")
-    fig.savefig(DADOS / "pseudo_obs.png", dpi=80)
+    fig.savefig((DADOS / SAIDA).parent / "pseudo_obs.png", dpi=80)
     return memo
 
 

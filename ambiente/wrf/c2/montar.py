@@ -7,6 +7,8 @@ d01 9 km, d02 3 km (do nascimento do sistema até Chapecó), d03 1 km em torno d
 todo interpolado do d02 (input_from_file = .false.), inclusive o relevo: o WPS e o real.exe só fazem d01 e d02.
 C2 = C1 + observation nudging de temperatura e umidade no d02 (pseudo_obs.py), das 02:30 às 12:30 UTC. Depois, previsão
 livre, 1 h antes da passagem da linha por Chapecó (13:30).
+C3 = C2 + correção do vento (spectral nudging de u e v para o ERA5 no d01 e no d02, ondas de ~480 km ou mais, até 12:00, com rampa até 12:30),
+assimilação só nos núcleos (pseudo_obs.py C3) e d03 maior para oeste (450 x 300), até 16 UTC. WPS igual ao da C1 e da C2.
 Uso: python ambiente\wrf\c2\montar.py
 """
 import pathlib
@@ -18,6 +20,7 @@ AQUI = pathlib.Path(__file__).resolve().parent
 LAT0, LON_PAD, CEN = -27.5, -57.0, (-55.75, -27.5)
 IDA = Transformer.from_crs("+proj=longlat +R=6370000", f"+proj=lcc +lat_1={LAT0} +lat_2={LAT0} +lat_0={LAT0} +lon_0={LON_PAD} +R=6370000", always_xy=True)
 N1, N2, N3 = (256, 210), (489, 321), (300, 240)
+N3G, OESTE, OESTE_G = (450, 300), 180, 330  # d03 da C3; km de Chapecó até a borda oeste do d03
 SO2 = (-65.2, -32.2)  # canto sudoeste do d02, aproximado
 CHAPECO = (-52.66, -27.134)
 NT, SOT = (240, 222), (-65.2, -31.6)  # d02 do teste local
@@ -38,7 +41,8 @@ def cantos(nome, x, y, n, d):
     print(f"{nome}: {n[0]} x {n[1]}, {d / 1000:g} km; lon {min(q[0] for q in c):.2f} a {max(q[0] for q in c):.2f}; lat {min(q[1] for q in c):.2f} a {max(q[1] for q in c):.2f}")
 
 
-def grade(teste=False):
+def grade(teste=False, c3=False):
+    n3, oeste = (N3G, OESTE_G) if c3 else (N3, OESTE)
     xc, yc = IDA.transform(*CEN)
     x1, y1 = xc - N1[0] * 4500, yc - N1[1] * 4500
     n2, so = (NT, SOT) if teste else (N2, SO2)
@@ -50,11 +54,11 @@ def grade(teste=False):
     ii, jj, we, sn = [1, i2], [1, j2], [N1[0] + 1, n2[0] + 1], [N1[1] + 1, n2[1] + 1]
     if not teste:
         xa, ya = IDA.transform(*CHAPECO)
-        i3, j3 = round((xa - .6 * N3[0] * 1000 - x2) / 3000) + 1, round((ya - .5 * N3[1] * 1000 - y2) / 3000) + 1
+        i3, j3 = round((xa - oeste * 1000 - x2) / 3000) + 1, round((ya - .5 * n3[1] * 1000 - y2) / 3000) + 1
         x3, y3 = x2 + (i3 - 1) * 3000, y2 + (j3 - 1) * 3000
-        cantos("d03", x3, y3, N3, 1000)
-        print(f"margem do d03 até a borda leste do d02: {(x2 + n2[0] * 3000 - x3 - N3[0] * 1000) / 3000:.0f} células")
-        ii, jj, we, sn = ii + [i3], jj + [j3], we + [N3[0] + 1], sn + [N3[1] + 1]
+        cantos("d03", x3, y3, n3, 1000)
+        print(f"margem do d03 até a borda leste do d02: {(x2 + n2[0] * 3000 - x3 - n3[0] * 1000) / 3000:.0f} células")
+        ii, jj, we, sn = ii + [i3], jj + [j3], we + [n3[0] + 1], sn + [n3[1] + 1]
     return {k: ", ".join(map(str, v)) for k, v in dict(i_parent_start=ii, j_parent_start=jj, e_we=we, e_sn=sn).items()}
 
 
@@ -83,13 +87,33 @@ obs_ipf_nudob = .false.
 obs_ipf_init = .true.
 /"""
 
+VENTO = """&fdda
+grid_fdda = 2, 2, 0
+gfdda_inname = 'wrffdda_d<domain>'
+gfdda_interval_m = 60, 60, 60
+gfdda_end_h = 12, 12, 0
+io_form_gfdda = 2
+fgdt = 5, 5, 0
+if_no_pbl_nudging_uv = 0, 0, 0
+if_no_pbl_nudging_t = 1, 1, 1
+if_no_pbl_nudging_ph = 1, 1, 1
+guv = 0.0006, 0.0006, 0.
+gt = 0., 0., 0.
+gq = 0., 0., 0.
+gph = 0., 0., 0.
+xwavenum = 5, 3, 0
+ywavenum = 4, 2, 0
+if_ramping = 1
+dtramp_min = 30.
+"""
+
 
 def main():
     w0 = (AQUI.parent / "namelist.wps").read_text()
     n0 = (AQUI.parent / "C0_nssl" / "namelist.input").read_text()
-    for nome in ("C1", "C2", "teste"):
+    for nome in ("C1", "C2", "C3", "teste"):
         t = nome == "teste"
-        g = grade(t)
+        g = grade(t, nome == "C3")
         w, n = w0, n0
         for k, v in g.items():
             w, n = troca(w, k, v), troca(n, k, v)
@@ -109,10 +133,13 @@ def main():
             n = n.replace("nwp_diagnostics = 1", "nwp_diagnostics = 1\nauxinput11_interval_s = 60, 60, 60\nauxinput11_end_h = 13, 13, 13")
             assert "&fdda\n/" in n
             n = n.replace("&fdda\n/", FDDA)
+        if nome == "C3":
+            n = troca(n.replace("&fdda\n", VENTO), "end_hour", "16, 16, 16")
         d = AQUI / nome
         d.mkdir(exist_ok=True)
         (d / "namelist.input").write_text(n, newline="\n")
-        (AQUI / ("namelist.wps" if not t else "teste/namelist.wps")).write_text(w, newline="\n")
+        if nome != "C3":
+            (AQUI / ("namelist.wps" if not t else "teste/namelist.wps")).write_text(w, newline="\n")
 
 
 if __name__ == "__main__":
